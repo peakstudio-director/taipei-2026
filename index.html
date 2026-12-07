@@ -200,6 +200,12 @@ section{padding:44px 0 8px}
 .opts b{color:var(--ink);font-size:14px}
 .opts .zh{font-size:12px;color:var(--ink3)}
 .opts a{font-weight:700;font-size:12px}
+.about{margin-top:10px;padding:10px 12px 10px 14px;border-left:3px solid var(--dc,var(--ink));background:#FAFAF8;border-radius:0 10px 10px 0;font-size:13px;color:var(--ink2);line-height:1.6}
+.about b{display:block;font-size:11px;font-weight:800;color:var(--dc,var(--ink));margin-bottom:4px}
+.about ul{list-style:none}
+.about li{position:relative;padding-left:11px}
+.about li+li{margin-top:4px}
+.about li::before{content:"";position:absolute;left:0;top:.7em;width:4px;height:4px;border-radius:50%;background:var(--ink3)}
 .leg{display:grid;grid-template-columns:52px 1fr;gap:0 14px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:12.5px;color:var(--ink2)}
 .leg .lg{line-height:1.9}
 .leg .lg .ln{margin-right:3px}
@@ -384,14 +390,14 @@ footer p+p{margin-top:6px}
     <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 룽산쓰 → 타이베이역 갈아타고 <span class="ln r">R</span> 위안산역 <span class="dur">약 25분</span></div></li>
     <li class="ev key" data-t="2026-12-09T15:00:00+08:00"><time>15:00</time><div>
       <h4><span class="mini">2</span>타이베이 시립미술관<span class="zh">臺北市立美術館</span><span class="tag-now">지금</span></h4>
-      <p>대만 대표 현대미술관. 흰 상자를 엇갈려 쌓은 건물.</p>
+      <p>전시 보는 데 1시간 반–2시간 정도.</p>
       <div class="info"><span>09:30–17:30</span><span>월요일 휴관</span><span>NT$30</span><span><span class="ln r">R</span> 위안산역 1번 출구</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市中山區中山北路三段181號</span></div>
       <div class="act"><button class="btn" data-show="tfam">주소 보여주기</button><a class="btn" data-q="臺北市立美術館">구글맵</a></div></div></li>
     <li class="leg"><span></span><div class="lg"><span class="ln r">R</span> 위안산 → 타이베이역 갈아타고 <span class="ln bl">BL</span> 중샤오신성역 <span class="dur">약 20분</span></div></li>
     <li class="ev key" data-t="2026-12-09T17:30:00+08:00"><time>17:30</time><div>
       <h4><span class="mini">3</span>화산1914 문화창의원구<span class="zh">華山1914</span><span class="tag-now">지금</span></h4>
-      <p>1914년 양조장을 고친 복합문화공간. 팝업·전시·편집숍. 지금은 크리스마스 마을(華山聖誕村, 11/27–1/3) 기간.</p>
+      <p>창고 사이를 걸으면서 전시·팝업 구경, 해 지면 조명까지.</p>
       <div class="info"><span>야외 24시간 · 매장 보통 11:00–21:00</span><span>무료 입장</span><span><span class="ln bl">BL</span> 중샤오신성역 1번 출구</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市中正區八德路一段1號</span></div>
       <div class="act"><button class="btn" data-show="hs">주소 보여주기</button><a class="btn" data-q="華山1914文化創意產業園區">구글맵</a></div></div></li>
@@ -438,18 +444,18 @@ footer p+p{margin-top:6px}
       <div class="act"><button class="btn" data-show="h2">주소 보여주기</button><a class="btn" data-q="台北市大安區忠孝東路四段248巷6-2號">구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-10T13:30:00+08:00"><time>13:30</time><div>
       <h4><span class="mini">4</span>송산문창원구<span class="zh">松山文創園區</span><span class="tag-now">지금</span></h4>
-      <p>1937년 담배공장을 고친 디자인 단지. 건물, 연못, 바로크 정원.</p>
+      <p>디자인 뮤지엄, 성품생활까지 한 블록 안에 다 있다.</p>
       <div class="info"><span>실내 08:00–22:00</span><span>무료 (전시는 따로)</span><span><span class="ln bl">BL</span> 국부기념관역 5번 출구 · 걸어서 5분</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區光復南路133號</span></div>
       <div class="act"><button class="btn" data-show="ss">주소 보여주기</button><a class="btn" data-q="松山文創園區">구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-10T14:30:00+08:00"><time>14:30</time><div>
       <h4><span class="mini">4</span>대만 디자인 뮤지엄<span class="zh">台灣設計館</span><span class="tag-now">지금</span></h4>
-      <p>송산문창원구 안. 같은 표로 디자인 전문 도서관까지 볼 수 있다.</p>
+      <p>송산문창원구 안에 있다.</p>
       <div class="info"><span>10:00–18:00 (입장 17:30까지)</span><span>월요일 휴관</span><span>NT$100</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區光復南路133號 (松山文創園區 內)</span></div></div></li>
     <li class="ev key" data-t="2026-12-10T16:00:00+08:00"><time>16:00</time><div>
       <h4><span class="mini">4</span>성품생활 송옌<span class="zh">誠品生活松菸</span><span class="tag-now">지금</span></h4>
-      <p>서점·생활용품 편집 매장. 2층 문구관이 볼만하다.</p>
+      <p>송산문창원구 바로 옆 건물.</p>
       <div class="info"><span>매장 11:00–22:00</span><span>3층 서점 24시간</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區菸廠路88號</span></div>
       <div class="act"><a class="btn" data-q="誠品生活松菸店">구글맵</a></div></div></li>
@@ -493,7 +499,7 @@ footer p+p{margin-top:6px}
       <div class="info"><span>약 60분</span><span>松山車站(송산역) 정류장에서 하차</span></div></div></li>
     <li class="ev key" data-t="2026-12-11T18:30:00+08:00"><time>18:30</time><div>
       <h4><span class="mini">7</span>라오허 야시장<span class="zh">饒河街觀光夜市</span><span class="tag-now">지금</span></h4>
-      <p>600m 일직선 한 줄이라 헤맬 일 없다. 입구 츠유궁(慈祐宮) 쪽 후자오빙(胡椒餅)부터. 금요일 19–21시가 제일 붐빈다.</p>
+      <p>600m 일직선 한 줄이라 헤맬 일 없다. 금요일 19–21시가 제일 붐빈다.</p>
       <div class="info"><span>17:00–24:00</span><span>현금 · 잔돈 준비</span><span><span class="ln g">G</span> 송산역 5번 출구</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市松山區饒河街 (八德路四段 入口)</span></div>
       <div class="act"><button class="btn" data-show="rh">주소 보여주기</button><a class="btn" data-q="饒河街觀光夜市">구글맵</a></div></div></li>
@@ -545,7 +551,7 @@ footer p+p{margin-top:6px}
       <p>택스리펀은 짐 부치기 전에 카운터나 키오스크에서.</p></div></li>
     <li class="ev key" data-t="2026-12-12T15:30:00+08:00"><time>15:30</time><div>
       <h4><span class="who three">3명</span><span class="mini">10</span>샹산 야경<span class="zh">象山步道</span><span class="tag-now">지금</span></h4>
-      <p>101 바로 뒤 언덕. 돌계단이라 가파르지만 짧다. 17시쯤 해 지니까 그 전에 올라가서 해 지는 것부터 야경까지 보기. 사진 명소는 여섯 바위(六巨石).</p>
+      <p>17시쯤 해 지니까 그 전에 올라가기.</p>
       <div class="info"><span>24시간 · 무료</span><span>전망대까지 20–30분</span><span><span class="ln taxi">택시</span> 숙소에서 15분 정도</span><span><span class="ln r">R</span> 샹산역 2번 출구</span></div>
       <div class="addr"><span>입구</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區 象山步道 (象山公園 旁)</span></div>
       <div class="act"><button class="btn" data-show="xs">주소 보여주기</button><a class="btn" data-q="象山步道">구글맵</a></div></div></li>
@@ -582,7 +588,7 @@ footer p+p{margin-top:6px}
     <li class="leg"><span></span><div class="lg"><span class="ln taxi">택시</span> 10분 정도, 또는 지하철 <span class="ln bl">BL</span> → <span class="ln r">R</span> 둥먼역 5번 출구 <span class="dur">약 20분</span></div></li>
     <li class="ev key" data-t="2026-12-13T12:00:00+08:00"><time>12:00</time><div>
       <h4><span class="mini">12</span>융캉제 산책<span class="zh">永康街</span><span class="tag-now">지금</span></h4>
-      <p>카페·디저트·기념품 골목. 망고빙수, 총유빙(蔥油餅) 같은 간식으로 마무리.</p>
+      <p>간식 먹으면서 천천히 걷기.</p>
       <div class="info"><span><span class="ln r">R</span> 둥먼역 5번 출구에서 2분</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區永康街 (捷運東門站 5號出口)</span></div>
       <div class="act"><button class="btn" data-show="yk">주소 보여주기</button><a class="btn" data-q="永康街">구글맵</a></div></div></li>
@@ -911,6 +917,9 @@ footer p+p{margin-top:6px}
       '<div class="btns">'+(p.tbd?'':'<button class="btn" data-show="'+st.k+'">주소 보여주기</button>')+'<a class="btn" target="_blank" rel="noopener" href="'+gmaps(p.q||p.zh)+'">구글맵</a></div>';});
 
   document.querySelectorAll('.ev .mini').forEach(function(m){var t=m.textContent.trim();Object.keys(P).forEach(function(k){if(P[k].n===t)m.style.setProperty('--pc',PC[k]);});});
+
+  var ABOUT={"2026-12-09T15:00:00+08:00": ["1983년에 문 연 대만 첫 공립 현대미술관. 타이베이 비엔날레가 열리는 곳.", "건물은 대만 건축가 가오얼판(高而潘) 설계. 흰 상자를 우물 정(井)자로 엇갈려 쌓은 모양이라 건물만 봐도 볼거리.", "전시는 수시로 바뀌니 가기 전에 홈페이지에서 지금 하는 전시 확인."], "2026-12-09T17:30:00+08:00": ["1914년 일제강점기에 지은 술 양조장. 공장이 옮겨간 뒤 2000년대부터 문화공간이 됐다.", "붉은 벽돌 창고들 사이에 전시, 팝업, 편집숍, 카페. 라이브 공연장 Legacy도 여기 있다.", "12월엔 크리스마스 마을(11/27–1/3) 기간이라 저녁에 조명이 켜진다."], "2026-12-10T13:30:00+08:00": ["1937년에 지은 담배공장(松山菸廠). 지금은 시 지정 고적.", "긴 회랑과 중정, 바로크 정원, 생태 연못이 볼거리. 바로 옆 큰 돔은 타이베이 돔 경기장(大巨蛋).", "창고마다 전시가 바뀌니 입구 안내판에서 지금 하는 전시 확인."], "2026-12-10T14:30:00+08:00": ["대만디자인연구원(TDRI)이 운영하는 디자인 전문 전시관. 대만 산업·생활 디자인을 다룬다.", "같은 표로 디자인 전문 도서관(Not Just Library)까지. 디자인 책과 잡지를 자유롭게 볼 수 있다."], "2026-12-10T16:00:00+08:00": ["성품(誠品)은 대만 대표 서점 브랜드. 송옌점은 일본 건축가 이토 도요(伊東豊雄)가 설계한 건물에 들어 있다.", "2층 문구관과 대만 로컬 브랜드 매장이 볼만하고, 3층 서점은 24시간 연다."], "2026-12-11T14:00:00+08:00": ["19세기 말부터 금광으로 번성했던 산동네. 광산이 문 닫으며 쇠퇴했다가 영화 「비정성시(悲情城市, 1989)」로 다시 유명해졌다.", "계단길 수치루(豎崎路)의 홍등 찻집 아메이차러우(阿妹茶樓) 앞이 대표 사진 포인트.", "먹을 건 토란 경단 디저트 위위안(芋圓). 따뜻하게 먹는 게 12월엔 딱."], "2026-12-11T18:30:00+08:00": ["입구의 츠유궁(慈祐宮)은 바다의 여신 마조를 모시는 사당. 밤에 불 켜진 모습이 예쁘다.", "후자오빙(胡椒餅)은 화덕 벽에 붙여 굽는 후추 고기빵. 약재 넣고 끓인 갈비탕(藥燉排骨)도 유명하다.", "강 쪽 끝으로 나가면 무지개다리(彩虹橋)가 있다."], "2026-12-09T21:30:00+08:00": ["룽산쓰(龍山寺)는 1738년에 세운 타이베이 대표 사원. 밤에 조명 켜진 모습만 봐도 좋다.", "야시장은 광저우제·우저우제 쪽이 자정까지. 지붕 있는 화시제(華西街)의 유명 노점들은 20시쯤 닫는다.", "홍러우(西門紅樓)는 1908년에 지은 팔각 붉은 벽돌 시장 건물. 뒤편 야외 바 골목은 성소수자 친화 바가 많고 분위기가 편하다."], "2026-12-12T09:20:00+08:00": ["베이터우는 일제강점기에 개발된 온천 마을. 1913년 지은 공중목욕탕이 지금의 온천박물관이다.", "룽나이탕은 녹색 유황천이라 몸에 유황 냄새가 한동안 남는다.", "물이 꽤 뜨거우니 미지근한 탕부터 들어가고, 중간중간 나와서 물 마시기."], "2026-12-12T15:30:00+08:00": ["101 바로 뒤 해발 183m 언덕. 돌계단 1,000개 정도라 짧지만 숨차다.", "여섯 바위(六巨石)에 올라가면 101(높이 508m)이 정면으로 보인다.", "해 지기 1시간 전에 올라가면 노을부터 야경까지 한 번에 본다."], "2026-12-13T10:00:00+08:00": ["1958년 타이베이에서 작은 가게로 시작해 샤오롱바오로 세계적인 브랜드가 됐다.", "샤오롱바오, 새우볶음밥, 오이무침이 기본 조합. 번호표 받고 기다리는 동안 지하 SOGO 구경."], "2026-12-13T12:00:00+08:00": ["다안구의 먹거리·카페 골목. 소고기면, 망고빙수, 총유빙(蔥油餅) 노점이 유명하다.", "시간 남으면 중정기념당(中正紀念堂)까지 걸어서 10분 정도."]};
+  Object.keys(ABOUT).forEach(function(t){var ev=document.querySelector('.ev[data-t="'+t+'"]');if(!ev)return;var p=ev.querySelector('p');var d=document.createElement('div');d.className='about';d.innerHTML='<b>알고 가기</b><ul>'+ABOUT[t].map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';p.parentNode.insertBefore(d,p.nextSibling);});
 
   // day route boxes
   document.querySelectorAll('.rbox[data-route]').forEach(function(b){var d=b.dataset.route;
