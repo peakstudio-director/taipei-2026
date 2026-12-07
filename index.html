@@ -176,6 +176,11 @@ section{padding:44px 0 8px}
 .ev.is-now time{color:var(--live)}
 .ev .tag-now{display:none;font-size:10px;font-weight:800;color:#fff;background:var(--live);border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:2px}
 .ev.is-now .tag-now{display:inline-block}
+.opts{list-style:none;margin-top:10px;border-top:1px solid var(--rule2)}
+.opts li{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule2);font-size:13px;color:var(--ink2);line-height:1.55}
+.opts b{color:var(--ink);font-size:14px}
+.opts .zh{font-size:12px;color:var(--ink3)}
+.opts a{font-weight:700;font-size:12px}
 .leg{display:grid;grid-template-columns:52px 1fr;gap:0 14px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:12.5px;color:var(--ink2)}
 .leg .lg{line-height:1.9}
 .leg .lg .ln{margin-right:3px}
@@ -196,6 +201,7 @@ section{padding:44px 0 8px}
 .price td:nth-child(2){text-align:right;font-weight:650}
 .price td:nth-child(3){text-align:right;color:var(--ink3);width:96px}
 .phr{list-style:none}
+.phr-h{font-size:13px;font-weight:800;color:var(--ink);margin:22px 0 2px;padding-bottom:8px;border-bottom:1.5px solid var(--ink)}
 .phr li{border-bottom:1px solid var(--rule)}
 .phr button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:13px 0;cursor:pointer}
 .phr .ko{font-size:13px;color:var(--ink2)}
@@ -286,7 +292,7 @@ footer p+p{margin-top:6px}
 <section id="plan">
   <div class="sec-h"><span class="no">00</span><h2>한눈에</h2><span class="aside">누르면 그날로 이동</span></div>
   <div class="ov">
-    <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.09</b></span><span><h3>도착 · 미술관 · 화산1914</h3><p><i class="hdot"></i>숙소: 시저 메트로 (룽산쓰역)</p></span><span class="chev">›</span></a>
+    <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.09</b></span><span><h3>도착 · 미술관 · 화산1914 · 한잔</h3><p><i class="hdot"></i>숙소: 시저 메트로 (룽산쓰역) · 21시 친구 1명 합류</p></span><span class="chev">›</span></a>
     <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.10</b></span><span><h3>숙소 이동 · 송산문창원구 · 친구 합류</h3><p><i class="hdot"></i>숙소: 숙소2로 이동 (중샤오둔화역 근처)</p></span><span class="chev">›</span></a>
     <a href="#d3" style="--dc:#E5484D"><span class="d">3일차<b>12.11</b></span><span><h3>지우펀 · 라오허 야시장 · 술집</h3><p><i class="hdot"></i>숙소: 숙소2 (2박째)</p></span><span class="chev">›</span></a>
     <a href="#d4" style="--dc:#5B5BD6"><span class="d">4일차<b>12.12</b></span><span><h3>체크아웃 · 점심 · 귀국</h3><p><i class="hdot"></i>14시 공항 출발 · 18:10 비행기</p></span><span class="chev">›</span></a>
@@ -312,7 +318,7 @@ footer p+p{margin-top:6px}
 <section id="d1" class="day" style="--dc:#F76B15">
   <div class="day-h">
     <div class="meta"><span class="dn">1일차</span><span>12월 9일 수요일</span></div>
-    <h2>도착 · 미술관 · 화산1914</h2>
+    <h2>도착 · 미술관 · 화산1914 · 한잔</h2>
     <div class="sbox" data-stay="d1"></div>
     <div class="rbox" data-route="d1"></div>
     <div class="rule"></div>
@@ -353,8 +359,21 @@ footer p+p{margin-top:6px}
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市中正區八德路一段1號</span></div>
       <div class="act"><button class="btn" data-show="hs">주소 보여주기</button><a class="btn" data-q="華山1914文化創意產業園區">구글맵</a></div></div></li>
     <li class="ev" data-t="2026-12-09T19:30:00+08:00"><time>19:30</time><div>
-      <h4>저녁 → 숙소 복귀<span class="tag-now">지금</span></h4>
-      <p>중샤오신성역에서 룽산쓰역까지 BL로 갈아타지 않고 4정거장.</p></div></li>
+      <h4>저녁 → 숙소 체크인<span class="tag-now">지금</span></h4>
+      <p>중샤오신성역에서 룽산쓰역까지 BL로 4정거장, 갈아타지 않음. 맡긴 짐 찾아서 방에 올려두기.</p></div></li>
+    <li class="ev key" data-t="2026-12-09T21:00:00+08:00"><time>21:00</time><div>
+      <h4>친구 1명 먼저 도착 · 숙소에서 합류<span class="tag-now">지금</span></h4>
+      <p>공항에서 바로 오면 직달차 35분 + BL 2정거장, 숙소까지 1시간 정도. 제1터미널 직달차 막차는 22:58 무렵.</p>
+      <div class="addr"><span>숙소 주소</span><span class="zh" style="font-size:13px;color:inherit">台北市萬華區艋舺大道167號</span></div>
+      <div class="act"><button class="btn" data-show="h1">주소 보여주기</button></div></div></li>
+    <li class="ev key" data-t="2026-12-09T21:30:00+08:00"><time>21:30</time><div>
+      <h4>숙소 근처에서 한잔<span class="tag-now">지금</span></h4>
+      <p>셋 중 그날 분위기 봐서 고르기.</p>
+      <ul class="opts">
+        <li><span class="mini">8</span><div><b>룽산쓰 야시장 거리</b> <span class="zh">廣州街 · 梧州街</span><br>숙소에서 걸어서 5–10분, 자정까지. 러차오(熱炒, 볶음 안주에 맥주 마시는 대만식 술집)나 노점 안주에 대만 맥주.<br><a href="#" data-q="梧州街觀光夜市">구글맵</a></div></li>
+        <li><span class="mini">9</span><div><b>시먼 홍러우 뒤 야외 바 골목</b> <span class="zh">西門紅樓</span><br>BL 한 정거장 시먼역 1번 출구. 테라스형 바들이 새벽 2시 무렵까지 한다. 늦게 시작해도 여유.<br><a href="#" data-q="西門紅樓">구글맵</a></div></li>
+        <li><span class="mini h">숙1</span><div><b>숙소 1층 Bar 98</b><br>비 오거나 피곤하면. 23:00까지, 마지막 주문 22:00라 빨리 가야 함.</div></li>
+      </ul></div></li>
   </ol>
 </section>
 
@@ -628,17 +647,59 @@ footer p+p{margin-top:6px}
 
 <section id="talk">
   <div class="sec-h"><span class="no">05</span><h2>회화</h2><span class="aside">누르면 크게 보여줌</span></div>
+  <p class="note" style="margin-top:12px">발음은 한글로 대충 적은 것. 안 통하면 '보여주기' 눌러서 한자를 보여주면 된다.</p>
+  <h3 class="phr-h">기본</h3>
   <ul class="phr">
-    <li><button data-ko="이거 주세요" data-zh="這個，謝謝" data-py="저거, 셰셰"><span class="ko">이거 주세요</span><span class="zh">這個，謝謝</span><span class="py">저거, 셰셰</span><span class="ex">보여주기</span></button></li>
-    <li><button data-ko="얼마예요?" data-zh="多少錢？" data-py="둬샤오 첸?"><span class="ko">얼마예요?</span><span class="zh">多少錢？</span><span class="py">둬샤오 첸?</span><span class="ex">보여주기</span></button></li>
-    <li><button data-ko="카드 되나요?" data-zh="可以刷卡嗎？" data-py="커이 솨카 마?"><span class="ko">카드 되나요?</span><span class="zh">可以刷卡嗎？</span><span class="py">커이 솨카 마?</span><span class="ex">보여주기</span></button></li>
-    <li><button data-ko="고수 빼주세요" data-zh="不要香菜" data-py="부야오 샹차이"><span class="ko">고수 빼주세요</span><span class="zh">不要香菜</span><span class="py">부야오 샹차이</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="안녕하세요" data-zh="你好" data-py="니하오"><span class="ko">안녕하세요</span><span class="zh">你好</span><span class="py">니하오</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="감사합니다" data-zh="謝謝" data-py="셰셰"><span class="ko">감사합니다</span><span class="zh">謝謝</span><span class="py">셰셰</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="실례합니다 / 죄송해요" data-zh="不好意思" data-py="뿌하오이쓰"><span class="ko">실례합니다 / 죄송해요</span><span class="zh">不好意思</span><span class="py">뿌하오이쓰</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="괜찮아요, 됐어요" data-zh="不用了，謝謝" data-py="부융러, 셰셰"><span class="ko">괜찮아요, 됐어요</span><span class="zh">不用了，謝謝</span><span class="py">부융러, 셰셰</span><span class="ex">보여주기</span></button></li>
+  </ul>
+  <h3 class="phr-h">식당</h3>
+  <ul class="phr">
     <li><button data-ko="4명이에요" data-zh="四個人" data-py="쓰거 런"><span class="ko">4명이에요</span><span class="zh">四個人</span><span class="py">쓰거 런</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="메뉴판 주세요" data-zh="請給我菜單" data-py="칭 게이워 차이단"><span class="ko">메뉴판 주세요</span><span class="zh">請給我菜單</span><span class="py">칭 게이워 차이단</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="이거 주세요" data-zh="這個，謝謝" data-py="저거, 셰셰"><span class="ko">이거 주세요</span><span class="zh">這個，謝謝</span><span class="py">저거, 셰셰</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="고수 빼주세요" data-zh="不要香菜" data-py="부야오 샹차이"><span class="ko">고수 빼주세요</span><span class="zh">不要香菜</span><span class="py">부야오 샹차이</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="안 맵게 해주세요" data-zh="不要辣" data-py="부야오 라"><span class="ko">안 맵게 해주세요</span><span class="zh">不要辣</span><span class="py">부야오 라</span><span class="ex">보여주기</span></button></li>
     <li><button data-ko="먹고 갈게요 / 포장이요" data-zh="內用 / 外帶" data-py="네이융 / 와이다이"><span class="ko">먹고 갈게요 / 포장이요</span><span class="zh">內用 / 外帶</span><span class="py">네이융 / 와이다이</span><span class="ex">보여주기</span></button></li>
     <li><button data-ko="계산할게요" data-zh="我要結帳" data-py="워 야오 제장"><span class="ko">계산할게요</span><span class="zh">我要結帳</span><span class="py">워 야오 제장</span><span class="ex">보여주기</span></button></li>
-    <li><button data-ko="화장실 어디예요?" data-zh="廁所在哪裡？" data-py="처숴 짜이 나리?"><span class="ko">화장실 어디예요?</span><span class="zh">廁所在哪裡？</span><span class="py">처숴 짜이 나리?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="따로 계산할게요" data-zh="分開付" data-py="펀카이 푸"><span class="ko">따로 계산할게요</span><span class="zh">分開付</span><span class="py">펀카이 푸</span><span class="ex">보여주기</span></button></li>
+  </ul>
+  <h3 class="phr-h">술집</h3>
+  <ul class="phr">
+    <li><button data-ko="맥주 4병 주세요" data-zh="四瓶啤酒" data-py="쓰핑 피지우"><span class="ko">맥주 4병 주세요</span><span class="zh">四瓶啤酒</span><span class="py">쓰핑 피지우</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="대만 맥주 있어요?" data-zh="有台灣啤酒嗎？" data-py="여우 타이완 피지우 마?"><span class="ko">대만 맥주 있어요?</span><span class="zh">有台灣啤酒嗎？</span><span class="py">여우 타이완 피지우 마?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="잔 4개 주세요" data-zh="四個杯子" data-py="쓰거 뻬이쯔"><span class="ko">잔 4개 주세요</span><span class="zh">四個杯子</span><span class="py">쓰거 뻬이쯔</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="건배!" data-zh="乾杯！" data-py="깐뻬이!"><span class="ko">건배!</span><span class="zh">乾杯！</span><span class="py">깐뻬이!</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="몇 시까지 해요?" data-zh="營業到幾點？" data-py="잉예 다오 지뎬?"><span class="ko">몇 시까지 해요?</span><span class="zh">營業到幾點？</span><span class="py">잉예 다오 지뎬?</span><span class="ex">보여주기</span></button></li>
+  </ul>
+  <h3 class="phr-h">카페 · 버블티</h3>
+  <ul class="phr">
+    <li><button data-ko="당도 반으로요" data-zh="半糖" data-py="반탕"><span class="ko">당도 반으로요</span><span class="zh">半糖</span><span class="py">반탕</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="얼음 적게요" data-zh="少冰" data-py="샤오빙"><span class="ko">얼음 적게요</span><span class="zh">少冰</span><span class="py">샤오빙</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="얼음 빼주세요" data-zh="去冰" data-py="취빙"><span class="ko">얼음 빼주세요</span><span class="zh">去冰</span><span class="py">취빙</span><span class="ex">보여주기</span></button></li>
+  </ul>
+  <h3 class="phr-h">쇼핑</h3>
+  <ul class="phr">
+    <li><button data-ko="얼마예요?" data-zh="多少錢？" data-py="둬샤오 첸?"><span class="ko">얼마예요?</span><span class="zh">多少錢？</span><span class="py">둬샤오 첸?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="카드 되나요?" data-zh="可以刷卡嗎？" data-py="커이 솨카 마?"><span class="ko">카드 되나요?</span><span class="zh">可以刷卡嗎？</span><span class="py">커이 솨카 마?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="택스리펀 돼요?" data-zh="可以退稅嗎？" data-py="커이 투이수이 마?"><span class="ko">택스리펀 돼요?</span><span class="zh">可以退稅嗎？</span><span class="py">커이 투이수이 마?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="봉투 하나 주세요" data-zh="我要一個袋子" data-py="워 야오 이거 다이쯔"><span class="ko">봉투 하나 주세요</span><span class="zh">我要一個袋子</span><span class="py">워 야오 이거 다이쯔</span><span class="ex">보여주기</span></button></li>
+  </ul>
+  <h3 class="phr-h">이동 · 숙소</h3>
+  <ul class="phr">
     <li><button data-ko="이 주소로 가주세요" data-zh="請到這個地址" data-py="칭 다오 저거 디즈"><span class="ko">이 주소로 가주세요</span><span class="zh">請到這個地址</span><span class="py">칭 다오 저거 디즈</span><span class="ex">보여주기</span></button></li>
-    <li><button data-ko="감사합니다" data-zh="謝謝" data-py="셰셰"><span class="ko">감사합니다</span><span class="zh">謝謝</span><span class="py">셰셰</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="여기서 세워주세요" data-zh="這裡停就好" data-py="저리 팅 지우 하오"><span class="ko">여기서 세워주세요</span><span class="zh">這裡停就好</span><span class="py">저리 팅 지우 하오</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="지하철역 어디예요?" data-zh="捷運站在哪裡？" data-py="제윈잔 짜이 나리?"><span class="ko">지하철역 어디예요?</span><span class="zh">捷運站在哪裡？</span><span class="py">제윈잔 짜이 나리?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="화장실 어디예요?" data-zh="廁所在哪裡？" data-py="처숴 짜이 나리?"><span class="ko">화장실 어디예요?</span><span class="zh">廁所在哪裡？</span><span class="py">처숴 짜이 나리?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="짐 맡길 수 있나요?" data-zh="可以寄放行李嗎？" data-py="커이 지팡 싱리 마?"><span class="ko">짐 맡길 수 있나요?</span><span class="zh">可以寄放行李嗎？</span><span class="py">커이 지팡 싱리 마?</span><span class="ex">보여주기</span></button></li>
+  </ul>
+  <h3 class="phr-h">급할 때</h3>
+  <ul class="phr">
+    <li><button data-ko="도와주세요" data-zh="請幫幫我" data-py="칭 빵빵 워"><span class="ko">도와주세요</span><span class="zh">請幫幫我</span><span class="py">칭 빵빵 워</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="병원 가주세요" data-zh="請帶我去醫院" data-py="칭 다이 워 취 이위안"><span class="ko">병원 가주세요</span><span class="zh">請帶我去醫院</span><span class="py">칭 다이 워 취 이위안</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="약국 어디예요?" data-zh="藥局在哪裡？" data-py="야오쥐 짜이 나리?"><span class="ko">약국 어디예요?</span><span class="zh">藥局在哪裡？</span><span class="py">야오쥐 짜이 나리?</span><span class="ex">보여주기</span></button></li>
   </ul>
 </section>
 
@@ -701,13 +762,15 @@ footer p+p{margin-top:6px}
     ss:{n:'4',ko:'송산문창원구 · 대만 디자인 뮤지엄 · 성품생활',zh:'松山文創園區 · 台灣設計館 · 誠品生活松菸',addr:'台北市信義區光復南路133號 / 誠品: 菸廠路88號',ll:[25.0440,121.5610],q:'松山文創園區',days:'2일차 13:30–17:00',sub:'松山文創園區'},
     bus:{n:'5',ko:'1062번 버스 정류장',zh:'捷運忠孝復興站 公車站',addr:'台北市大安區復興南路一段180號 前',ll:[25.0408,121.5436],q:'捷運忠孝復興站 2號出口',days:'3일차 12:30',sub:'1062 往 九份'},
     jf:{n:'6',ko:'지우펀 라오제',zh:'九份老街',addr:'新北市瑞芳區基山街',ll:[25.1086,121.8444],q:'九份老街',days:'3일차 14:00'},
+    nm:{n:'8',ko:'룽산쓰 야시장 거리 (한잔 후보)',zh:'廣州街 · 梧州街 夜市',addr:'台北市萬華區梧州街 · 廣州街 (龍山寺 旁)',ll:[25.0366,121.4986],q:'梧州街觀光夜市',days:'1일차 21:30 · 자정까지'},
+    rhh:{n:'9',ko:'시먼 홍러우 야외 바 골목 (한잔 후보)',zh:'西門紅樓',addr:'台北市萬華區成都路10號 (西門紅樓 後方)',ll:[25.0421,121.5068],q:'西門紅樓',days:'1일차 21:30 · 새벽 2시 무렵까지'},
     rh:{n:'7',ko:'라오허 야시장',zh:'饒河街觀光夜市',addr:'台北市松山區饒河街 (八德路四段 入口)',ll:[25.0505,121.5745],q:'饒河街觀光夜市',days:'3일차 18:30'}
   };
-  var R={d1:['apt','h1','tfam','hs','h1'],d2:['h1','h2','ss','h2'],d3:['h2','bus','jf','rh','h2'],d4:['h2','apt']};
-  var PC={apt:'#3A3A38',h1:'#F76B15',tfam:'#F76B15',hs:'#F76B15',h2:'#0E9F8E',ss:'#0E9F8E',bus:'#E5484D',jf:'#E5484D',rh:'#E5484D'};
-  var FIT={d1:['h1','tfam','hs'],d3:['h2','bus','rh']};
+  var R={d1:['apt','h1','tfam','hs','h1','nm'],d2:['h1','h2','ss','h2'],d3:['h2','bus','jf','rh','h2'],d4:['h2','apt']};
+  var PC={apt:'#3A3A38',h1:'#F76B15',tfam:'#F76B15',hs:'#F76B15',h2:'#0E9F8E',ss:'#0E9F8E',bus:'#E5484D',jf:'#E5484D',rh:'#E5484D',nm:'#F76B15',rhh:'#F76B15'};
+  var FIT={d1:['h1','tfam','hs','nm','rhh'],d3:['h2','bus','rh']};
   var NOTE={d1:'공항은 지도 왼쪽 밖',d3:'지우펀은 지도 오른쪽 밖 (버스 90분)',d4:''};
-  var SHORT={apt:'공항',h1:'숙소1',tfam:'시립미술관',hs:'화산1914',h2:'숙소2',ss:'송산문창원구',bus:'1062 정류장',jf:'지우펀',rh:'라오허 야시장'};
+  var SHORT={apt:'공항',h1:'숙소1',tfam:'시립미술관',hs:'화산1914',h2:'숙소2',ss:'송산문창원구',bus:'1062 정류장',jf:'지우펀',rh:'라오허 야시장',nm:'한잔',rhh:'홍러우 바'};
   function mini(k){var p=P[k];return '<span class="mini'+(p.h?' h':'')+'" style="--pc:'+PC[k]+'">'+p.n+'</span>';}
   function gmaps(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);}
   function gdir(keys){var q=keys.map(function(k){return P[k].q||P[k].zh;});
@@ -717,7 +780,7 @@ footer p+p{margin-top:6px}
 
   // place list
   var ul=document.getElementById('places');
-  Object.keys(P).forEach(function(k){var p=P[k];var li=document.createElement('li');
+  ['apt','h1','tfam','hs','h2','ss','bus','jf','rh','nm','rhh'].forEach(function(k){var p=P[k];var li=document.createElement('li');
     li.innerHTML='<span>'+mini(k).replace('mini','mini')+'</span><div><h4>'+p.ko+'</h4><div class="zh">'+p.zh+'</div>'+
       '<div class="ad"><span>주소</span>'+(p.tbd?p.addr:'<span class="zh" style="font-size:13.5px;color:inherit;margin:0">'+p.addr+'</span>')+'</div>'+
       '<div class="days">'+p.days+'</div>'+
@@ -735,7 +798,7 @@ footer p+p{margin-top:6px}
       '<div class="ad">'+(p.tbd?'주소 확정되면 업데이트':'<span class="zh" style="font-size:13px">'+p.addr+'</span>')+'</div><div class="nt">'+st.nt+'</div>'+
       '<div class="btns">'+(p.tbd?'':'<button class="btn" data-show="'+st.k+'">주소 보여주기</button>')+'<a class="btn" target="_blank" rel="noopener" href="'+gmaps(p.q||p.zh)+'">구글맵</a></div>';});
 
-  document.querySelectorAll('.ev h4 .mini').forEach(function(m){var t=m.textContent.trim();Object.keys(P).forEach(function(k){if(P[k].n===t)m.style.setProperty('--pc',PC[k]);});});
+  document.querySelectorAll('.ev .mini').forEach(function(m){var t=m.textContent.trim();Object.keys(P).forEach(function(k){if(P[k].n===t)m.style.setProperty('--pc',PC[k]);});});
 
   // day route boxes
   document.querySelectorAll('.rbox[data-route]').forEach(function(b){var d=b.dataset.route;
@@ -746,7 +809,7 @@ footer p+p{margin-top:6px}
   var map=null,markers={},lines={};
   var DAYC={d1:'#F76B15',d2:'#0E9F8E',d3:'#E5484D',d4:'#5B5BD6'};
   var mapRoute=document.getElementById('mapRoute');
-  function cityBounds(){return L.latLngBounds(['h1','tfam','hs','h2','ss','bus','rh'].map(function(k){return P[k].ll;}));}
+  function cityBounds(){return L.latLngBounds(['h1','tfam','hs','h2','ss','bus','rh','nm'].map(function(k){return P[k].ll;}));}
   var curDay='all';
   function setDay(d){
     curDay=d;
@@ -754,7 +817,7 @@ footer p+p{margin-top:6px}
     mapRoute.innerHTML=d==='all'?'<span>공항과 지우펀은 지도 밖. 날짜를 누르면 그날 루트만 보인다.</span>':routeHTML(R[d])+'<span style="width:100%;font-size:12.5px">숙소: <b>'+STAY[d].t+'</b></span>'+(NOTE[d]?'<span style="color:var(--ink3);font-size:12px;width:100%">'+NOTE[d]+'</span>':'');
     if(!map)return;
     Object.keys(lines).forEach(function(x){var on=(d==='all'||d===x);lines[x].setStyle({opacity:on?(d==='all'?.6:1):0});});
-    Object.keys(markers).forEach(function(k){var on=d==='all'||R[d].indexOf(k)>-1;markers[k].getElement()&&markers[k].getElement().firstChild.classList.toggle('dim',!on);});
+    Object.keys(markers).forEach(function(k){var on=d==='all'||R[d].indexOf(k)>-1||(d==='d1'&&k==='rhh');markers[k].getElement()&&markers[k].getElement().firstChild.classList.toggle('dim',!on);});
     if(d==='all')map.fitBounds(cityBounds(),{padding:[28,28]});
     else map.fitBounds(L.latLngBounds((FIT[d]||R[d]).map(function(k){return P[k].ll;})),{padding:[40,40]});
   }
