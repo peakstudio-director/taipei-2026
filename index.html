@@ -46,6 +46,11 @@ a{color:inherit}
 .facts dt{font-size:11px;color:var(--ink3)}
 .facts dd{font-size:15px;font-weight:700;letter-spacing:-.02em;margin-top:2px}
 
+.todo{display:block;margin-top:16px;text-decoration:none;border:1.5px solid #E5484D;border-radius:14px;padding:14px 16px;background:#FFF5F5}
+.todo .tg{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:#E5484D;border-radius:5px;padding:2px 7px}
+.todo b{display:block;font-size:16.5px;font-weight:780;letter-spacing:-.02em;margin-top:8px}
+.todo .d{display:block;font-size:12.5px;color:var(--ink2);margin-top:2px}
+.todo .go{display:inline-block;margin-top:10px;font-size:13px;font-weight:750;color:#E5484D}
 /* nav */
 nav.tabs{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--rule)}
 nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
@@ -282,6 +287,12 @@ footer p+p{margin-top:6px}
     <div><dt>대만달러 1</dt><dd>≈ 40원</dd></div>
     <div><dt>시차</dt><dd>1시간 느림</dd></div>
   </dl>
+  <a class="todo" id="twacCard" href="https://twac.immigration.gov.tw/" target="_blank" rel="noopener">
+    <span class="tg">출발 전 필수</span>
+    <b>대만 온라인 입국신고 (TWAC)</b>
+    <span class="d">각자 1명씩 · 입국 7일 전부터 · 무료 · 이메일 인증 후 5분</span>
+    <span class="go">입국신고 하러 가기 →</span>
+  </a>
 </header>
 
 <nav class="tabs" aria-label="목차">
@@ -358,6 +369,7 @@ footer p+p{margin-top:6px}
     <li class="ev" data-t="2026-12-09T09:45:00+08:00"><time>09:45</time><div>
       <h4><span class="mini">1</span>타오위안공항 제1터미널 도착 · 입국<span class="tag-now">지금</span></h4>
       <p>온라인 입국신고(TWAC)를 미리 내두면 종이 신고서 없이 통과.</p>
+      <div class="act"><a class="btn" href="https://twac.immigration.gov.tw/" target="_blank" rel="noopener">온라인 입국신고 사이트</a></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">桃園市大園區航站南路9號</span></div></div></li>
     <li class="leg"><span></span><div class="lg"><span class="ln a">공항</span> 공항철도 직달차(보라색) 공항 제1터미널역 → 타이베이역 <span class="dur">35분 · NT$160</span></div></li>
     <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 타이베이역 → 룽산쓰역, 2정거장 · 2번 출구로 나와 걸어서 3분 <span class="dur">약 10분</span></div></li>
@@ -800,7 +812,7 @@ footer p+p{margin-top:6px}
   <p class="note" style="margin:10px 0 2px">체크한 건 각자 폰에 저장된다.</p>
   <ul class="check" id="checklist">
     <li><label><input type="checkbox" data-k="passport"><span>여권<small>남은 유효기간 6개월 이상</small></span></label></li>
-    <li><label><input type="checkbox" data-k="twac"><span>온라인 입국신고 (TWAC)<small>입국 7일 전부터 · 무료 · twac.immigration.gov.tw (돈 받는 대행 사이트 주의)</small></span></label></li>
+    <li><label><input type="checkbox" data-k="twac"><span>온라인 입국신고 (TWAC)<small>입국 7일 전부터 · 무료 · <a href="https://twac.immigration.gov.tw/" target="_blank" rel="noopener" style="color:#E5484D;font-weight:700">twac.immigration.gov.tw 바로가기</a> (돈 받는 대행 사이트 주의)</small></span></label></li>
     <li><label><input type="checkbox" data-k="esim"><span>이심(eSIM) 또는 로밍</span></label></li>
     <li><label><input type="checkbox" data-k="card"><span>해외결제 되는 카드<small>지하철 개찰구에 찍는 용 · 애플페이 등록해 두면 편함</small></span></label></li>
     <li><label><input type="checkbox" data-k="cash"><span>현금 NT$3,000–5,000</span></label></li>
@@ -963,6 +975,7 @@ footer p+p{margin-top:6px}
 
   // live status
   var now=new Date();var q=new URLSearchParams(location.search).get('now');if(q)now=new Date(q);
+  if(now>new Date('2026-12-10T23:59:00+08:00')){var tc=document.getElementById('twacCard');if(tc)tc.style.display='none';}
   var evs=[].slice.call(document.querySelectorAll('.ev[data-t]')),t=evs.map(function(e){return new Date(e.dataset.t);});
   var st1=document.getElementById('st1'),st2=document.getElementById('st2'),status=document.getElementById('status'),fab=document.getElementById('fab'),fabt=document.getElementById('fabt');
   function title(e){var h=e.querySelector('h4').cloneNode(true);h.querySelectorAll('.mini,.zh,.tag-now').forEach(function(x){x.remove();});return h.textContent.trim();}
