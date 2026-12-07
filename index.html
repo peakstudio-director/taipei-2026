@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>경한없는 경한팀 · 타이베이 12월 9–12일</title>
+<title>경한없는 경한팀 · 타이베이 12월 9–13일</title>
 <meta name="color-scheme" content="light only">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#FFFFFF">
-<meta name="description" content="타이베이 3박 4일 일정표 · 지도 · 주소 · 교통">
-<meta property="og:title" content="경한없는 경한팀 · 타이베이 3박 4일">
+<meta name="description" content="타이베이 4박 5일 일정표 · 지도 · 주소 · 교통">
+<meta property="og:title" content="경한없는 경한팀 · 타이베이 4박 5일">
 <meta property="og:description" content="일정 · 숙소 · 지도 · 주소 · 교통 한 페이지에">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
@@ -71,6 +71,20 @@ section{padding:44px 0 8px}
 .ov p{font-size:13px;color:var(--ink2)}
 .ov .chev{color:var(--ink3)}
 
+.crew{margin:18px 0 6px;border:1px solid var(--rule);border-radius:16px;padding:14px 12px 8px;background:var(--card)}
+.cr-h,.cr-r{display:grid;grid-template-columns:44px repeat(5,1fr);column-gap:3px;align-items:center}
+.cr-h span{font-size:11px;color:var(--ink3);text-align:center;line-height:1.2}
+.cr-h span b{display:block;font-size:15px;color:var(--ink);font-weight:750}
+.cr-r{grid-template-rows:auto;margin-top:8px;position:relative}
+.cr-r .nm{grid-column:1;grid-row:1 / 3;font-size:13px;font-weight:750}
+.cr-r i{grid-row:1;height:10px;border-radius:5px;background:var(--ink)}
+.cr-r em{grid-row:2;font-style:normal;font-size:10.5px;color:var(--ink2);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cr-r.stay{margin-top:12px;padding-top:10px;border-top:1px solid var(--rule)}
+.cr-r.stay b{grid-row:1;font-size:11px;font-weight:750;text-align:center;border-radius:6px;padding:4px 0;background:#fff;border:1.5px solid var(--ink)}
+.cr-r.stay .s1{border-color:#F76B15;color:#F76B15}.cr-r.stay .s2{border-color:#0E9F8E;color:#0E9F8E}.cr-r.stay .s3{border-style:dashed;color:var(--ink3);border-color:var(--ink3)}
+.who{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--ink);border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+.who.me{background:#5B5BD6}.who.three{background:#3A3A38}
+.rbox .trk+.trk{margin-top:12px;padding-top:12px;border-top:1px solid var(--rule)}
 /* real map */
 .chips{display:flex;gap:6px;margin:16px 0 10px;overflow-x:auto;scrollbar-width:none}
 .chips button{flex:none;appearance:none;border:1px solid var(--rule);background:#fff;color:var(--ink2);font:inherit;font-size:13px;font-weight:650;padding:7px 13px;border-radius:999px;cursor:pointer}
@@ -251,11 +265,11 @@ footer p+p{margin-top:6px}
 <header class="cover wrap" id="top">
   <div class="cover-top">
     <span class="eyebrow">여행 계획서 · 대만 타이베이</span>
-    <span class="eyebrow">12월 9일 – 12일</span>
+    <span class="eyebrow">12월 9일 – 13일</span>
   </div>
   <h1 class="title">경한없는<br>경한팀</h1>
   <div class="title-zh zh">臺北 · 2026</div>
-  <p class="tagline">타이베이 3박 4일 일정표</p>
+  <p class="tagline">타이베이 4박 5일 일정표</p>
   <p class="sub">미술관 · 디자인 · 지우펀 · 야시장</p>
   <a class="status" id="status" href="#d1">
     <span class="dot"></span>
@@ -263,7 +277,7 @@ footer p+p{margin-top:6px}
     <span class="arrow">→</span>
   </a>
   <dl class="facts">
-    <div><dt>기간</dt><dd>3박 4일</dd></div>
+    <div><dt>기간</dt><dd>4박 5일</dd></div>
     <div><dt>인원</dt><dd>남자 4명</dd></div>
     <div><dt>대만달러 1</dt><dd>≈ 40원</dd></div>
     <div><dt>시차</dt><dd>1시간 느림</dd></div>
@@ -278,6 +292,7 @@ footer p+p{margin-top:6px}
     <a href="#d2">2일차</a>
     <a href="#d3">3일차</a>
     <a href="#d4">4일차</a>
+    <a href="#d5">5일차</a>
     <a href="#book">항공·숙소</a>
     <a href="#move">교통</a>
     <a href="#money">돈</a>
@@ -291,11 +306,20 @@ footer p+p{margin-top:6px}
 
 <section id="plan">
   <div class="sec-h"><span class="no">00</span><h2>한눈에</h2><span class="aside">누르면 그날로 이동</span></div>
+  <div class="crew">
+    <div class="cr-h"><span></span><span>수<b>9</b></span><span>목<b>10</b></span><span>금<b>11</b></span><span>토<b>12</b></span><span>일<b>13</b></span></div>
+    <div class="cr-r"><span class="nm">환희</span><i style="grid-column:2 / 6"></i><em style="grid-column:2 / 6">수 08:00 출발 · 토 18:10 귀국</em></div>
+    <div class="cr-r"><span class="nm">석형</span><i style="grid-column:2 / 7"></i><em style="grid-column:2 / 7">수 21시 합류 · 일 귀국</em></div>
+    <div class="cr-r"><span class="nm">산수</span><i style="grid-column:3 / 7"></i><em style="grid-column:3 / 7">목 오후 합류 · 일 귀국</em></div>
+    <div class="cr-r"><span class="nm">원석</span><i style="grid-column:3 / 7"></i><em style="grid-column:3 / 7">목 오후 합류 · 일 귀국</em></div>
+    <div class="cr-r stay"><span class="nm">숙소</span><b class="s1" style="grid-column:2 / 3">숙소1</b><b class="s2" style="grid-column:3 / 5">숙소2</b><b class="s3" style="grid-column:5 / 6">확인</b></div>
+  </div>
   <div class="ov">
-    <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.09</b></span><span><h3>도착 · 미술관 · 화산1914 · 한잔</h3><p><i class="hdot"></i>숙소: 시저 메트로 (룽산쓰역) · 21시 친구 1명 합류</p></span><span class="chev">›</span></a>
-    <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.10</b></span><span><h3>숙소 이동 · 송산문창원구 · 친구 합류</h3><p><i class="hdot"></i>숙소: 숙소2로 이동 (중샤오둔화역 근처)</p></span><span class="chev">›</span></a>
+    <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.09</b></span><span><h3>도착 · 미술관 · 화산1914 · 한잔</h3><p><i class="hdot"></i>숙소: 시저 메트로 (룽산쓰역) · 21시 석형 합류</p></span><span class="chev">›</span></a>
+    <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.10</b></span><span><h3>숙소 이동 · 송산문창원구 · 산수·원석 합류</h3><p><i class="hdot"></i>숙소: 숙소2로 이동 (중샤오둔화역 근처)</p></span><span class="chev">›</span></a>
     <a href="#d3" style="--dc:#E5484D"><span class="d">3일차<b>12.11</b></span><span><h3>지우펀 · 라오허 야시장 · 술집</h3><p><i class="hdot"></i>숙소: 숙소2 (2박째)</p></span><span class="chev">›</span></a>
-    <a href="#d4" style="--dc:#5B5BD6"><span class="d">4일차<b>12.12</b></span><span><h3>체크아웃 · 점심 · 귀국</h3><p><i class="hdot"></i>14시 공항 출발 · 18:10 비행기</p></span><span class="chev">›</span></a>
+    <a href="#d4" style="--dc:#5B5BD6"><span class="d">4일차<b>12.12</b></span><span><h3>환희 귀국 · 3명은 샹산 야경</h3><p><i class="hdot"></i>환희 14시 공항 · 3명 숙소 1박 더 (확인 필요)</p></span><span class="chev">›</span></a>
+    <a href="#d5" style="--dc:#D6409F"><span class="d">5일차<b>12.13</b></span><span><h3>딘타이펑 · 융캉제 · 귀국</h3><p><i class="hdot"></i>석형·산수·원석 · 비행기 시간 알려주면 맞춤</p></span><span class="chev">›</span></a>
   </div>
 </section>
 
@@ -307,6 +331,7 @@ footer p+p{margin-top:6px}
     <button data-d="d2">2일차</button>
     <button data-d="d3">3일차</button>
     <button data-d="d4">4일차</button>
+    <button data-d="d5">5일차</button>
   </div>
   <div id="map"><div class="fallback">지도를 불러오는 중…</div></div>
   <div class="route" id="mapRoute"></div>
@@ -362,7 +387,7 @@ footer p+p{margin-top:6px}
       <h4>저녁 → 숙소 체크인<span class="tag-now">지금</span></h4>
       <p>중샤오신성역에서 룽산쓰역까지 BL로 4정거장, 갈아타지 않음. 맡긴 짐 찾아서 방에 올려두기.</p></div></li>
     <li class="ev key" data-t="2026-12-09T21:00:00+08:00"><time>21:00</time><div>
-      <h4>친구 1명 먼저 도착 · 숙소에서 합류<span class="tag-now">지금</span></h4>
+      <h4>석형 도착 · 숙소에서 합류<span class="tag-now">지금</span></h4>
       <p>공항에서 바로 오면 직달차 35분 + BL 2정거장, 숙소까지 1시간 정도. 제1터미널 직달차 막차는 22:58 무렵.</p>
       <div class="addr"><span>숙소 주소</span><span class="zh" style="font-size:13px;color:inherit">台北市萬華區艋舺大道167號</span></div>
       <div class="act"><button class="btn" data-show="h1">주소 보여주기</button></div></div></li>
@@ -417,7 +442,7 @@ footer p+p{margin-top:6px}
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區菸廠路88號</span></div>
       <div class="act"><a class="btn" data-q="誠品生活松菸店">구글맵</a></div></div></li>
     <li class="ev" data-t="2026-12-10T17:00:00+08:00"><time>오후</time><div>
-      <h4>친구들 합류 · 숙소 체크인<span class="tag-now">지금</span></h4>
+      <h4>산수 · 원석 합류 · 숙소 체크인<span class="tag-now">지금</span></h4>
       <p>합류 시간·장소는 단톡방에서 확정.</p></div></li>
     <li class="ev key" data-t="2026-12-10T19:00:00+08:00"><time>19:00</time><div>
       <h4>저녁 식사 &amp; 바<span class="tag-now">지금</span></h4>
@@ -470,29 +495,72 @@ footer p+p{margin-top:6px}
 <section id="d4" class="day" style="--dc:#5B5BD6">
   <div class="day-h">
     <div class="meta"><span class="dn">4일차</span><span>12월 12일 토요일</span></div>
-    <h2>체크아웃 · 귀국</h2>
+    <h2>환희 귀국 · 3명은 샹산 야경</h2>
     <div class="sbox" data-stay="d4"></div>
     <div class="rbox" data-route="d4"></div>
     <div class="rule"></div>
   </div>
   <ol class="tl">
     <li class="ev" data-t="2026-12-12T10:00:00+08:00"><time>10:00</time><div>
-      <h4>체크아웃 · 짐 맡기기<span class="tag-now">지금</span></h4>
-      <p>짐은 프런트에 맡긴다.</p></div></li>
+      <h4><span class="who me">환희</span>체크아웃 · 짐 맡기기<span class="tag-now">지금</span></h4>
+      <p>짐은 프런트에 맡긴다. 나머지 3명은 숙소 연장이면 그대로.</p></div></li>
     <li class="ev key" data-t="2026-12-12T11:30:00+08:00"><time>11:30</time><div>
-      <h4>점심 · 쇼핑<span class="tag-now">지금</span></h4>
+      <h4>다같이 점심 · 쇼핑<span class="tag-now">지금</span></h4>
       <p>숙소 근처 신이·성품 일대. 택스리펀 매장에서 같은 날 NT$2,000 이상 사면 여권 보여주고 환급 서류 받기.</p></div></li>
     <li class="ev key" data-t="2026-12-12T14:00:00+08:00"><time>14:00</time><div>
-      <h4>숙소에서 짐 찾고 공항으로 출발<span class="tag-now">지금</span></h4>
+      <h4><span class="who me">환희</span>짐 찾고 공항으로 출발<span class="tag-now">지금</span></h4>
       <p>늦어도 14시. 비행기 3시간 전 공항 도착 기준.</p></div></li>
-    <li class="leg"><span></span><div class="lg">숙소 → 중샤오둔화역 걸어서 5분 · <span class="ln bl">BL</span> 타이베이역까지 4정거장 <span class="dur">약 20분</span></div></li>
-    <li class="leg"><span></span><div class="lg"><span class="ln a">공항</span> 직달차 타이베이역 → 공항 제1터미널역 <span class="dur">35분 · NT$160</span></div></li>
+    <li class="leg"><span></span><div class="lg">숙소 → 중샤오둔화역 걸어서 5분 · <span class="ln bl">BL</span> 타이베이역까지 4정거장 · <span class="ln a">공항</span> 직달차 35분 <span class="dur">약 1시간 · NT$160+</span></div></li>
     <li class="ev" data-t="2026-12-12T15:15:00+08:00"><time>15:15</time><div>
-      <h4><span class="mini">1</span>타오위안공항 제1터미널 · 체크인<span class="tag-now">지금</span></h4>
+      <h4><span class="who me">환희</span><span class="mini">1</span>공항 제1터미널 · 체크인<span class="tag-now">지금</span></h4>
       <p>택스리펀은 짐 부치기 전에 카운터나 키오스크에서.</p></div></li>
+    <li class="ev key" data-t="2026-12-12T15:30:00+08:00"><time>15:30</time><div>
+      <h4><span class="who three">3명</span><span class="mini">10</span>샹산 야경<span class="zh">象山步道</span><span class="tag-now">지금</span></h4>
+      <p>101 바로 뒤 언덕. 돌계단이라 가파르지만 짧다. 17시쯤 해 지니까 그 전에 올라가서 해 지는 것부터 야경까지 보기. 사진 명소는 여섯 바위(六巨石).</p>
+      <div class="info"><span>24시간 · 무료</span><span>전망대까지 20–30분</span><span><span class="ln taxi">택시</span> 숙소에서 15분 정도</span><span><span class="ln r">R</span> 샹산역 2번 출구</span></div>
+      <div class="addr"><span>입구</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區 象山步道 (象山公園 旁)</span></div>
+      <div class="act"><button class="btn" data-show="xs">주소 보여주기</button><a class="btn" data-q="象山步道">구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-12T18:10:00+08:00"><time>18:10</time><div>
-      <h4>타오위안 → 인천 · 스쿠트 TR872<span class="tag-now">지금</span></h4>
+      <h4><span class="who me">환희</span>타오위안 → 인천 · 스쿠트 TR872<span class="tag-now">지금</span></h4>
       <p>한국 시각 21:40 인천 제1터미널 도착.</p></div></li>
+    <li class="ev key" data-t="2026-12-12T18:30:00+08:00"><time>18:30</time><div>
+      <h4><span class="who three">3명</span>저녁 · 한잔<span class="tag-now">지금</span></h4>
+      <p>샹산에서 내려와 101·신이 일대에서. 숙소까지 택시 10분 거리.</p></div></li>
+  </ol>
+</section>
+
+<!-- 5일차 -->
+<section id="d5" class="day" style="--dc:#D6409F">
+  <div class="day-h">
+    <div class="meta"><span class="dn">5일차</span><span>12월 13일 일요일</span></div>
+    <h2>딘타이펑 · 융캉제 · 귀국</h2>
+    <p style="margin-top:6px;color:var(--ink2);font-size:14px">석형 · 산수 · 원석. 비행기 시간 알려주면 맞춰서 다시 짜줄게.</p>
+    <div class="sbox" data-stay="d5"></div>
+    <div class="rbox" data-route="d5"></div>
+    <div class="rule"></div>
+  </div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-13T09:30:00+08:00"><time>09:30</time><div>
+      <h4>체크아웃 · 짐 맡기기<span class="tag-now">지금</span></h4>
+      <p>짐은 프런트에 맡기고 가볍게.</p></div></li>
+    <li class="leg"><span></span><div class="lg">숙소 → 중샤오둔화역 걸어서 5분 · <span class="ln bl">BL</span> 1정거장 중샤오푸싱역 2번 출구 <span class="dur">약 10분</span></div></li>
+    <li class="ev key" data-t="2026-12-13T10:00:00+08:00"><time>10:00</time><div>
+      <h4><span class="mini">11</span>딘타이펑 SOGO 푸싱점<span class="zh">鼎泰豐 復興店</span><span class="tag-now">지금</span></h4>
+      <p>샤오롱바오 본가. 줄이 길어서 문 여는 10시에 가서 번호표부터 받기. 신이로 본점은 지금 포장만 되니 여기로.</p>
+      <div class="info"><span>일 10:00–20:30</span><span><span class="ln bl">BL</span> 중샤오푸싱역 2번 출구</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區忠孝東路三段300號 B2 (SOGO 復興館)</span></div>
+      <div class="act"><button class="btn" data-show="dtf">주소 보여주기</button><a class="btn" data-q="鼎泰豐 復興店 SOGO">구글맵</a></div></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln taxi">택시</span> 10분 정도, 또는 지하철 <span class="ln bl">BL</span> → <span class="ln r">R</span> 둥먼역 5번 출구 <span class="dur">약 20분</span></div></li>
+    <li class="ev key" data-t="2026-12-13T12:00:00+08:00"><time>12:00</time><div>
+      <h4><span class="mini">12</span>융캉제 산책<span class="zh">永康街</span><span class="tag-now">지금</span></h4>
+      <p>카페·디저트·기념품 골목. 망고빙수, 총유빙(蔥油餅) 같은 간식으로 마무리.</p>
+      <div class="info"><span><span class="ln r">R</span> 둥먼역 5번 출구에서 2분</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區永康街 (捷運東門站 5號出口)</span></div>
+      <div class="act"><button class="btn" data-show="yk">주소 보여주기</button><a class="btn" data-q="永康街">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-13T14:00:00+08:00"><time>비행<br>3시간 전</time><div>
+      <h4>숙소에서 짐 찾고 공항으로<span class="tag-now">지금</span></h4>
+      <p>숙소에서 공항 제1터미널까지 1시간 정도. 비행기 3시간 전에 숙소에서 출발하면 넉넉하다. 터미널은 항공사마다 다르니 전자항공권 확인.</p></div></li>
+    <li class="leg"><span></span><div class="lg">숙소 → 중샤오둔화역 · <span class="ln bl">BL</span> 타이베이역 4정거장 · <span class="ln a">공항</span> 직달차 35–39분 <span class="dur">약 1시간 · NT$160+</span></div></li>
   </ol>
 </section>
 
@@ -514,7 +582,8 @@ footer p+p{margin-top:6px}
       <div class="right"><div class="code">인천</div><div class="tm">21:40</div><div class="pl">제1터미널</div></div>
     </div>
   </div>
-  <p class="note">시각은 모두 현지 기준. 편명·터미널은 운항 시간표로 맞춘 것이라 각자 전자항공권과 한 번 대조.</p>
+  <p class="note">위 항공편은 환희 기준. 시각은 모두 현지 기준이고, 편명·터미널은 운항 시간표로 맞춘 것이라 전자항공권과 한 번 대조.</p>
+  <p class="note">석형(수 21시 도착 · 일 귀국), 산수·원석(목 도착 · 일 귀국) 항공편은 알려주면 추가.</p>
 
   <div class="stay">
     <div class="when">1박 · 12월 9일 수 → 10일 목</div>
@@ -737,7 +806,7 @@ footer p+p{margin-top:6px}
 <footer>
   <p>운영시간·요금·환율은 12월 6–7일 각 공식 사이트 기준. 현지에서 바뀔 수 있음.</p>
   <p>지도 © Esri · OpenStreetMap 기여자</p>
-  <p>경한없는 경한팀 · 타이베이 2026년 12월 9–12일</p>
+  <p>경한없는 경한팀 · 타이베이 2026년 12월 9–13일</p>
 </footer>
 </main>
 
@@ -764,13 +833,18 @@ footer p+p{margin-top:6px}
     jf:{n:'6',ko:'지우펀 라오제',zh:'九份老街',addr:'新北市瑞芳區基山街',ll:[25.1086,121.8444],q:'九份老街',days:'3일차 14:00'},
     nm:{n:'8',ko:'룽산쓰 야시장 거리 (한잔 후보)',zh:'廣州街 · 梧州街 夜市',addr:'台北市萬華區梧州街 · 廣州街 (龍山寺 旁)',ll:[25.0366,121.4986],q:'梧州街觀光夜市',days:'1일차 21:30 · 자정까지'},
     rhh:{n:'9',ko:'시먼 홍러우 야외 바 골목 (한잔 후보)',zh:'西門紅樓',addr:'台北市萬華區成都路10號 (西門紅樓 後方)',ll:[25.0421,121.5068],q:'西門紅樓',days:'1일차 21:30 · 새벽 2시 무렵까지'},
+    xs:{n:'10',ko:'샹산 야경 (象山步道)',zh:'象山步道',addr:'台北市信義區 象山步道 入口 (象山公園 旁)',ll:[25.0276,121.5706],q:'象山步道',days:'4일차 15:30 · 3명',sub:'捷運象山站 2號出口'},
+    dtf:{n:'11',ko:'딘타이펑 SOGO 푸싱점',zh:'鼎泰豐 復興店',addr:'台北市大安區忠孝東路三段300號 B2',ll:[25.0418,121.5443],q:'鼎泰豐 復興店 SOGO',days:'5일차 10:00 · 3명',sub:'SOGO 復興館 B2'},
+    yk:{n:'12',ko:'융캉제',zh:'永康街',addr:'台北市大安區永康街',ll:[25.0331,121.5298],q:'永康街',days:'5일차 12:00 · 3명',sub:'捷運東門站 5號出口'},
     rh:{n:'7',ko:'라오허 야시장',zh:'饒河街觀光夜市',addr:'台北市松山區饒河街 (八德路四段 入口)',ll:[25.0505,121.5745],q:'饒河街觀光夜市',days:'3일차 18:30'}
   };
-  var R={d1:['apt','h1','tfam','hs','h1','nm'],d2:['h1','h2','ss','h2'],d3:['h2','bus','jf','rh','h2'],d4:['h2','apt']};
-  var PC={apt:'#3A3A38',h1:'#F76B15',tfam:'#F76B15',hs:'#F76B15',h2:'#0E9F8E',ss:'#0E9F8E',bus:'#E5484D',jf:'#E5484D',rh:'#E5484D',nm:'#F76B15',rhh:'#F76B15'};
-  var FIT={d1:['h1','tfam','hs','nm','rhh'],d3:['h2','bus','rh']};
-  var NOTE={d1:'공항은 지도 왼쪽 밖',d3:'지우펀은 지도 오른쪽 밖 (버스 90분)',d4:''};
-  var SHORT={apt:'공항',h1:'숙소1',tfam:'시립미술관',hs:'화산1914',h2:'숙소2',ss:'송산문창원구',bus:'1062 정류장',jf:'지우펀',rh:'라오허 야시장',nm:'한잔',rhh:'홍러우 바'};
+  var TR={d1:[{k:['apt','h1','tfam','hs','h1','nm']}],d2:[{k:['h1','h2','ss','h2']}],d3:[{k:['h2','bus','jf','rh','h2']}],d4:[{who:'환희',c:'me',k:['h2','apt']},{who:'3명',c:'three',k:['h2','xs','h2']}],d5:[{who:'3명',c:'three',k:['h2','dtf','yk','h2','apt']}]};
+  var R={};Object.keys(TR).forEach(function(d){R[d]=[];TR[d].forEach(function(t){t.k.forEach(function(k){if(R[d].indexOf(k)<0)R[d].push(k);});});});
+  function trHTML(d,btn){return TR[d].map(function(t){return '<div class="trk">'+(t.who?'<span class="who '+t.c+'">'+t.who+'</span>':'')+'<div class="route">'+routeHTML(t.k)+'</div>'+(btn?'<div class="btns"><a class="btn" target="_blank" rel="noopener" href="'+gdir(t.k)+'">구글맵 경로로 열기</a>'+(t===TR[d][TR[d].length-1]?'<a class="btn" href="#where" data-day="'+d+'">지도에서 보기</a>':'')+'</div>':'')+'</div>';}).join('');}
+  var PC={apt:'#3A3A38',h1:'#F76B15',tfam:'#F76B15',hs:'#F76B15',h2:'#0E9F8E',ss:'#0E9F8E',bus:'#E5484D',jf:'#E5484D',rh:'#E5484D',nm:'#F76B15',rhh:'#F76B15',xs:'#5B5BD6',dtf:'#D6409F',yk:'#D6409F'};
+  var FIT={d1:['h1','tfam','hs','nm','rhh'],d4:['h2','xs'],d5:['h2','dtf','yk'],d3:['h2','bus','rh']};
+  var NOTE={d1:'공항은 지도 왼쪽 밖',d3:'지우펀은 지도 오른쪽 밖 (버스 90분)',d4:'공항은 지도 왼쪽 밖',d5:'공항은 지도 왼쪽 밖'};
+  var SHORT={apt:'공항',h1:'숙소1',tfam:'시립미술관',hs:'화산1914',h2:'숙소2',ss:'송산문창원구',bus:'1062 정류장',jf:'지우펀',rh:'라오허 야시장',nm:'한잔',rhh:'홍러우 바',xs:'샹산',dtf:'딘타이펑',yk:'융캉제'};
   function mini(k){var p=P[k];return '<span class="mini'+(p.h?' h':'')+'" style="--pc:'+PC[k]+'">'+p.n+'</span>';}
   function gmaps(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);}
   function gdir(keys){var q=keys.map(function(k){return P[k].q||P[k].zh;});
@@ -780,7 +854,7 @@ footer p+p{margin-top:6px}
 
   // place list
   var ul=document.getElementById('places');
-  ['apt','h1','tfam','hs','h2','ss','bus','jf','rh','nm','rhh'].forEach(function(k){var p=P[k];var li=document.createElement('li');
+  ['apt','h1','tfam','hs','h2','ss','bus','jf','rh','nm','rhh','xs','dtf','yk'].forEach(function(k){var p=P[k];var li=document.createElement('li');
     li.innerHTML='<span>'+mini(k).replace('mini','mini')+'</span><div><h4>'+p.ko+'</h4><div class="zh">'+p.zh+'</div>'+
       '<div class="ad"><span>주소</span>'+(p.tbd?p.addr:'<span class="zh" style="font-size:13.5px;color:inherit;margin:0">'+p.addr+'</span>')+'</div>'+
       '<div class="days">'+p.days+'</div>'+
@@ -792,7 +866,8 @@ footer p+p{margin-top:6px}
     d1:{k:'h1',lab:'오늘 밤 숙소',t:'시저 메트로 타이베이 (숙소1)',nt:'체크인 15:00 · 룽산쓰역 2번 출구에서 걸어서 3분'},
     d2:{k:'h2',lab:'오늘 밤 숙소 · 숙소 옮기는 날',t:'두 번째 숙소 (숙소2)',nt:'숙소1 12:00 체크아웃 → BL 중샤오둔화역 → 걸어서 5분 · 2박'},
     d3:{k:'h2',lab:'오늘 밤 숙소',t:'두 번째 숙소 (숙소2)',nt:'2박째 · 중샤오둔화역·국부기념관역 걸어서 5분'},
-    d4:{k:'h2',lab:'숙소',t:'숙소2 체크아웃',nt:'오전에 체크아웃하고 짐 맡김 → 14시에 찾아서 공항으로'}};
+    d4:{k:'h2',lab:'오늘 밤 숙소 · 3명',t:'숙소2 1박 더? (확인 필요)',nt:'환희는 오전 체크아웃 → 14시 공항. 석형·산수·원석은 하룻밤 더 묵는다.'},
+    d5:{k:'h2',lab:'숙소',t:'체크아웃 · 귀국',nt:'짐 맡기고 다니다가 비행기 3시간 전에 찾아서 공항으로'}};
   document.querySelectorAll('.sbox[data-stay]').forEach(function(b){var st=STAY[b.dataset.stay],p=P[st.k];
     b.innerHTML='<div class="lab">'+st.lab+'</div><h5>'+mini(st.k)+' '+st.t+'</h5>'+
       '<div class="ad">'+(p.tbd?'주소 확정되면 업데이트':'<span class="zh" style="font-size:13px">'+p.addr+'</span>')+'</div><div class="nt">'+st.nt+'</div>'+
@@ -802,21 +877,20 @@ footer p+p{margin-top:6px}
 
   // day route boxes
   document.querySelectorAll('.rbox[data-route]').forEach(function(b){var d=b.dataset.route;
-    b.innerHTML='<div class="lab">오늘 루트</div><div class="route">'+routeHTML(R[d])+'</div>'+
-      '<div class="btns"><a class="btn" target="_blank" rel="noopener" href="'+gdir(R[d])+'">구글맵 경로로 열기</a><a class="btn" href="#where" data-day="'+d+'">지도에서 보기</a></div>';});
+    b.innerHTML='<div class="lab">오늘 루트</div>'+trHTML(d,true);});
 
   // map
   var map=null,markers={},lines={};
-  var DAYC={d1:'#F76B15',d2:'#0E9F8E',d3:'#E5484D',d4:'#5B5BD6'};
+  var DAYC={d1:'#F76B15',d2:'#0E9F8E',d3:'#E5484D',d4:'#5B5BD6',d5:'#D6409F'};
   var mapRoute=document.getElementById('mapRoute');
-  function cityBounds(){return L.latLngBounds(['h1','tfam','hs','h2','ss','bus','rh','nm'].map(function(k){return P[k].ll;}));}
+  function cityBounds(){return L.latLngBounds(['h1','tfam','hs','h2','ss','bus','rh','nm','xs','yk'].map(function(k){return P[k].ll;}));}
   var curDay='all';
   function setDay(d){
     curDay=d;
     document.querySelectorAll('#chips button').forEach(function(b){var on=b.dataset.d===d;b.classList.toggle('on',on);b.style.background=on&&DAYC[b.dataset.d]?DAYC[b.dataset.d]:'';b.style.borderColor=on&&DAYC[b.dataset.d]?DAYC[b.dataset.d]:'';});
-    mapRoute.innerHTML=d==='all'?'<span>공항과 지우펀은 지도 밖. 날짜를 누르면 그날 루트만 보인다.</span>':routeHTML(R[d])+'<span style="width:100%;font-size:12.5px">숙소: <b>'+STAY[d].t+'</b></span>'+(NOTE[d]?'<span style="color:var(--ink3);font-size:12px;width:100%">'+NOTE[d]+'</span>':'');
+    mapRoute.innerHTML=d==='all'?'<span>공항과 지우펀은 지도 밖. 날짜를 누르면 그날 루트만 보인다.</span>':trHTML(d,false)+'<span style="width:100%;font-size:12.5px">숙소: <b>'+STAY[d].t+'</b></span>'+(NOTE[d]?'<span style="color:var(--ink3);font-size:12px;width:100%">'+NOTE[d]+'</span>':'');
     if(!map)return;
-    Object.keys(lines).forEach(function(x){var on=(d==='all'||d===x);lines[x].setStyle({opacity:on?(d==='all'?.6:1):0});});
+    Object.keys(lines).forEach(function(x){var on=(d==='all'||d===x);lines[x].forEach(function(l){l.setStyle({opacity:on?(d==='all'?.6:1):0});});});
     Object.keys(markers).forEach(function(k){var on=d==='all'||R[d].indexOf(k)>-1||(d==='d1'&&k==='rhh');markers[k].getElement()&&markers[k].getElement().firstChild.classList.toggle('dim',!on);});
     if(d==='all')map.fitBounds(cityBounds(),{padding:[28,28]});
     else map.fitBounds(L.latLngBounds((FIT[d]||R[d]).map(function(k){return P[k].ll;})),{padding:[40,40]});
@@ -825,7 +899,7 @@ footer p+p{margin-top:6px}
     var el=document.getElementById('map');el.innerHTML='';
     map=L.map(el,{scrollWheelZoom:false,zoomControl:true,attributionControl:true});
     L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:18,attribution:'© Esri · OpenStreetMap'}).addTo(map);
-    Object.keys(R).forEach(function(d){lines[d]=L.polyline(R[d].map(function(k){return P[k].ll;}),{color:DAYC[d],weight:4,dashArray:'7 6',opacity:.6}).addTo(map);});
+    Object.keys(TR).forEach(function(d){lines[d]=TR[d].map(function(t,i){return L.polyline(t.k.map(function(k){return P[k].ll;}),{color:DAYC[d],weight:4,dashArray:i?'2 7':'7 6',opacity:.6}).addTo(map);});});
     Object.keys(P).forEach(function(k){var p=P[k];
       var icon=L.divIcon({className:'',html:'<div class="pin'+(p.h?' h':'')+(p.tbd?' tbd':'')+'" style="--pc:'+PC[k]+'">'+p.n+'</div>',iconSize:[p.h?30:26,26],iconAnchor:p.tbd?[40,-2]:[p.h?15:13,13],popupAnchor:[0,-14]});
       markers[k]=L.marker(p.ll,{icon:icon,zIndexOffset:p.h?0:100}).addTo(map).bindPopup('<b>'+p.ko+'</b><br><span class="zh">'+p.zh+'</span><br>'+p.addr+'<br><span style="color:#8C8A85">'+p.days+'</span><br><a target="_blank" rel="noopener" href="'+gmaps(p.q||p.zh)+'">구글맵에서 열기 →</a>');
@@ -867,7 +941,7 @@ footer p+p{margin-top:6px}
   var evs=[].slice.call(document.querySelectorAll('.ev[data-t]')),t=evs.map(function(e){return new Date(e.dataset.t);});
   var st1=document.getElementById('st1'),st2=document.getElementById('st2'),status=document.getElementById('status'),fab=document.getElementById('fab'),fabt=document.getElementById('fabt');
   function title(e){var h=e.querySelector('h4').cloneNode(true);h.querySelectorAll('.mini,.zh,.tag-now').forEach(function(x){x.remove();});return h.textContent.trim();}
-  var end=new Date('2026-12-12T21:40:00+09:00');
+  var end=new Date('2026-12-13T23:59:00+08:00');
   if(now<t[0]){var days=Math.ceil((new Date('2026-12-09T00:00:00+09:00')-now)/864e5);
     st1.textContent=days>0?('출발까지 '+days+'일 남음'):'오늘 출발';st2.textContent='12월 9일 수 · 인천 제1터미널 08:00 출발';}
   else if(now>end){st1.textContent='무사히 다녀왔다';st2.textContent='타이베이 · 2026년 12월 9–12일';status.href='#plan';}
