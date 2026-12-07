@@ -78,7 +78,7 @@ section{padding:44px 0 8px}
 #map{height:380px;border-radius:16px;border:1px solid var(--rule);overflow:hidden;background:#F2F2EF;z-index:1}
 #map .fallback{display:grid;place-items:center;height:100%;font-size:13px;color:var(--ink3)}
 .pin{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--pc,var(--ink));color:#fff;font:800 12px/1 "Pretendard Variable",Pretendard,sans-serif;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3)}
-.pin.h{border-radius:7px;width:30px;font-size:11px;background:#fff;color:var(--pc);border:2.5px solid var(--pc)}
+.pin.h{border-radius:7px;width:30px;font-size:11px;background:#fff;color:var(--pc,var(--ink));border:2.5px solid var(--pc,var(--ink))}
 .pin.tbd{border-style:dashed}
 .pin.dim{opacity:.28}
 .leaflet-popup-content{font-family:"Pretendard Variable",Pretendard,sans-serif;font-size:13px;line-height:1.5;margin:12px 14px}
@@ -89,7 +89,7 @@ section{padding:44px 0 8px}
 .route b{color:var(--ink);font-weight:700}
 .route .arr{color:var(--ink3)}
 .mini{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 4px;border-radius:50%;background:var(--pc,var(--ink));color:#fff;font-size:10.5px;font-weight:800;vertical-align:1px}
-.mini.h{border-radius:5px;background:#fff;color:var(--pc);border:1.5px solid var(--pc);min-width:26px}
+.mini.h{border-radius:5px;background:#fff;color:var(--pc,var(--ink));border:1.5px solid var(--pc,var(--ink));min-width:26px}
 
 .places{list-style:none;margin-top:18px}
 .places li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid var(--rule)}
@@ -287,8 +287,8 @@ footer p+p{margin-top:6px}
   <div class="sec-h"><span class="no">00</span><h2>한눈에</h2><span class="aside">누르면 그날로 이동</span></div>
   <div class="ov">
     <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.09</b></span><span><h3>도착 · 미술관 · 화산1914</h3><p><i class="hdot"></i>숙소: 시저 메트로 (룽산쓰역)</p></span><span class="chev">›</span></a>
-    <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.10</b></span><span><h3>숙소 이동 · 송산문창원구 · 친구 합류</h3><p><i class="hdot"></i>숙소: 국부기념관역 근처로 이동</p></span><span class="chev">›</span></a>
-    <a href="#d3" style="--dc:#E5484D"><span class="d">3일차<b>12.11</b></span><span><h3>지우펀 · 라오허 야시장 · 술집</h3><p><i class="hdot"></i>숙소: 국부기념관역 근처 (2박째)</p></span><span class="chev">›</span></a>
+    <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.10</b></span><span><h3>숙소 이동 · 송산문창원구 · 친구 합류</h3><p><i class="hdot"></i>숙소: 숙소2로 이동 (중샤오둔화역 근처)</p></span><span class="chev">›</span></a>
+    <a href="#d3" style="--dc:#E5484D"><span class="d">3일차<b>12.11</b></span><span><h3>지우펀 · 라오허 야시장 · 술집</h3><p><i class="hdot"></i>숙소: 숙소2 (2박째)</p></span><span class="chev">›</span></a>
     <a href="#d4" style="--dc:#5B5BD6"><span class="d">4일차<b>12.12</b></span><span><h3>체크아웃 · 점심 · 귀국</h3><p><i class="hdot"></i>14시 공항 출발 · 18:10 비행기</p></span><span class="chev">›</span></a>
   </div>
 </section>
@@ -374,11 +374,12 @@ footer p+p{margin-top:6px}
     <li class="ev" data-t="2026-12-10T11:30:00+08:00"><time>11:30</time><div>
       <h4>체크아웃 → 두 번째 숙소로<span class="tag-now">지금</span></h4>
       <p>짐 들고 BL 한 줄로 이동, 갈아타지 않음.</p></div></li>
-    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 룽산쓰역 → 국부기념관역, 7정거장 <span class="dur">약 15분</span></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 룽산쓰역 → 중샤오둔화역, 6정거장 · 숙소까지 걸어서 5분 <span class="dur">약 20분</span></div></li>
     <li class="ev" data-t="2026-12-10T12:30:00+08:00"><time>12:30</time><div>
       <h4><span class="mini h">숙2</span>두 번째 숙소에 짐 맡기기 · 점심<span class="tag-now">지금</span></h4>
-      <p>국부기념관역 근처.</p>
-      <div class="addr"><span>주소</span>확정되면 업데이트</div></div></li>
+      <p>중샤오둔화역·국부기념관역 사이 골목, 두 역 모두 걸어서 5분 정도.</p>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區忠孝東路四段248巷6-2號</span></div>
+      <div class="act"><button class="btn" data-show="h2">주소 보여주기</button><a class="btn" data-q="台北市大安區忠孝東路四段248巷6-2號">구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-10T13:30:00+08:00"><time>13:30</time><div>
       <h4><span class="mini">4</span>송산문창원구<span class="zh">松山文創園區</span><span class="tag-now">지금</span></h4>
       <p>1937년 담배공장을 고친 디자인 단지. 건물, 연못, 바로크 정원.</p>
@@ -418,7 +419,7 @@ footer p+p{margin-top:6px}
     <li class="ev" data-t="2026-12-11T09:00:00+08:00"><time>오전</time><div>
       <h4>자유 · 늦잠<span class="tag-now">지금</span></h4>
       <p>오전은 일정 없음.</p></div></li>
-    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 국부기념관역 → 중샤오푸싱역, 2정거장 · 2번 출구 <span class="dur">약 5분</span></div></li>
+    <li class="leg"><span></span><div class="lg">숙소 → 중샤오둔화역 걸어서 5분 · <span class="ln bl">BL</span> 1정거장 중샤오푸싱역 2번 출구 <span class="dur">약 10분</span></div></li>
     <li class="ev key" data-t="2026-12-11T12:30:00+08:00"><time>12:30</time><div>
       <h4><span class="mini">5</span>1062번 버스 타고 지우펀으로<span class="tag-now">지금</span></h4>
       <p>중샤오푸싱역 2번 출구에서 40m 떨어진 정류장. 金瓜石(진과스) 방향인지 확인하고 九份老街(지우펀 라오제)에서 내린다. 탈 때·내릴 때 교통카드 찍기.</p>
@@ -465,7 +466,7 @@ footer p+p{margin-top:6px}
     <li class="ev key" data-t="2026-12-12T14:00:00+08:00"><time>14:00</time><div>
       <h4>숙소에서 짐 찾고 공항으로 출발<span class="tag-now">지금</span></h4>
       <p>늦어도 14시. 비행기 3시간 전 공항 도착 기준.</p></div></li>
-    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 국부기념관역 → 타이베이역, 5정거장 <span class="dur">약 12분</span></div></li>
+    <li class="leg"><span></span><div class="lg">숙소 → 중샤오둔화역 걸어서 5분 · <span class="ln bl">BL</span> 타이베이역까지 4정거장 <span class="dur">약 20분</span></div></li>
     <li class="leg"><span></span><div class="lg"><span class="ln a">공항</span> 직달차 타이베이역 → 공항 제1터미널역 <span class="dur">35분 · NT$160</span></div></li>
     <li class="ev" data-t="2026-12-12T15:15:00+08:00"><time>15:15</time><div>
       <h4><span class="mini">1</span>타오위안공항 제1터미널 · 체크인<span class="tag-now">지금</span></h4>
@@ -513,13 +514,19 @@ footer p+p{margin-top:6px}
       <a class="btn" href="tel:+886223066777">전화</a>
     </div>
   </div>
-  <div class="stay tbd">
+  <div class="stay">
     <div class="when">2박 · 12월 10일 목 → 12일 토</div>
-    <h3>국부기념관 근처 숙소</h3>
+    <h3>두 번째 숙소</h3>
+    <div class="zh">忠孝東路四段248巷</div>
     <dl>
-      <dt>주소</dt><dd>확정되면 업데이트</dd>
-      <dt>가는 길</dt><dd><span class="ln bl">BL</span> 국부기념관역</dd>
+      <dt>주소</dt><dd class="zh">台北市大安區忠孝東路四段248巷6-2號</dd>
+      <dt>영문 주소</dt><dd>No. 6-2, Lane 248, Sec. 4, Zhongxiao E. Rd., Da'an Dist.</dd>
+      <dt>가는 길</dt><dd><span class="ln bl">BL</span> 중샤오둔화역 또는 국부기념관역에서 걸어서 5분 정도. 중샤오둥루 4단 큰길에서 248골목(248巷)으로 들어간다.</dd>
     </dl>
+    <div class="btns">
+      <button class="btn primary" data-show="h2">주소 보여주기</button>
+      <a class="btn" data-q="台北市大安區忠孝東路四段248巷6-2號">구글맵</a>
+    </div>
   </div>
 </section>
 
@@ -562,8 +569,8 @@ footer p+p{margin-top:6px}
       <!-- hotels -->
       <rect x="14" y="158" width="20" height="20" rx="5" fill="var(--ink)"/>
       <text x="24" y="172" font-size="10" font-weight="800" text-anchor="middle" style="fill:var(--paper)">1</text>
-      <rect x="326" y="158" width="20" height="20" rx="5" fill="var(--ink)"/>
-      <text x="336" y="172" font-size="10" font-weight="800" text-anchor="middle" style="fill:var(--paper)">2</text>
+      <rect x="302" y="158" width="20" height="20" rx="5" fill="var(--ink)"/>
+      <text x="312" y="172" font-size="10" font-weight="800" text-anchor="middle" style="fill:var(--paper)">2</text>
       <!-- labels -->
       <text x="14" y="196" font-size="11" font-weight="700">룽산쓰</text>
       <text x="14" y="209" font-size="9.5" class="t2">숙소1 · 시저 메트로</text>
@@ -575,7 +582,7 @@ footer p+p{margin-top:6px}
       <text x="248" y="196" font-size="11" font-weight="700" text-anchor="middle">중샤오푸싱</text>
       <text x="248" y="209" font-size="9.5" class="t2" text-anchor="middle">1062 승차</text>
       <text x="346" y="196" font-size="11" font-weight="700" text-anchor="end">국부기념관</text>
-      <text x="346" y="209" font-size="9.5" class="t2" text-anchor="end">숙소2 · 송산문창</text>
+      <text x="346" y="209" font-size="9.5" class="t2" text-anchor="end">송산문창원구</text>
     </svg>
 
     <div class="legend">
@@ -690,7 +697,7 @@ footer p+p{margin-top:6px}
     h1:{n:'숙1',h:1,ko:'시저 메트로 타이베이 (숙소1)',zh:'台北凱達大飯店',addr:'台北市萬華區艋舺大道167號',ll:[25.0333,121.4996],q:'台北凱達大飯店 艋舺大道167號',days:'1일차 숙박',sub:'龍山寺站 2號出口'},
     tfam:{n:'2',ko:'타이베이 시립미술관',zh:'臺北市立美術館',addr:'台北市中山區中山北路三段181號',ll:[25.0720,121.5247],q:'臺北市立美術館',days:'1일차 15:00'},
     hs:{n:'3',ko:'화산1914 문화창의원구',zh:'華山1914文化創意產業園區',addr:'台北市中正區八德路一段1號',ll:[25.0446,121.5292],q:'華山1914文化創意產業園區',days:'1일차 17:30'},
-    h2:{n:'숙2',h:1,tbd:1,ko:'두 번째 숙소 (숙소2)',zh:'國父紀念館站 附近',addr:'주소 확정되면 업데이트',ll:[25.0413,121.5574],q:'國父紀念館站',days:'2–3일차 숙박'},
+    h2:{n:'숙2',h:1,ko:'두 번째 숙소 (숙소2)',zh:'忠孝東路四段248巷6-2號',addr:'台北市大安區忠孝東路四段248巷6-2號',ll:[25.0408,121.5541],q:'台北市大安區忠孝東路四段248巷6-2號',days:'2–3일차 숙박 (12/10–12/12)',sub:'忠孝敦化站 · 國父紀念館站 附近'},
     ss:{n:'4',ko:'송산문창원구 · 대만 디자인 뮤지엄 · 성품생활',zh:'松山文創園區 · 台灣設計館 · 誠品生活松菸',addr:'台北市信義區光復南路133號 / 誠品: 菸廠路88號',ll:[25.0440,121.5610],q:'松山文創園區',days:'2일차 13:30–17:00',sub:'松山文創園區'},
     bus:{n:'5',ko:'1062번 버스 정류장',zh:'捷運忠孝復興站 公車站',addr:'台北市大安區復興南路一段180號 前',ll:[25.0408,121.5436],q:'捷運忠孝復興站 2號出口',days:'3일차 12:30',sub:'1062 往 九份'},
     jf:{n:'6',ko:'지우펀 라오제',zh:'九份老街',addr:'新北市瑞芳區基山街',ll:[25.1086,121.8444],q:'九份老街',days:'3일차 14:00'},
@@ -720,13 +727,15 @@ footer p+p{margin-top:6px}
 
   var STAY={
     d1:{k:'h1',lab:'오늘 밤 숙소',t:'시저 메트로 타이베이 (숙소1)',nt:'체크인 15:00 · 룽산쓰역 2번 출구에서 걸어서 3분'},
-    d2:{k:'h2',lab:'오늘 밤 숙소 · 숙소 옮기는 날',t:'국부기념관역 근처 (숙소2)',nt:'숙소1 12:00 체크아웃 → BL 7정거장 → 숙소2 (2박)'},
-    d3:{k:'h2',lab:'오늘 밤 숙소',t:'국부기념관역 근처 (숙소2)',nt:'2박째 · 국부기념관역'},
+    d2:{k:'h2',lab:'오늘 밤 숙소 · 숙소 옮기는 날',t:'두 번째 숙소 (숙소2)',nt:'숙소1 12:00 체크아웃 → BL 중샤오둔화역 → 걸어서 5분 · 2박'},
+    d3:{k:'h2',lab:'오늘 밤 숙소',t:'두 번째 숙소 (숙소2)',nt:'2박째 · 중샤오둔화역·국부기념관역 걸어서 5분'},
     d4:{k:'h2',lab:'숙소',t:'숙소2 체크아웃',nt:'오전에 체크아웃하고 짐 맡김 → 14시에 찾아서 공항으로'}};
   document.querySelectorAll('.sbox[data-stay]').forEach(function(b){var st=STAY[b.dataset.stay],p=P[st.k];
     b.innerHTML='<div class="lab">'+st.lab+'</div><h5>'+mini(st.k)+' '+st.t+'</h5>'+
       '<div class="ad">'+(p.tbd?'주소 확정되면 업데이트':'<span class="zh" style="font-size:13px">'+p.addr+'</span>')+'</div><div class="nt">'+st.nt+'</div>'+
       '<div class="btns">'+(p.tbd?'':'<button class="btn" data-show="'+st.k+'">주소 보여주기</button>')+'<a class="btn" target="_blank" rel="noopener" href="'+gmaps(p.q||p.zh)+'">구글맵</a></div>';});
+
+  document.querySelectorAll('.ev h4 .mini').forEach(function(m){var t=m.textContent.trim();Object.keys(P).forEach(function(k){if(P[k].n===t)m.style.setProperty('--pc',PC[k]);});});
 
   // day route boxes
   document.querySelectorAll('.rbox[data-route]').forEach(function(b){var d=b.dataset.route;
@@ -773,7 +782,7 @@ footer p+p{margin-top:6px}
   var ov=document.getElementById('overlay'),K=document.getElementById('ovK'),B=document.getElementById('ovBig'),S=document.getElementById('ovS');
   function open(k,big,s){K.textContent=k;B.innerHTML=big;S.textContent=s;ov.classList.add('on');}
   document.addEventListener('click',function(e){var b=e.target.closest('[data-show]');if(!b)return;var p=P[b.dataset.show];if(!p)return;
-    open('여기로 가주세요 (請到這裡)',p.zh.split(' · ')[0]+'<small>'+p.addr.split(' / ')[0]+'</small>',p.ko+(p.sub?' · '+p.sub:''));});
+    var nm=p.zh.split(' · ')[0],ad=p.addr.split(' / ')[0];open('여기로 가주세요 (請到這裡)',ad.indexOf(nm)>-1?ad:nm+'<small>'+ad+'</small>',p.ko+(p.sub?' · '+p.sub:''));});
   document.querySelectorAll('.phr button').forEach(function(b){b.addEventListener('click',function(){open(b.dataset.ko,b.dataset.zh,b.dataset.py);});});
   document.getElementById('ovClose').addEventListener('click',function(){ov.classList.remove('on');});
 
