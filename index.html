@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>타이베이 여행 · 2026년 12월 9–12일</title>
+<meta name="color-scheme" content="light only">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="description" content="감도 있게, 마지막으로. 3박 4일 타이베이 여행 계획서">
+<meta property="og:title" content="타이베이 여행 · 12월 9–12일">
+<meta property="og:description" content="감도 있게, 마지막으로. 일정 · 지도 · 주소 · 교통 한 페이지에">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{
+  --paper:#FFFFFF; --card:#F6F6F4; --ink:#121211; --ink2:#55534F; --ink3:#8C8A85;
+  --rule:rgba(18,18,17,.11); --rule2:rgba(18,18,17,.06);
+  --bl:#0070BD; --r:#E3002C; --a:#8246AF; --g:#008659; --bus:#3A3A38;
+  --live:#12A150; --w:600px; --pad:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px;background:#fff;color-scheme:light}
+body{background:var(--paper);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","PingFang TC","Noto Sans TC",system-ui,sans-serif;
+  font-size:15px;line-height:1.55;letter-spacing:-.01em;font-feature-settings:"tnum" 1;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 var(--pad)}
+.zh{font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--ink3)}
+
+/* cover */
+.cover{padding-top:calc(28px + env(safe-area-inset-top));padding-bottom:28px}
+.cover-top{display:flex;justify-content:space-between;align-items:baseline}
+.title{font-size:clamp(64px,19vw,112px);font-weight:820;letter-spacing:-.06em;line-height:1;margin:36px 0 0 -3px}
+.title-zh{font-size:15px;color:var(--ink3);margin-top:10px;letter-spacing:.3em}
+.tagline{font-size:23px;font-weight:700;letter-spacing:-.03em;margin-top:24px}
+.sub{color:var(--ink2);margin-top:6px}
+.status{margin-top:26px;display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:14px;padding:14px 16px;text-decoration:none}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--live);flex:none;box-shadow:0 0 0 4px rgba(18,161,80,.25)}
+.status b{font-weight:700}
+.status .s2{opacity:.65;font-size:13px}
+.status .arrow{margin-left:auto;opacity:.6}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px;border-top:1px solid var(--rule)}
+.facts div{padding:12px 0 0}
+.facts div+div{padding-left:12px;border-left:1px solid var(--rule)}
+.facts dt{font-size:11px;color:var(--ink3)}
+.facts dd{font-size:15px;font-weight:700;letter-spacing:-.02em;margin-top:2px}
+
+/* nav */
+nav.tabs{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--rule)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+nav.tabs .wrap::-webkit-scrollbar{display:none}
+nav.tabs a:first-child{margin-left:-12px}
+nav.tabs a{flex:none;text-decoration:none;font-size:13px;font-weight:600;color:var(--ink2);padding:7px 12px;border-radius:999px;white-space:nowrap}
+nav.tabs a.on{background:var(--ink);color:#fff}
+nav.tabs a .today{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--live);margin-left:5px;vertical-align:2px}
+
+/* sections */
+section{padding:44px 0 8px}
+.sec-h{display:flex;align-items:baseline;gap:12px;padding-bottom:14px;border-bottom:2px solid var(--ink);margin-bottom:4px}
+.sec-h .no{font-size:12px;font-weight:700;color:var(--ink3);letter-spacing:.04em}
+.sec-h h2{font-size:22px;font-weight:780;letter-spacing:-.035em}
+.sec-h .aside{margin-left:auto;font-size:12px;color:var(--ink3)}
+.note{font-size:12px;color:var(--ink3);margin-top:10px}
+
+/* overview */
+.ov a{display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center;padding:15px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.ov .d{font-size:12px;font-weight:700;color:var(--ink3);line-height:1.3}
+.ov .d b{display:block;font-size:20px;color:var(--ink);letter-spacing:-.03em}
+.ov h3{font-size:16px;font-weight:700;letter-spacing:-.025em}
+.ov p{font-size:13px;color:var(--ink2)}
+.ov .chev{color:var(--ink3)}
+
+/* real map */
+.chips{display:flex;gap:6px;margin:16px 0 10px;overflow-x:auto;scrollbar-width:none}
+.chips button{flex:none;appearance:none;border:1px solid var(--rule);background:#fff;color:var(--ink2);font:inherit;font-size:13px;font-weight:650;padding:7px 13px;border-radius:999px;cursor:pointer}
+.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+#map{height:380px;border-radius:16px;border:1px solid var(--rule);overflow:hidden;background:#F2F2EF;z-index:1}
+#map .fallback{display:grid;place-items:center;height:100%;font-size:13px;color:var(--ink3)}
+.pin{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font:800 12px/1 "Pretendard Variable",Pretendard,sans-serif;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.pin.h{border-radius:7px;width:30px;font-size:11px;background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.pin.tbd{border-style:dashed}
+.pin.dim{opacity:.28}
+.leaflet-popup-content{font-family:"Pretendard Variable",Pretendard,sans-serif;font-size:13px;line-height:1.5;margin:12px 14px}
+.leaflet-popup-content b{font-size:14px}
+.leaflet-popup-content .zh{color:var(--ink3);font-size:12px}
+.leaflet-popup-content a{font-weight:700}
+.route{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;font-size:13px;color:var(--ink2);margin-top:12px}
+.route b{color:var(--ink);font-weight:700}
+.route .arr{color:var(--ink3)}
+.mini{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 4px;border-radius:50%;background:var(--ink);color:#fff;font-size:10.5px;font-weight:800;vertical-align:1px}
+.mini.h{border-radius:5px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);min-width:26px}
+
+.places{list-style:none;margin-top:18px}
+.places li{display:grid;grid-template-columns:34px 1fr;gap:12px;padding:15px 0;border-bottom:1px solid var(--rule)}
+.places li:first-child{border-top:1px solid var(--rule)}
+.places .mini{width:26px;height:26px;font-size:12px}
+.places .mini.h{width:32px}
+.places h4{font-size:15.5px;font-weight:720;letter-spacing:-.02em}
+.places .zh{font-size:12.5px;color:var(--ink3)}
+.places .ad{font-size:13.5px;margin-top:6px}
+.places .ad span{font-size:11px;color:var(--ink3);margin-right:6px}
+.places .days{font-size:12px;color:var(--ink2);margin-top:2px}
+
+/* line badge */
+.ln{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:18px;padding:0 5px;border-radius:5px;font-size:10.5px;font-weight:800;color:#fff;letter-spacing:.02em;vertical-align:1px}
+.ln.bl{background:var(--bl)} .ln.r{background:var(--r)} .ln.a{background:var(--a)} .ln.g{background:var(--g)}
+.ln.taxi{background:#F2B705;color:#111}
+
+.mapcard{margin-top:16px;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:16px 14px 10px}
+.mapcard svg{display:block;width:100%;height:auto}
+.mapcard text{font-family:inherit;fill:var(--ink)}
+.mapcard .t2{fill:var(--ink3)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink2);padding:10px 4px 4px;border-top:1px solid var(--rule2);margin-top:6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:16px;height:4px;border-radius:2px;display:inline-block}
+
+/* flights / stays */
+.pass{background:var(--card);border:1px solid var(--rule);border-radius:16px;margin-top:16px;overflow:hidden}
+.pass-top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px dashed var(--rule);font-size:12px;color:var(--ink2)}
+.pass-top b{color:var(--ink);font-weight:700}
+.pass-main{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;padding:16px}
+.pass-main .code{font-size:28px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.pass-main .tm{font-size:15px;font-weight:700;margin-top:6px}
+.pass-main .pl{font-size:12px;color:var(--ink3)}
+.pass-main .right{text-align:right}
+.pass-main .mid{text-align:center;color:var(--ink3);font-size:12px;padding:0 8px 18px}
+.pass-main .mid .line{display:block;width:60px;height:1px;background:var(--rule);margin:6px auto 0}
+.stay{background:var(--card);border:1px solid var(--rule);border-radius:16px;margin-top:16px;padding:18px 16px}
+.stay .when{font-size:12px;font-weight:700;color:var(--ink3)}
+.stay h3{font-size:19px;font-weight:780;letter-spacing:-.03em;margin-top:6px}
+.stay .zh{color:var(--ink2);font-size:14px}
+.stay dl{display:grid;grid-template-columns:72px 1fr;gap:8px 10px;margin-top:14px;padding-top:14px;border-top:1px solid var(--rule2);font-size:13.5px}
+.stay dt{color:var(--ink3)}
+.stay.tbd{background:#fff;border-style:dashed}
+.btns{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.btn{appearance:none;border:1px solid var(--rule);background:#fff;color:var(--ink);font:inherit;font-size:13px;font-weight:600;padding:9px 13px;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* day */
+.day-h .meta{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;font-weight:700;color:var(--ink3);letter-spacing:.02em}
+.day-h h2{font-size:30px;font-weight:800;letter-spacing:-.045em;line-height:1.15;margin-top:8px}
+.day-h p{color:var(--ink2);margin-top:6px;font-size:14px}
+.day-h .rbox{margin-top:16px;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:12px 14px}
+.day-h .rbox .lab{font-size:11px;font-weight:700;color:var(--ink3)}
+.day-h .rbox .route{margin-top:6px}
+.day-h .rbox .btns{margin-top:10px}
+.day-h .rbox .btn{padding:7px 11px;font-size:12px;border-radius:8px}
+.day-h .rule{height:2px;background:var(--ink);margin-top:16px}
+.tl{list-style:none;margin-top:4px}
+.ev{display:grid;grid-template-columns:52px 1fr;gap:0 14px;padding:16px 0;border-bottom:1px solid var(--rule);position:relative}
+.ev time{font-size:15px;font-weight:750;letter-spacing:-.02em;padding-top:1px}
+.ev time small{display:block;font-size:10px;font-weight:600;color:var(--ink3)}
+.ev h4{font-size:16.5px;font-weight:720;letter-spacing:-.025em;line-height:1.35}
+.ev h4 .zh{font-size:12.5px;font-weight:500;color:var(--ink3);margin-left:6px}
+.ev h4 .mini{margin-right:6px;vertical-align:2px}
+.ev p{font-size:13.5px;color:var(--ink2);margin-top:4px}
+.ev .addr{font-size:13px;margin-top:8px;padding:8px 10px;background:var(--card);border-radius:8px}
+.ev .addr span{font-size:11px;color:var(--ink3);margin-right:6px}
+.ev .info{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:8px;font-size:12.5px;color:var(--ink2)}
+.ev .info span{display:inline-flex;align-items:center;gap:5px}
+.ev .act{display:flex;gap:6px;margin-top:10px}
+.ev .act .btn{padding:6px 10px;font-size:12px;border-radius:8px}
+.ev.key h4{font-size:18px}
+.ev.is-now::before{content:"";position:absolute;left:-12px;top:18px;bottom:18px;width:3px;border-radius:2px;background:var(--live)}
+.ev.is-now time{color:var(--live)}
+.ev .tag-now{display:none;font-size:10px;font-weight:800;color:#fff;background:var(--live);border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:2px}
+.ev.is-now .tag-now{display:inline-block}
+.leg{display:grid;grid-template-columns:52px 1fr;gap:0 14px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:12.5px;color:var(--ink2)}
+.leg .lg{line-height:1.9}
+.leg .lg .ln{margin-right:3px}
+.leg .dur{display:block;line-height:1.4;color:var(--ink3);font-size:12px}
+
+/* info blocks */
+.rows{list-style:none}
+.rows li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.rows li>b{font-weight:700;font-size:13.5px}
+.rows li p{color:var(--ink2);font-size:13.5px}
+.rows li p strong{color:var(--ink)}
+.calc{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin-top:16px;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:14px 16px}
+.calc label{font-size:11px;color:var(--ink3);font-weight:600;display:block}
+.calc input{width:100%;border:0;background:transparent;color:var(--ink);font:inherit;font-size:24px;font-weight:780;letter-spacing:-.03em;padding:2px 0;outline:none}
+.calc .eq{color:var(--ink3)}
+.price{width:100%;border-collapse:collapse;margin-top:8px;font-size:13.5px}
+.price td{padding:10px 0;border-bottom:1px solid var(--rule)}
+.price td:nth-child(2){text-align:right;font-weight:650}
+.price td:nth-child(3){text-align:right;color:var(--ink3);width:96px}
+.phr{list-style:none}
+.phr li{border-bottom:1px solid var(--rule)}
+.phr button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:13px 0;cursor:pointer}
+.phr .ko{font-size:13px;color:var(--ink2)}
+.phr .zh{font-size:19px;font-weight:600;grid-column:1}
+.phr .py{font-size:12px;color:var(--ink3);grid-column:1}
+.phr .ex{grid-row:1 / span 3;grid-column:2;align-self:center;font-size:11px;color:var(--ink3);border:1px solid var(--rule);border-radius:6px;padding:4px 7px}
+.check{list-style:none}
+.check li{border-bottom:1px solid var(--rule)}
+.check label{display:grid;grid-template-columns:24px 1fr;gap:12px;padding:13px 0;cursor:pointer;font-size:14.5px}
+.check input{appearance:none;width:20px;height:20px;border:1.5px solid var(--ink3);border-radius:6px;margin-top:1px;display:grid;place-items:center;cursor:pointer;background:#fff}
+.check input:checked{background:var(--ink);border-color:var(--ink)}
+.check input:checked::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.check input:checked + span{color:var(--ink3);text-decoration:line-through}
+.check small{display:block;font-size:12px;color:var(--ink3)}
+.prog{font-size:12px;color:var(--ink3)}
+.sos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.sos a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:12px 14px}
+.sos a b{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em}
+.sos a span{font-size:12px;color:var(--ink2)}
+.sos a.wide{grid-column:span 2}
+.sos a.wide b{font-size:16px}
+footer{padding:48px 0 calc(64px + env(safe-area-inset-bottom));font-size:12px;color:var(--ink3);border-top:1px solid var(--rule);margin-top:44px}
+footer p+p{margin-top:6px}
+
+/* overlay */
+.ov-full{position:fixed;inset:0;z-index:2000;background:#fff;display:none;flex-direction:column;justify-content:center;padding:32px 28px calc(32px + env(safe-area-inset-bottom))}
+.ov-full.on{display:flex}
+.ov-full .k{font-size:14px;color:var(--ink3)}
+.ov-full .big{font-size:clamp(32px,10vw,60px);font-weight:700;line-height:1.25;margin-top:12px;word-break:break-all;overflow-wrap:anywhere}
+.ov-full .big small{display:block;font-size:.62em;font-weight:600;margin-top:10px}
+.ov-full .s{font-size:16px;color:var(--ink2);margin-top:16px}
+.ov-full .close{position:absolute;top:calc(16px + env(safe-area-inset-top));right:16px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:1500;display:none;background:var(--ink);color:#fff;text-decoration:none;font-size:13px;font-weight:700;padding:11px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.fab.on{display:inline-flex;align-items:center;gap:8px}
+.fab i{width:7px;height:7px;border-radius:50%;background:var(--live)}
+@media (min-width:760px){:root{--pad:28px}.cover{padding-top:56px}#map{height:460px}}
+@media print{
+  nav.tabs,.fab,.ov-full,.btns,.ev .act,.status,.calc,#pack .note,.phr .ex,.chips,.sec-h .aside,#prog{display:none!important}
+  .facts{margin-top:28px}
+  .ev,.stay,.pass,.mapcard,.places li,.rbox{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<header class="cover wrap" id="top">
+  <div class="cover-top">
+    <span class="eyebrow">여행 계획서 · 대만 타이베이</span>
+    <span class="eyebrow">12월 9일 – 12일</span>
+  </div>
+  <h1 class="title">타이베이</h1>
+  <div class="title-zh zh">臺北 · 2026</div>
+  <p class="tagline">감도 있게, 마지막으로.</p>
+  <p class="sub">건축, 디자인, 로컬, 그리고 친구들과의 마지막 여행.</p>
+  <a class="status" id="status" href="#d1">
+    <span class="dot"></span>
+    <span><b id="st1">12월 9일 수요일 출발</b><br><span class="s2" id="st2">인천공항 제1터미널 · 08:00</span></span>
+    <span class="arrow">→</span>
+  </a>
+  <dl class="facts">
+    <div><dt>기간</dt><dd>3박 4일</dd></div>
+    <div><dt>인원</dt><dd>남자 4명</dd></div>
+    <div><dt>대만달러 1</dt><dd>≈ 40원</dd></div>
+    <div><dt>시차</dt><dd>1시간 느림</dd></div>
+  </dl>
+</header>
+
+<nav class="tabs" aria-label="목차">
+  <div class="wrap">
+    <a href="#plan">개요</a>
+    <a href="#where">지도·주소</a>
+    <a href="#d1">1일차</a>
+    <a href="#d2">2일차</a>
+    <a href="#d3">3일차</a>
+    <a href="#d4">4일차</a>
+    <a href="#book">항공·숙소</a>
+    <a href="#move">교통</a>
+    <a href="#money">돈</a>
+    <a href="#talk">회화</a>
+    <a href="#pack">준비물</a>
+    <a href="#sos">긴급</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="plan">
+  <div class="sec-h"><span class="no">00</span><h2>한눈에</h2><span class="aside">누르면 그날로 이동</span></div>
+  <div class="ov">
+    <a href="#d1"><span class="d">1일차<b>12.09</b></span><span><h3>혼자, 도시를 읽는 날</h3><p>도착 · 업무 · 시립미술관 · 화산1914</p></span><span class="chev">›</span></a>
+    <a href="#d2"><span class="d">2일차<b>12.10</b></span><span><h3>디자인과 브랜드</h3><p>숙소 이동 · 송산문창원구 · 디자인 뮤지엄 · 성품생활 · 친구 합류</p></span><span class="chev">›</span></a>
+    <a href="#d3"><span class="d">3일차<b>12.11</b></span><span><h3>친구들과 제대로 즐기는 날</h3><p>지우펀 · 라오허 야시장 · 술집</p></span><span class="chev">›</span></a>
+    <a href="#d4"><span class="d">4일차<b>12.12</b></span><span><h3>마무리, 그리고 귀국</h3><p>체크아웃 · 점심 · 마지막 쇼핑 · 14시 공항 출발</p></span><span class="chev">›</span></a>
+  </div>
+</section>
+
+<section id="where">
+  <div class="sec-h"><span class="no">01</span><h2>지도 · 갈 곳 주소</h2><span class="aside">핀 누르면 상세</span></div>
+  <div class="chips" id="chips">
+    <button class="on" data-d="all">전체</button>
+    <button data-d="d1">1일차</button>
+    <button data-d="d2">2일차</button>
+    <button data-d="d3">3일차</button>
+    <button data-d="d4">4일차</button>
+  </div>
+  <div id="map"><div class="fallback">지도를 불러오는 중…</div></div>
+  <div class="route" id="mapRoute"></div>
+  <ul class="places" id="places"></ul>
+  <p class="note">주소는 한자 그대로 택시 기사님께 보여주면 된다. '주소 보여주기'를 누르면 크게 뜬다.</p>
+</section>
+
+<!-- 1일차 -->
+<section id="d1" class="day">
+  <div class="day-h">
+    <div class="meta"><span>1일차</span><span>12월 9일 수요일</span></div>
+    <h2>혼자, 도시를 읽는 날</h2>
+    <p>도착해서 짐 맡기고, 일하고, 미술관과 화산1914를 걷는다.</p>
+    <div class="rbox" data-route="d1"></div>
+    <div class="rule"></div>
+  </div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-09T06:00:00+09:00"><time>06:00<small>한국</small></time><div>
+      <h4>인천공항 제1터미널 도착<span class="tag-now">지금</span></h4>
+      <p>출발 2시간 전. 수하물·보안검색 여유 있게.</p></div></li>
+    <li class="ev key" data-t="2026-12-09T08:00:00+09:00"><time>08:00<small>한국</small></time><div>
+      <h4>인천 → 타오위안 · 이스타항공 ZE881<span class="tag-now">지금</span></h4>
+      <p>2시간 45분 비행. 현지 시각 09:45 도착.</p></div></li>
+    <li class="ev" data-t="2026-12-09T09:45:00+08:00"><time>09:45</time><div>
+      <h4><span class="mini">1</span>타오위안공항 제1터미널 도착 · 입국<span class="tag-now">지금</span></h4>
+      <p>온라인 입국신고(TWAC)를 미리 내두면 종이 신고서 없이 통과.</p>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">桃園市大園區航站南路9號</span></div></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln a">공항</span> 공항철도 직달차(보라색) 공항 제1터미널역 → 타이베이역 <span class="dur">35분 · NT$160</span></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 타이베이역 → 룽산쓰역, 2정거장 · 2번 출구로 나와 걸어서 3분 <span class="dur">약 10분</span></div></li>
+    <li class="ev" data-t="2026-12-09T11:30:00+08:00"><time>11:30</time><div>
+      <h4><span class="mini h">숙1</span>시저 메트로 타이베이 · 짐 맡기기<span class="tag-now">지금</span></h4>
+      <p>체크인은 15시부터. 프런트에 짐만 맡기고 나온다.</p>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市萬華區艋舺大道167號</span></div>
+      <div class="act"><button class="btn" data-show="h1">주소 보여주기</button><a class="btn" data-q="台北凱達大飯店 艋舺大道167號">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-09T12:00:00+08:00"><time>12:00</time><div>
+      <h4>점심 · 업무<span class="tag-now">지금</span></h4>
+      <p>숙소에서 BL 한 정거장인 시먼딩 쪽 카페에서 15시까지 일한다.</p></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 룽산쓰 → 타이베이역 갈아타고 <span class="ln r">R</span> 위안산역 <span class="dur">약 25분</span></div></li>
+    <li class="ev key" data-t="2026-12-09T15:00:00+08:00"><time>15:00</time><div>
+      <h4><span class="mini">2</span>타이베이 시립미술관<span class="zh">臺北市立美術館</span><span class="tag-now">지금</span></h4>
+      <p>대만 대표 현대미술관. 흰 상자를 엇갈려 쌓은 건물 자체가 볼거리.</p>
+      <div class="info"><span>09:30–17:30</span><span>월요일 휴관</span><span>NT$30</span><span><span class="ln r">R</span> 위안산역 1번 출구</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市中山區中山北路三段181號</span></div>
+      <div class="act"><button class="btn" data-show="tfam">주소 보여주기</button><a class="btn" data-q="臺北市立美術館">구글맵</a></div></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln r">R</span> 위안산 → 타이베이역 갈아타고 <span class="ln bl">BL</span> 중샤오신성역 <span class="dur">약 20분</span></div></li>
+    <li class="ev key" data-t="2026-12-09T17:30:00+08:00"><time>17:30</time><div>
+      <h4><span class="mini">3</span>화산1914 문화창의원구<span class="zh">華山1914</span><span class="tag-now">지금</span></h4>
+      <p>1914년 양조장을 고친 복합문화공간. 팝업·전시·편집숍. 지금은 크리스마스 마을(華山聖誕村, 11/27–1/3) 기간.</p>
+      <div class="info"><span>야외 24시간 · 매장 보통 11:00–21:00</span><span>무료 입장</span><span><span class="ln bl">BL</span> 중샤오신성역 1번 출구</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市中正區八德路一段1號</span></div>
+      <div class="act"><button class="btn" data-show="hs">주소 보여주기</button><a class="btn" data-q="華山1914文化創意產業園區">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-09T19:30:00+08:00"><time>19:30</time><div>
+      <h4>저녁 → 숙소 복귀<span class="tag-now">지금</span></h4>
+      <p>중샤오신성역에서 룽산쓰역까지 BL로 갈아타지 않고 4정거장.</p></div></li>
+  </ol>
+</section>
+
+<!-- 2일차 -->
+<section id="d2" class="day">
+  <div class="day-h">
+    <div class="meta"><span>2일차</span><span>12월 10일 목요일</span></div>
+    <h2>디자인과 브랜드</h2>
+    <p>숙소를 옮기고, 송산문창원구 한 블록에서 오후를 보낸다. 저녁엔 친구들과.</p>
+    <div class="rbox" data-route="d2"></div>
+    <div class="rule"></div>
+  </div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-10T09:00:00+08:00"><time>09:00</time><div>
+      <h4>오전 업무<span class="tag-now">지금</span></h4>
+      <p>숙소에서. 체크아웃은 12시까지.</p></div></li>
+    <li class="ev" data-t="2026-12-10T11:30:00+08:00"><time>11:30</time><div>
+      <h4>체크아웃 → 두 번째 숙소로<span class="tag-now">지금</span></h4>
+      <p>짐 들고 BL 한 줄로. 갈아탈 필요 없음.</p></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 룽산쓰역 → 국부기념관역, 7정거장 <span class="dur">약 15분</span></div></li>
+    <li class="ev" data-t="2026-12-10T12:30:00+08:00"><time>12:30</time><div>
+      <h4><span class="mini h">숙2</span>두 번째 숙소에 짐 맡기기 · 점심<span class="tag-now">지금</span></h4>
+      <p>국부기념관역 근처.</p>
+      <div class="addr"><span>주소</span>확정되면 업데이트</div></div></li>
+    <li class="ev key" data-t="2026-12-10T13:30:00+08:00"><time>13:30</time><div>
+      <h4><span class="mini">4</span>송산문창원구<span class="zh">松山文創園區</span><span class="tag-now">지금</span></h4>
+      <p>1937년 담배공장을 디자인 단지로 바꾼 곳. 건물·연못·바로크 정원을 천천히.</p>
+      <div class="info"><span>실내 08:00–22:00</span><span>무료 (전시는 따로)</span><span><span class="ln bl">BL</span> 국부기념관역 5번 출구 · 걸어서 5분</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區光復南路133號</span></div>
+      <div class="act"><button class="btn" data-show="ss">주소 보여주기</button><a class="btn" data-q="松山文創園區">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-10T14:30:00+08:00"><time>14:30</time><div>
+      <h4><span class="mini">4</span>대만 디자인 뮤지엄<span class="zh">台灣設計館</span><span class="tag-now">지금</span></h4>
+      <p>송산문창원구 안. 같은 표로 디자인 전문 도서관까지 볼 수 있다.</p>
+      <div class="info"><span>10:00–18:00 (입장 17:30까지)</span><span>월요일 휴관</span><span>NT$100</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區光復南路133號 (松山文創園區 內)</span></div></div></li>
+    <li class="ev key" data-t="2026-12-10T16:00:00+08:00"><time>16:00</time><div>
+      <h4><span class="mini">4</span>성품생활 송옌<span class="zh">誠品生活松菸</span><span class="tag-now">지금</span></h4>
+      <p>서점·생활용품 편집 매장. 2층 문구관이 볼만하다.</p>
+      <div class="info"><span>매장 11:00–22:00</span><span>3층 서점 24시간</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區菸廠路88號</span></div>
+      <div class="act"><a class="btn" data-q="誠品生活松菸店">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-10T17:00:00+08:00"><time>오후</time><div>
+      <h4>친구들 합류 · 숙소 체크인<span class="tag-now">지금</span></h4>
+      <p>합류 시간·장소는 단톡방에서 확정.</p></div></li>
+    <li class="ev key" data-t="2026-12-10T19:00:00+08:00"><time>19:00</time><div>
+      <h4>저녁 식사 &amp; 바<span class="tag-now">지금</span></h4>
+      <p>숙소 근처 동취(東區)·신이 일대. 걸어서 다닐 수 있는 거리.</p></div></li>
+  </ol>
+</section>
+
+<!-- 3일차 -->
+<section id="d3" class="day">
+  <div class="day-h">
+    <div class="meta"><span>3일차</span><span>12월 11일 금요일</span></div>
+    <h2>친구들과 제대로 즐기는 날</h2>
+    <p>오후엔 지우펀, 해 질 무렵 내려와 야시장, 마무리는 술집.</p>
+    <div class="rbox" data-route="d3"></div>
+    <div class="rule"></div>
+  </div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-11T09:00:00+08:00"><time>오전</time><div>
+      <h4>자유 · 늦잠<span class="tag-now">지금</span></h4>
+      <p>전날 늦게 들어올 테니 오전은 비워 둔다.</p></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 국부기념관역 → 중샤오푸싱역, 2정거장 · 2번 출구 <span class="dur">약 5분</span></div></li>
+    <li class="ev key" data-t="2026-12-11T12:30:00+08:00"><time>12:30</time><div>
+      <h4><span class="mini">5</span>1062번 버스 타고 지우펀으로<span class="tag-now">지금</span></h4>
+      <p>중샤오푸싱역 2번 출구에서 40m 떨어진 정류장. 金瓜石(진과스) 방향인지 확인하고 九份老街(지우펀 라오제)에서 내린다. 탈 때·내릴 때 교통카드 찍기.</p>
+      <div class="info"><span>약 90분</span><span>약 NT$100</span><span><span class="ln taxi">택시</span> 4명이면 우버도 50–60분</span></div>
+      <div class="addr"><span>정류장</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區復興南路一段180號 前 (捷運忠孝復興站 2號出口)</span></div>
+      <div class="act"><a class="btn" data-q="捷運忠孝復興站 2號出口">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-11T14:00:00+08:00"><time>14:00</time><div>
+      <h4><span class="mini">6</span>지우펀 라오제<span class="zh">九份老街</span><span class="tag-now">지금</span></h4>
+      <p>산비탈 골목과 찻집, 바다 전망. 해 지고 홍등 켜지는 17시 전후가 하이라이트. 12월엔 시내보다 비·안개가 잦으니 우산 필수.</p>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">新北市瑞芳區基山街 (九份老街)</span></div>
+      <div class="act"><button class="btn" data-show="jf">주소 보여주기</button><a class="btn" data-q="九份老街">구글맵</a></div></div></li>
+    <li class="ev" data-t="2026-12-11T17:30:00+08:00"><time>17:30</time><div>
+      <h4>1062번 버스로 내려와 송산역에서 하차<span class="tag-now">지금</span></h4>
+      <p>저녁 버스는 줄이 길고, 고속도로를 타서 자리가 다 차면 그냥 지나간다. 여유 있게 줄 서기. 평일 막차는 21:35 무렵.</p>
+      <div class="info"><span>약 60분</span><span>松山車站(송산역) 정류장에서 하차</span></div></div></li>
+    <li class="ev key" data-t="2026-12-11T18:30:00+08:00"><time>18:30</time><div>
+      <h4><span class="mini">7</span>라오허 야시장<span class="zh">饒河街觀光夜市</span><span class="tag-now">지금</span></h4>
+      <p>600m 일직선 한 줄이라 헤맬 일 없다. 입구 츠유궁(慈祐宮) 쪽 후자오빙(胡椒餅)부터. 금요일 19–21시가 제일 붐빈다.</p>
+      <div class="info"><span>17:00–24:00</span><span>현금 · 잔돈 준비</span><span><span class="ln g">G</span> 송산역 5번 출구</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市松山區饒河街 (八德路四段 入口)</span></div>
+      <div class="act"><button class="btn" data-show="rh">주소 보여주기</button><a class="btn" data-q="饒河街觀光夜市">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-11T21:00:00+08:00"><time>21:00</time><div>
+      <h4>술집<span class="tag-now">지금</span></h4>
+      <p>송산역에서 숙소 쪽으로 오면서 한 군데. 4명이면 택시가 편하다.</p></div></li>
+  </ol>
+</section>
+
+<!-- 4일차 -->
+<section id="d4" class="day">
+  <div class="day-h">
+    <div class="meta"><span>4일차</span><span>12월 12일 토요일</span></div>
+    <h2>마무리, 그리고 귀국</h2>
+    <p>짐 맡기고 마지막 점심과 쇼핑. 14시에 공항으로.</p>
+    <div class="rbox" data-route="d4"></div>
+    <div class="rule"></div>
+  </div>
+  <ol class="tl">
+    <li class="ev" data-t="2026-12-12T10:00:00+08:00"><time>10:00</time><div>
+      <h4>체크아웃 · 짐 맡기기<span class="tag-now">지금</span></h4>
+      <p>프런트에 맡기고 가볍게 나간다.</p></div></li>
+    <li class="ev key" data-t="2026-12-12T11:30:00+08:00"><time>11:30</time><div>
+      <h4>점심 · 마지막 쇼핑<span class="tag-now">지금</span></h4>
+      <p>숙소 근처 신이·성품 일대. 택스리펀 매장에서 같은 날 NT$2,000 이상 사면 여권 보여주고 환급 서류 받기.</p></div></li>
+    <li class="ev key" data-t="2026-12-12T14:00:00+08:00"><time>14:00</time><div>
+      <h4>숙소에서 짐 찾고 공항으로 출발<span class="tag-now">지금</span></h4>
+      <p>늦어도 14시. 이 시간은 고정.</p></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 국부기념관역 → 타이베이역, 5정거장 <span class="dur">약 12분</span></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln a">공항</span> 직달차 타이베이역 → 공항 제1터미널역 <span class="dur">35분 · NT$160</span></div></li>
+    <li class="ev" data-t="2026-12-12T15:15:00+08:00"><time>15:15</time><div>
+      <h4><span class="mini">1</span>타오위안공항 제1터미널 · 체크인<span class="tag-now">지금</span></h4>
+      <p>택스리펀은 짐 부치기 전에 카운터나 키오스크에서.</p></div></li>
+    <li class="ev key" data-t="2026-12-12T18:10:00+08:00"><time>18:10</time><div>
+      <h4>타오위안 → 인천 · 스쿠트 TR872<span class="tag-now">지금</span></h4>
+      <p>한국 시각 21:40 인천 제1터미널 도착.</p></div></li>
+  </ol>
+</section>
+
+<section id="book">
+  <div class="sec-h"><span class="no">02</span><h2>항공 · 숙소</h2></div>
+  <div class="pass">
+    <div class="pass-top"><span><b>가는 편</b> · 12월 9일 수</span><span>이스타항공 ZE881</span></div>
+    <div class="pass-main">
+      <div><div class="code">인천</div><div class="tm">08:00</div><div class="pl">제1터미널</div></div>
+      <div class="mid">2시간 45분<span class="line"></span></div>
+      <div class="right"><div class="code">타오위안</div><div class="tm">09:45</div><div class="pl">제1터미널</div></div>
+    </div>
+  </div>
+  <div class="pass">
+    <div class="pass-top"><span><b>오는 편</b> · 12월 12일 토</span><span>스쿠트 TR872</span></div>
+    <div class="pass-main">
+      <div><div class="code">타오위안</div><div class="tm">18:10</div><div class="pl">제1터미널</div></div>
+      <div class="mid">2시간 30분<span class="line"></span></div>
+      <div class="right"><div class="code">인천</div><div class="tm">21:40</div><div class="pl">제1터미널</div></div>
+    </div>
+  </div>
+  <p class="note">시각은 모두 현지 기준. 편명·터미널은 운항 시간표로 맞춘 것이라 각자 전자항공권과 한 번 대조.</p>
+
+  <div class="stay">
+    <div class="when">1박 · 12월 9일 수 → 10일 목</div>
+    <h3>시저 메트로 타이베이</h3>
+    <div class="zh">台北凱達大飯店 (Caesar Metro Taipei)</div>
+    <dl>
+      <dt>주소</dt><dd class="zh">台北市萬華區艋舺大道167號</dd>
+      <dt>가는 길</dt><dd><span class="ln bl">BL</span> 룽산쓰역 2번 출구에서 걸어서 3분 · 바로 옆 완화 기차역</dd>
+      <dt>시간</dt><dd>체크인 15:00 · 체크아웃 12:00</dd>
+      <dt>알아둘 것</dt><dd>일회용 세면도구·생수 없음 (칫솔 챙기기). 8층 야외 수영장 07:00–21:00, 투숙객 무료, 수영모 필수, 온수 아님.</dd>
+      <dt>전화</dt><dd>+886 2 2306 6777</dd>
+    </dl>
+    <div class="btns">
+      <button class="btn primary" data-show="h1">주소 보여주기</button>
+      <a class="btn" data-q="台北凱達大飯店 艋舺大道167號">구글맵</a>
+      <a class="btn" href="tel:+886223066777">전화</a>
+    </div>
+  </div>
+  <div class="stay tbd">
+    <div class="when">2박 · 12월 10일 목 → 12일 토</div>
+    <h3>국부기념관 근처 숙소</h3>
+    <dl>
+      <dt>주소</dt><dd>확정되면 업데이트</dd>
+      <dt>가는 길</dt><dd><span class="ln bl">BL</span> 국부기념관역</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="move">
+  <div class="sec-h"><span class="no">03</span><h2>교통</h2></div>
+  <div class="mapcard" aria-label="지하철 노선도">
+    <svg viewBox="0 0 360 290" role="img">
+      <title>지하철 노선도</title>
+      <!-- airport (purple) -->
+      <path d="M118 168 V244 H40" fill="none" stroke="var(--a)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="40" cy="244" r="6" fill="var(--card)" stroke="var(--a)" stroke-width="3"/>
+      <text x="32" y="266" font-size="11" font-weight="700">타오위안공항 T1</text>
+      <text x="32" y="279" font-size="9.5" class="t2">공항철도 직달차 35분 · NT$160</text>
+      <!-- red line -->
+      <path d="M118 168 V44" fill="none" stroke="var(--r)" stroke-width="5" stroke-linecap="round"/>
+      <g fill="var(--card)" stroke="var(--r)" stroke-width="2">
+        <circle cx="118" cy="138" r="3"/><circle cx="118" cy="108" r="3"/><circle cx="118" cy="76" r="3"/>
+      </g>
+      <circle cx="118" cy="44" r="6" fill="var(--card)" stroke="var(--r)" stroke-width="3"/>
+      <text x="130" y="40" font-size="11" font-weight="700">위안산</text>
+      <text x="130" y="53" font-size="9.5" class="t2">시립미술관 · D1</text>
+      <!-- 1062 bus -->
+      <path d="M248 168 V112 H300 L336 64" fill="none" stroke="var(--bus)" stroke-width="2" stroke-dasharray="4 4"/>
+      <path d="M330 64 L337 63 L336 70" fill="none" stroke="var(--bus)" stroke-width="2"/>
+      <circle cx="300" cy="112" r="5" fill="var(--card)" stroke="var(--g)" stroke-width="3"/>
+      <text x="292" y="90" font-size="10.5" font-weight="700" text-anchor="end">송산역</text>
+      <text x="292" y="102" font-size="9.5" class="t2" text-anchor="end">라오허 야시장 · D3</text>
+      <text x="344" y="40" font-size="11" font-weight="700" text-anchor="end">지우펀 ↗</text>
+      <text x="344" y="53" font-size="9.5" class="t2" text-anchor="end">1062번 버스 약 90분 · D3</text>
+      <!-- blue line -->
+      <path d="M24 168 H336" fill="none" stroke="var(--bl)" stroke-width="5" stroke-linecap="round"/>
+      <g fill="var(--card)" stroke="var(--bl)" stroke-width="2">
+        <circle cx="160" cy="168" r="3"/><circle cx="292" cy="168" r="3"/>
+      </g>
+      <g fill="var(--card)" stroke="var(--bl)" stroke-width="3">
+        <circle cx="71" cy="168" r="5"/><circle cx="204" cy="168" r="5"/>
+      </g>
+      <circle cx="248" cy="168" r="5" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/>
+      <circle cx="118" cy="168" r="7" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/>
+      <!-- hotels -->
+      <rect x="14" y="158" width="20" height="20" rx="5" fill="var(--ink)"/>
+      <text x="24" y="172" font-size="10" font-weight="800" text-anchor="middle" style="fill:var(--paper)">1</text>
+      <rect x="326" y="158" width="20" height="20" rx="5" fill="var(--ink)"/>
+      <text x="336" y="172" font-size="10" font-weight="800" text-anchor="middle" style="fill:var(--paper)">2</text>
+      <!-- labels -->
+      <text x="14" y="196" font-size="11" font-weight="700">룽산쓰</text>
+      <text x="14" y="209" font-size="9.5" class="t2">숙소1 · 시저 메트로</text>
+      <text x="71" y="154" font-size="10.5" font-weight="700" text-anchor="middle">시먼</text>
+      <text x="126" y="196" font-size="11" font-weight="700">타이베이역</text>
+      <text x="126" y="209" font-size="9.5" class="t2">환승 허브</text>
+      <text x="204" y="154" font-size="10.5" font-weight="700" text-anchor="middle">중샤오신성</text>
+      <text x="204" y="142" font-size="9.5" class="t2" text-anchor="middle">화산1914</text>
+      <text x="248" y="196" font-size="11" font-weight="700" text-anchor="middle">중샤오푸싱</text>
+      <text x="248" y="209" font-size="9.5" class="t2" text-anchor="middle">1062 승차</text>
+      <text x="346" y="196" font-size="11" font-weight="700" text-anchor="end">국부기념관</text>
+      <text x="346" y="209" font-size="9.5" class="t2" text-anchor="end">숙소2 · 송산문창</text>
+    </svg>
+
+    <div class="legend">
+      <span><i style="background:var(--bl)"></i>BL 반난선</span>
+      <span><i style="background:var(--r)"></i>R 단수이신이선</span>
+      <span><i style="background:var(--a)"></i>공항철도</span>
+      <span><i style="background:var(--g)"></i>G 쑹산신뎬선</span>
+      <span><i style="background:none;border-top:2px dashed var(--bus);height:0"></i>버스</span>
+    </div>
+  </div>
+  <p class="note">두 숙소 모두 BL(파란색) 한 줄 위에 있어서, 웬만한 이동은 한 번만 갈아타면 된다.</p>
+  <ul class="rows">
+    <li><b>지하철</b><p>2026년 7월부터 <strong>해외 신용카드·애플페이를 개찰구에 바로 찍으면 된다</strong> (비자·마스터·JCB). 요금 NT$20–65. 개찰구 안에서는 물·음식 금지, 걸리면 벌금.</p></li>
+    <li><b>이지카드</b><p>버스·편의점용으로 한 명당 한 장. 편의점이나 지하철역에서 사고 충전. 1062번 버스도 이걸로 찍는다.</p></li>
+    <li><b>공항철도</b><p>보라색 <strong>직달차</strong>를 탈 것. 공항 제1터미널 ↔ 타이베이역 35분, NT$160, 15분 간격.</p></li>
+    <li><b>버스</b><p>탈 때·내릴 때 둘 다 찍기. 내리기 전에 벨.</p></li>
+    <li><b>택시·우버</b><p>4명이 가까운 거리 움직이면 지하철 4명 요금과 큰 차이 없다. 우버 앱 미리 깔기.</p></li>
+  </ul>
+</section>
+
+<section id="money">
+  <div class="sec-h"><span class="no">04</span><h2>돈</h2><span class="aside">12월 6일 기준 1대만달러 ≈ 39.9원</span></div>
+  <div class="calc">
+    <div><label for="twd">대만달러</label><input id="twd" inputmode="decimal" value="100"></div>
+    <span class="eq">=</span>
+    <div><label for="krw">원</label><input id="krw" inputmode="decimal" value="3,990"></div>
+  </div>
+  <p class="note">암산은 ×40. NT$100 ≈ 4,000원, NT$1,000 ≈ 4만 원.</p>
+  <table class="price">
+    <tr><td>편의점 생수</td><td>NT$20–30</td><td>≈ 1,000원</td></tr>
+    <tr><td>지하철 1회</td><td>NT$20–65</td><td>≈ 1–2.6천원</td></tr>
+    <tr><td>시내버스 1회</td><td>NT$15</td><td>≈ 600원</td></tr>
+    <tr><td>야시장 한 가지</td><td>NT$50–150</td><td>≈ 2–6천원</td></tr>
+    <tr><td>버블티</td><td>NT$50–90</td><td>≈ 2–3.6천원</td></tr>
+    <tr><td>카페 커피</td><td>NT$120–200</td><td>≈ 5–8천원</td></tr>
+  </table>
+  <ul class="rows" style="margin-top:8px">
+    <li><b>현금</b><p>야시장·노점은 거의 현금. 한 명당 <strong>NT$3,000–5,000</strong> 정도, 나머지는 카드.</p></li>
+    <li><b>카드 결제</b><p>결제 통화를 고르라고 하면 <strong>대만달러(TWD)</strong>. 원화로 결제하면 수수료가 붙는다.</p></li>
+    <li><b>택스리펀</b><p>환급 표시(TRS) 매장에서 <strong>같은 날 NT$2,000 이상</strong>. 여권 필요, 출국할 때 공항에서 신청.</p></li>
+  </ul>
+</section>
+
+<section id="talk">
+  <div class="sec-h"><span class="no">05</span><h2>회화</h2><span class="aside">누르면 크게 보여줌</span></div>
+  <ul class="phr">
+    <li><button data-ko="이거 주세요" data-zh="這個，謝謝" data-py="저거, 셰셰"><span class="ko">이거 주세요</span><span class="zh">這個，謝謝</span><span class="py">저거, 셰셰</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="얼마예요?" data-zh="多少錢？" data-py="둬샤오 첸?"><span class="ko">얼마예요?</span><span class="zh">多少錢？</span><span class="py">둬샤오 첸?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="카드 되나요?" data-zh="可以刷卡嗎？" data-py="커이 솨카 마?"><span class="ko">카드 되나요?</span><span class="zh">可以刷卡嗎？</span><span class="py">커이 솨카 마?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="고수 빼주세요" data-zh="不要香菜" data-py="부야오 샹차이"><span class="ko">고수 빼주세요</span><span class="zh">不要香菜</span><span class="py">부야오 샹차이</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="4명이에요" data-zh="四個人" data-py="쓰거 런"><span class="ko">4명이에요</span><span class="zh">四個人</span><span class="py">쓰거 런</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="먹고 갈게요 / 포장이요" data-zh="內用 / 外帶" data-py="네이융 / 와이다이"><span class="ko">먹고 갈게요 / 포장이요</span><span class="zh">內用 / 外帶</span><span class="py">네이융 / 와이다이</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="계산할게요" data-zh="我要結帳" data-py="워 야오 제장"><span class="ko">계산할게요</span><span class="zh">我要結帳</span><span class="py">워 야오 제장</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="화장실 어디예요?" data-zh="廁所在哪裡？" data-py="처숴 짜이 나리?"><span class="ko">화장실 어디예요?</span><span class="zh">廁所在哪裡？</span><span class="py">처숴 짜이 나리?</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="이 주소로 가주세요" data-zh="請到這個地址" data-py="칭 다오 저거 디즈"><span class="ko">이 주소로 가주세요</span><span class="zh">請到這個地址</span><span class="py">칭 다오 저거 디즈</span><span class="ex">보여주기</span></button></li>
+    <li><button data-ko="감사합니다" data-zh="謝謝" data-py="셰셰"><span class="ko">감사합니다</span><span class="zh">謝謝</span><span class="py">셰셰</span><span class="ex">보여주기</span></button></li>
+  </ul>
+</section>
+
+<section id="pack">
+  <div class="sec-h"><span class="no">06</span><h2>준비물</h2><span class="aside prog" id="prog">0 / 0</span></div>
+  <p class="note" style="margin:10px 0 2px">체크한 건 각자 폰에 저장된다.</p>
+  <ul class="check" id="checklist">
+    <li><label><input type="checkbox" data-k="passport"><span>여권<small>남은 유효기간 6개월 이상</small></span></label></li>
+    <li><label><input type="checkbox" data-k="twac"><span>온라인 입국신고 (TWAC)<small>입국 7일 전부터 · 무료 · twac.immigration.gov.tw (돈 받는 대행 사이트 주의)</small></span></label></li>
+    <li><label><input type="checkbox" data-k="esim"><span>이심(eSIM) 또는 로밍</span></label></li>
+    <li><label><input type="checkbox" data-k="card"><span>해외결제 되는 카드<small>지하철 개찰구에 찍는 용 · 애플페이 등록해 두면 편함</small></span></label></li>
+    <li><label><input type="checkbox" data-k="cash"><span>현금 NT$3,000–5,000</span></label></li>
+    <li><label><input type="checkbox" data-k="plug"><span>110V 어댑터 (돼지코)<small>대만은 납작한 11자 콘센트</small></span></label></li>
+    <li><label><input type="checkbox" data-k="battery"><span>보조배터리<small>기내 반입만 가능</small></span></label></li>
+    <li><label><input type="checkbox" data-k="rain"><span>우산 · 얇은 겉옷<small>12월 평균 15–21°C, 이틀에 하루꼴로 비</small></span></label></li>
+    <li><label><input type="checkbox" data-k="tooth"><span>칫솔 · 치약<small>시저 메트로는 일회용품 없음</small></span></label></li>
+    <li><label><input type="checkbox" data-k="swim"><span>수영복 · 수영모 (선택)</span></label></li>
+    <li><label><input type="checkbox" data-k="laptop"><span>노트북 · 충전기</span></label></li>
+    <li><label><input type="checkbox" data-k="insure"><span>여행자보험</span></label></li>
+    <li><label><input type="checkbox" data-k="apps"><span>구글맵 · 우버 · 번역 앱</span></label></li>
+  </ul>
+</section>
+
+<section id="sos">
+  <div class="sec-h"><span class="no">07</span><h2>긴급 연락처</h2><span class="aside">누르면 전화</span></div>
+  <div class="sos">
+    <a href="tel:110"><b>110</b><span>경찰</span></a>
+    <a href="tel:119"><b>119</b><span>구급차 · 소방</span></a>
+    <a class="wide" href="tel:0800011765"><b>0800-011-765</b><span>대만 관광 안내 전화 · 24시간 · 한국어 가능</span></a>
+    <a class="wide" href="tel:+886912069230"><b>+886 912 069 230</b><span>주타이베이 대한민국 대표부 · 근무시간 외 긴급</span></a>
+    <a class="wide" href="tel:+82232100404"><b>+82 2 3210 0404</b><span>영사콜센터 · 24시간</span></a>
+  </div>
+</section>
+
+<footer>
+  <p>운영시간·요금·환율은 12월 6–7일 각 공식 사이트 기준. 현지에서 바뀔 수 있음.</p>
+  <p>지도 © Esri · OpenStreetMap 기여자</p>
+  <p>타이베이 · 2026년 12월 9–12일</p>
+</footer>
+</main>
+
+<a class="fab" id="fab" href="#d1"><i></i><span id="fabt">오늘 일정</span></a>
+
+<div class="ov-full" id="overlay" role="dialog" aria-modal="true">
+  <button class="btn close" id="ovClose">닫기</button>
+  <div class="k" id="ovK"></div>
+  <div class="big zh" id="ovBig"></div>
+  <div class="s" id="ovS"></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+  var P={
+    apt:{n:'1',ko:'타오위안공항 제1터미널',zh:'桃園國際機場 第一航廈',addr:'桃園市大園區航站南路9號',ll:[25.0793,121.2346],q:'桃園國際機場第一航廈',days:'1일차 도착 · 4일차 출국'},
+    h1:{n:'숙1',h:1,ko:'시저 메트로 타이베이 (숙소1)',zh:'台北凱達大飯店',addr:'台北市萬華區艋舺大道167號',ll:[25.0333,121.4996],q:'台北凱達大飯店 艋舺大道167號',days:'1일차 숙박',sub:'龍山寺站 2號出口'},
+    tfam:{n:'2',ko:'타이베이 시립미술관',zh:'臺北市立美術館',addr:'台北市中山區中山北路三段181號',ll:[25.0720,121.5247],q:'臺北市立美術館',days:'1일차 15:00'},
+    hs:{n:'3',ko:'화산1914 문화창의원구',zh:'華山1914文化創意產業園區',addr:'台北市中正區八德路一段1號',ll:[25.0446,121.5292],q:'華山1914文化創意產業園區',days:'1일차 17:30'},
+    h2:{n:'숙2',h:1,tbd:1,ko:'두 번째 숙소 (숙소2)',zh:'國父紀念館站 附近',addr:'주소 확정되면 업데이트',ll:[25.0413,121.5574],q:'國父紀念館站',days:'2–3일차 숙박'},
+    ss:{n:'4',ko:'송산문창원구 · 대만 디자인 뮤지엄 · 성품생활',zh:'松山文創園區 · 台灣設計館 · 誠品生活松菸',addr:'台北市信義區光復南路133號 / 誠品: 菸廠路88號',ll:[25.0440,121.5610],q:'松山文創園區',days:'2일차 13:30–17:00',sub:'松山文創園區'},
+    bus:{n:'5',ko:'1062번 버스 정류장',zh:'捷運忠孝復興站 公車站',addr:'台北市大安區復興南路一段180號 前',ll:[25.0408,121.5436],q:'捷運忠孝復興站 2號出口',days:'3일차 12:30',sub:'1062 往 九份'},
+    jf:{n:'6',ko:'지우펀 라오제',zh:'九份老街',addr:'新北市瑞芳區基山街',ll:[25.1086,121.8444],q:'九份老街',days:'3일차 14:00'},
+    rh:{n:'7',ko:'라오허 야시장',zh:'饒河街觀光夜市',addr:'台北市松山區饒河街 (八德路四段 入口)',ll:[25.0505,121.5745],q:'饒河街觀光夜市',days:'3일차 18:30'}
+  };
+  var R={d1:['apt','h1','tfam','hs','h1'],d2:['h1','h2','ss','h2'],d3:['h2','bus','jf','rh','h2'],d4:['h2','apt']};
+  var FIT={d1:['h1','tfam','hs'],d3:['h2','bus','rh']};
+  var NOTE={d1:'공항은 지도 왼쪽 밖',d3:'지우펀은 지도 오른쪽 밖 (버스 90분)',d4:''};
+  var SHORT={apt:'공항',h1:'숙소1',tfam:'시립미술관',hs:'화산1914',h2:'숙소2',ss:'송산문창원구',bus:'1062 정류장',jf:'지우펀',rh:'라오허 야시장'};
+  function mini(k){var p=P[k];return '<span class="mini'+(p.h?' h':'')+'">'+p.n+'</span>';}
+  function gmaps(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);}
+  function gdir(keys){var q=keys.map(function(k){return P[k].q||P[k].zh;});
+    var u='https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent(q[0])+'&destination='+encodeURIComponent(q[q.length-1]);
+    var w=q.slice(1,-1); if(w.length) u+='&waypoints='+encodeURIComponent(w.join('|')); return u;}
+  function routeHTML(keys){return keys.map(function(k){return '<span>'+mini(k)+' <b>'+SHORT[k]+'</b></span>';}).join('<span class="arr">→</span>');}
+
+  // place list
+  var ul=document.getElementById('places');
+  Object.keys(P).forEach(function(k){var p=P[k];var li=document.createElement('li');
+    li.innerHTML='<span>'+mini(k).replace('mini','mini')+'</span><div><h4>'+p.ko+'</h4><div class="zh">'+p.zh+'</div>'+
+      '<div class="ad"><span>주소</span>'+(p.tbd?p.addr:'<span class="zh" style="font-size:13.5px;color:inherit;margin:0">'+p.addr+'</span>')+'</div>'+
+      '<div class="days">'+p.days+'</div>'+
+      '<div class="btns" style="margin-top:10px">'+(p.tbd?'':'<button class="btn" data-show="'+k+'" style="padding:6px 10px;font-size:12px;border-radius:8px">주소 보여주기</button>')+
+      '<a class="btn" target="_blank" rel="noopener" href="'+gmaps(p.q||p.zh)+'" style="padding:6px 10px;font-size:12px;border-radius:8px">구글맵</a></div></div>';
+    ul.appendChild(li);});
+
+  // day route boxes
+  document.querySelectorAll('.rbox[data-route]').forEach(function(b){var d=b.dataset.route;
+    b.innerHTML='<div class="lab">오늘 루트</div><div class="route">'+routeHTML(R[d])+'</div>'+
+      '<div class="btns"><a class="btn" target="_blank" rel="noopener" href="'+gdir(R[d])+'">구글맵 경로로 열기</a><a class="btn" href="#where" data-day="'+d+'">지도에서 보기</a></div>';});
+
+  // map
+  var map=null,markers={},lines={};
+  var DAYC={d1:'#121211',d2:'#0070BD',d3:'#E3002C',d4:'#8246AF'};
+  var mapRoute=document.getElementById('mapRoute');
+  function cityBounds(){return L.latLngBounds(['h1','tfam','hs','h2','ss','bus','rh'].map(function(k){return P[k].ll;}));}
+  function setDay(d){
+    document.querySelectorAll('#chips button').forEach(function(b){b.classList.toggle('on',b.dataset.d===d);});
+    mapRoute.innerHTML=d==='all'?'<span>공항과 지우펀은 지도 밖. 날짜를 누르면 그날 루트만 보인다.</span>':routeHTML(R[d])+(NOTE[d]?'<span style="color:var(--ink3);font-size:12px;width:100%">'+NOTE[d]+'</span>':'');
+    if(!map)return;
+    Object.keys(lines).forEach(function(x){var on=(d==='all'||d===x);lines[x].setStyle({opacity:on?(d==='all'?.35:.9):0});});
+    Object.keys(markers).forEach(function(k){var on=d==='all'||R[d].indexOf(k)>-1;markers[k].getElement()&&markers[k].getElement().firstChild.classList.toggle('dim',!on);});
+    if(d==='all')map.fitBounds(cityBounds(),{padding:[28,28]});
+    else map.fitBounds(L.latLngBounds((FIT[d]||R[d]).map(function(k){return P[k].ll;})),{padding:[40,40]});
+  }
+  if(window.L){
+    var el=document.getElementById('map');el.innerHTML='';
+    map=L.map(el,{scrollWheelZoom:false,zoomControl:true,attributionControl:true});
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'© Esri · OpenStreetMap'}).addTo(map);
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(map);
+    Object.keys(R).forEach(function(d){lines[d]=L.polyline(R[d].map(function(k){return P[k].ll;}),{color:DAYC[d],weight:3,dashArray:'6 6',opacity:.35}).addTo(map);});
+    Object.keys(P).forEach(function(k){var p=P[k];
+      var icon=L.divIcon({className:'',html:'<div class="pin'+(p.h?' h':'')+(p.tbd?' tbd':'')+'">'+p.n+'</div>',iconSize:[p.h?30:26,26],iconAnchor:p.tbd?[40,-2]:[p.h?15:13,13],popupAnchor:[0,-14]});
+      markers[k]=L.marker(p.ll,{icon:icon,zIndexOffset:p.h?0:100}).addTo(map).bindPopup('<b>'+p.ko+'</b><br><span class="zh">'+p.zh+'</span><br>'+p.addr+'<br><span style="color:#8C8A85">'+p.days+'</span><br><a target="_blank" rel="noopener" href="'+gmaps(p.q||p.zh)+'">구글맵에서 열기 →</a>');
+    });
+    setDay('all');
+    var cur='all';
+    window.addEventListener('load',function(){map.invalidateSize();setDay(document.querySelector('#chips .on').dataset.d);});
+    new IntersectionObserver(function(es){if(es[0].isIntersecting){map.invalidateSize();}}).observe(el);
+  }else{setDay('all');document.querySelector('#map .fallback').textContent='지도를 못 불러왔어요. 아래 주소 목록의 구글맵 버튼을 쓰세요.';}
+  document.querySelectorAll('#chips button').forEach(function(b){b.addEventListener('click',function(){setDay(b.dataset.d);});});
+  document.addEventListener('click',function(e){var a=e.target.closest('a[data-day]');if(a){setDay(a.dataset.day);}});
+
+  // map links in events
+  document.querySelectorAll('[data-q]').forEach(function(a){a.href=gmaps(a.dataset.q);a.target='_blank';a.rel='noopener';});
+
+  // overlay
+  var ov=document.getElementById('overlay'),K=document.getElementById('ovK'),B=document.getElementById('ovBig'),S=document.getElementById('ovS');
+  function open(k,big,s){K.textContent=k;B.innerHTML=big;S.textContent=s;ov.classList.add('on');}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-show]');if(!b)return;var p=P[b.dataset.show];if(!p)return;
+    open('여기로 가주세요 (請到這裡)',p.zh.split(' · ')[0]+'<small>'+p.addr.split(' / ')[0]+'</small>',p.ko+(p.sub?' · '+p.sub:''));});
+  document.querySelectorAll('.phr button').forEach(function(b){b.addEventListener('click',function(){open(b.dataset.ko,b.dataset.zh,b.dataset.py);});});
+  document.getElementById('ovClose').addEventListener('click',function(){ov.classList.remove('on');});
+
+  // calculator
+  var RATE=39.9,tw=document.getElementById('twd'),kr=document.getElementById('krw');
+  function n(v){return parseFloat(String(v).replace(/[^0-9.]/g,''))||0;}
+  function f(v){return Math.round(v).toLocaleString('ko-KR');}
+  tw.addEventListener('input',function(){kr.value=f(n(tw.value)*RATE);});
+  kr.addEventListener('input',function(){tw.value=f(n(kr.value)/RATE);});
+
+  // checklist
+  var KEY='tpe2612-check',saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){}
+  var boxes=document.querySelectorAll('#checklist input'),prog=document.getElementById('prog');
+  function upd(){var c=0;boxes.forEach(function(b){if(b.checked)c++;});prog.textContent=c+' / '+boxes.length;}
+  boxes.forEach(function(b){b.checked=!!saved[b.dataset.k];b.addEventListener('change',function(){saved[b.dataset.k]=b.checked;try{localStorage.setItem(KEY,JSON.stringify(saved));}catch(e){}upd();});});upd();
+
+  // live status
+  var now=new Date();var q=new URLSearchParams(location.search).get('now');if(q)now=new Date(q);
+  var evs=[].slice.call(document.querySelectorAll('.ev[data-t]')),t=evs.map(function(e){return new Date(e.dataset.t);});
+  var st1=document.getElementById('st1'),st2=document.getElementById('st2'),status=document.getElementById('status'),fab=document.getElementById('fab'),fabt=document.getElementById('fabt');
+  function title(e){var h=e.querySelector('h4').cloneNode(true);h.querySelectorAll('.mini,.zh,.tag-now').forEach(function(x){x.remove();});return h.textContent.trim();}
+  var end=new Date('2026-12-12T21:40:00+09:00');
+  if(now<t[0]){var days=Math.ceil((new Date('2026-12-09T00:00:00+09:00')-now)/864e5);
+    st1.textContent=days>0?('출발까지 '+days+'일 남음'):'오늘 출발';st2.textContent='12월 9일 수 · 인천 제1터미널 08:00 출발';}
+  else if(now>end){st1.textContent='무사히 다녀왔다';st2.textContent='타이베이 · 2026년 12월 9–12일';status.href='#plan';}
+  else{var i=-1;t.forEach(function(x,k){if(x<=now)i=k;});var cur=evs[i],nx=evs[i+1],day=cur.closest('.day');
+    cur.classList.add('is-now');cur.id='now';var dn=day.querySelector('.meta span').textContent;
+    st1.textContent=dn+' · 지금 '+title(cur);
+    st2.textContent=nx&&nx.closest('.day')===day?('다음 '+nx.querySelector('time').childNodes[0].textContent+' '+title(nx)):'오늘 일정 끝';
+    status.href='#now';fab.href='#now';fabt.textContent=dn+' 지금';fab.classList.add('on');
+    var tab=document.querySelector('nav.tabs a[href="#'+day.id+'"]');if(tab){var s=document.createElement('span');s.className='today';tab.appendChild(s);}}
+
+  // active tab
+  var links=[].slice.call(document.querySelectorAll('nav.tabs a')),mp={};links.forEach(function(a){mp[a.getAttribute('href').slice(1)]=a;});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on');});var a=mp[e.target.id];if(a){a.classList.add('on');var w=a.parentNode;w.scrollTo({left:a.offsetLeft-w.clientWidth/2+a.clientWidth/2,behavior:'smooth'});}}});},{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s);});
+  new IntersectionObserver(function(es){if(es[0].isIntersecting){links.forEach(function(x){x.classList.remove('on');});links[0].parentNode.scrollTo({left:0});}},{threshold:.35}).observe(document.getElementById('top'));
+})();
+</script>
+</body>
+</html>
