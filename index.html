@@ -200,6 +200,15 @@ section{padding:44px 0 8px}
 .opts b{color:var(--ink);font-size:14px}
 .opts .zh{font-size:12px;color:var(--ink3)}
 .opts a{font-weight:700;font-size:12px}
+.ph{margin:10px 0 4px;border-radius:12px;overflow:hidden;background:var(--card);aspect-ratio:16/9;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:flex-end;gap:8px;padding:18px 9px 6px;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;font-size:11.5px;font-weight:650}
+.ph figcaption em{font-style:normal;font-size:9.5px;font-weight:500;opacity:.8;text-align:right}
+.places .pth{float:right;width:78px;height:78px;object-fit:cover;border-radius:10px;margin:0 0 6px 10px;background:var(--card)}
+.warn{margin-top:10px;padding:10px 12px;border-radius:10px;background:#FFF4EC;border:1px solid #F9C9A6;font-size:13px;color:#7A3A0E;line-height:1.55}
+.warn b{color:#B4470C}
+.credits{font-size:11px;color:var(--ink3);line-height:1.6;margin-top:8px}
+.credits li{list-style:none}
 .about{margin-top:10px;padding:10px 12px 10px 14px;border-left:3px solid var(--dc,var(--ink));background:#FAFAF8;border-radius:0 10px 10px 0;font-size:13px;color:var(--ink2);line-height:1.6}
 .about b{display:block;font-size:11px;font-weight:800;color:var(--dc,var(--ink));margin-bottom:4px}
 .about ul{list-style:none}
@@ -333,8 +342,8 @@ footer p+p{margin-top:6px}
   </div>
   <div class="ov">
     <a href="#d1" style="--dc:#F76B15"><span class="d">1일차<b>12.09</b></span><span><h3>도착 · 미술관 · 화산1914 · 한잔</h3><p><i class="hdot"></i>숙소: 시저 메트로 (룽산쓰역) · 21시 석형 합류</p></span><span class="chev">›</span></a>
-    <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.10</b></span><span><h3>숙소 이동 · 송산문창원구 · 산수·원석 합류</h3><p><i class="hdot"></i>숙소: 숙소2로 이동 (중샤오둔화역 근처)</p></span><span class="chev">›</span></a>
-    <a href="#d3" style="--dc:#E5484D"><span class="d">3일차<b>12.11</b></span><span><h3>지우펀 · 라오허 야시장 · 술집</h3><p><i class="hdot"></i>숙소: 숙소2 (2박째)</p></span><span class="chev">›</span></a>
+    <a href="#d2" style="--dc:#0E9F8E"><span class="d">2일차<b>12.10</b></span><span><h3>숙소 이동 · 송산문창원구 · 동취 바</h3><p><i class="hdot"></i>숙소: 숙소2로 이동 (중샤오둔화역 근처)</p></span><span class="chev">›</span></a>
+    <a href="#d3" style="--dc:#E5484D"><span class="d">3일차<b>12.11</b></span><span><h3>지우펀 · 라오허 야시장 · 신이 클럽</h3><p><i class="hdot"></i>숙소: 숙소2 (2박째)</p></span><span class="chev">›</span></a>
     <a href="#d4" style="--dc:#5B5BD6"><span class="d">4일차<b>12.12</b></span><span><h3>베이터우 온천 · 환희 귀국 · 샹산 야경</h3><p><i class="hdot"></i>아침에 다같이 온천 · 환희 14시 공항 · 3명은 숙소2 3박째</p></span><span class="chev">›</span></a>
     <a href="#d5" style="--dc:#D6409F"><span class="d">5일차<b>12.13</b></span><span><h3>딘타이펑 · 융캉제 · 귀국</h3><p><i class="hdot"></i>석형·산수·원석 · 비행기 시간 알려주면 맞춤</p></span><span class="chev">›</span></a>
   </div>
@@ -374,6 +383,7 @@ footer p+p{margin-top:6px}
       <p>2시간 45분 비행. 현지 시각 09:45 도착.</p></div></li>
     <li class="ev" data-t="2026-12-09T09:45:00+08:00"><time>09:45</time><div>
       <h4><span class="mini">1</span>타오위안공항 제1터미널 도착 · 입국<span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Exterior_of_Terminal_1%2C_Taoyuan_Airport_20141230.jpg?width=720" alt="타오위안공항 제1터미널"><figcaption><span>타오위안공항 제1터미널</span><em>© KCS · CC BY-SA 4.0</em></figcaption></figure>
       <p>온라인 입국신고(TWAC)를 미리 내두면 종이 신고서 없이 통과.</p>
       <div class="act"><a class="btn" href="https://twac.immigration.gov.tw/" target="_blank" rel="noopener">온라인 입국신고 사이트</a></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">桃園市大園區航站南路9號</span></div></div></li>
@@ -390,13 +400,23 @@ footer p+p{margin-top:6px}
     <li class="leg"><span></span><div class="lg"><span class="ln bl">BL</span> 룽산쓰 → 타이베이역 갈아타고 <span class="ln r">R</span> 위안산역 <span class="dur">약 25분</span></div></li>
     <li class="ev key" data-t="2026-12-09T15:00:00+08:00"><time>15:00</time><div>
       <h4><span class="mini">2</span>타이베이 시립미술관<span class="zh">臺北市立美術館</span><span class="tag-now">지금</span></h4>
-      <p>전시 보는 데 1시간 반–2시간 정도.</p>
-      <div class="info"><span>09:30–17:30</span><span>월요일 휴관</span><span>NT$30</span><span><span class="ln r">R</span> 위안산역 1번 출구</span></div>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Fine_Arts_Museum_20150919.jpg?width=720" alt="타이베이 시립미술관"><figcaption><span>타이베이 시립미술관</span><em>© Wei-Te Wong · CC BY-SA 2.0</em></figcaption></figure>
+      <p>지금 메인은 1층 사카모토 류이치 전시. 이것만 시간 지정 예약제라 표부터 확인하고 가기. 다 보려면 2시간 정도.</p>
+      <div class="info"><span>화–일 09:30–17:30 (토 20:30까지)</span><span>월요일 휴관</span><span>입장료 NT$30</span><span><span class="ln r">R</span> 위안산역 1번 출구</span></div>
+      <div class="warn"><b>사카모토 전시는 예약해야 들어감.</b> OPENTIX에서 1시간 단위로 예약, NT$30. 12/9 오후 1시 15분 기준 <b>15시·16시는 매진</b>, 13시·14시 슬롯이 1장씩 남아 있었다. 현장 대기 자리도 조금 있다. 슬롯 시작 20분 전부터 줄 서고, 슬롯이 끝나기 10분 전까지는 줄에 서 있어야 한다. 들어가면 시간 제한은 없다.</div>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#3A3A38">1F</span><div><b>사카모토 류이치 · 소리를 보고 시간을 듣다</b> <span class="zh">坂本龍一︱觀音．聽時</span><br>~2027.3.14 · 대형 설치작품 7점과 오페라 《LIFE》 자료. 물, 안개, 전자기파로 소리를 눈에 보이게 만든 작품들. 사진은 《async—沉浸》, 《LIFE》, 《感測流 2026》 3점만 허용.</div></li>
+        <li><span class="mini" style="--pc:#3A3A38">2F</span><div><b>왕야후이: 여행자</b> <span class="zh">王雅慧：旅行者</span><br>~2027.1.3 · 대만 작가 개인전.</div></li>
+        <li><span class="mini" style="--pc:#3A3A38">3F</span><div><b>2026 타이베이 미술상</b> <span class="zh">2026臺北美術獎</span><br>~2027.2.14 · 대만 현대미술 대표 공모전, 입선 10팀 작품이 작은 개인전 10개처럼 펼쳐진다.</div></li>
+        <li><span class="mini" style="--pc:#3A3A38">B1</span><div><b>타이베이 미술상 증후군 · 천자오화 개인전</b> <span class="zh">臺北美術獎症候群—陳肇驊個展</span><br>~12.20</div></li>
+        <li><span class="mini" style="--pc:#3A3A38">!</span><div>어깨에 메는 배낭은 크기와 상관없이, 큰 가방은 맡기고 들어가야 한다. 전시장 안 음식물 금지.</div></li>
+      </ul>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市中山區中山北路三段181號</span></div>
-      <div class="act"><button class="btn" data-show="tfam">주소 보여주기</button><a class="btn" data-q="臺北市立美術館">구글맵</a></div></div></li>
+      <div class="act"><a class="btn primary" href="https://www.opentix.life/event/2105469201195143168" target="_blank" rel="noopener">사카모토 예약</a><button class="btn" data-show="tfam">주소 보여주기</button><a class="btn" data-q="臺北市立美術館">구글맵</a></div></div></li>
     <li class="leg"><span></span><div class="lg"><span class="ln r">R</span> 위안산 → 타이베이역 갈아타고 <span class="ln bl">BL</span> 중샤오신성역 <span class="dur">약 20분</span></div></li>
     <li class="ev key" data-t="2026-12-09T17:30:00+08:00"><time>17:30</time><div>
       <h4><span class="mini">3</span>화산1914 문화창의원구<span class="zh">華山1914</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Huashan_1914_Creative_Park_Overview_201507.jpg?width=720" alt="화산1914"><figcaption><span>화산1914</span><em>© Wpcpey · CC BY 4.0</em></figcaption></figure>
       <p>창고 사이를 걸으면서 전시·팝업 구경, 해 지면 조명까지.</p>
       <div class="info"><span>야외 24시간 · 매장 보통 11:00–21:00</span><span>무료 입장</span><span><span class="ln bl">BL</span> 중샤오신성역 1번 출구</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市中正區八德路一段1號</span></div>
@@ -411,10 +431,11 @@ footer p+p{margin-top:6px}
       <div class="act"><button class="btn" data-show="h1">주소 보여주기</button></div></div></li>
     <li class="ev key" data-t="2026-12-09T21:30:00+08:00"><time>21:30</time><div>
       <h4>숙소 근처에서 한잔<span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Taipeh_Longshan-Tempel_Fassade_bei_Nacht.jpg?width=720" alt="룽산쓰 야경"><figcaption><span>룽산쓰 야경</span><em>© Zairon · CC BY-SA 4.0</em></figcaption></figure>
       <p>셋 중 그날 분위기 봐서 고르기.</p>
       <ul class="opts">
         <li><span class="mini">8</span><div><b>룽산쓰 야시장 거리</b> <span class="zh">廣州街 · 梧州街</span><br>숙소에서 걸어서 5–10분, 자정까지. 러차오(熱炒, 볶음 안주에 맥주 마시는 대만식 술집)나 노점 안주에 대만 맥주.<br><a href="#" data-q="梧州街觀光夜市">구글맵</a></div></li>
-        <li><span class="mini">9</span><div><b>시먼 홍러우 뒤 야외 바 골목</b> <span class="zh">西門紅樓</span><br>BL 한 정거장 시먼역 1번 출구. 테라스형 바들이 새벽 2시 무렵까지 한다. 늦게 시작해도 여유.<br><a href="#" data-q="西門紅樓">구글맵</a></div></li>
+        <li><span class="mini">9</span><div><figure class="ph" style="margin-top:0"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Red-House-Theater-01.jpg?width=720" alt="시먼 홍러우"><figcaption><span>시먼 홍러우</span><em>© CEphoto, Uwe Aranas · CC BY-SA 3.0</em></figcaption></figure><b>시먼 홍러우 뒤 야외 바 골목</b> <span class="zh">西門紅樓</span><br>BL 한 정거장 시먼역 1번 출구. 테라스형 바들이 새벽 2시 무렵까지 한다. 늦게 시작해도 여유.<br><a href="#" data-q="西門紅樓">구글맵</a></div></li>
         <li><span class="mini h">숙1</span><div><b>숙소 1층 Bar 98</b><br>비 오거나 피곤하면. 23:00까지, 마지막 주문 22:00라 빨리 가야 함.</div></li>
       </ul></div></li>
   </ol>
@@ -424,7 +445,7 @@ footer p+p{margin-top:6px}
 <section id="d2" class="day" style="--dc:#0E9F8E">
   <div class="day-h">
     <div class="meta"><span class="dn">2일차</span><span>12월 10일 목요일</span></div>
-    <h2>숙소 이동 · 송산문창원구</h2>
+    <h2>숙소 이동 · 송산문창원구 · 동취 바</h2>
     <div class="sbox" data-stay="d2"></div>
     <div class="rbox" data-route="d2"></div>
     <div class="rule"></div>
@@ -444,17 +465,20 @@ footer p+p{margin-top:6px}
       <div class="act"><button class="btn" data-show="h2">주소 보여주기</button><a class="btn" data-q="台北市大安區忠孝東路四段248巷6-2號">구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-10T13:30:00+08:00"><time>13:30</time><div>
       <h4><span class="mini">4</span>송산문창원구<span class="zh">松山文創園區</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Baroque_Garden%2C_Songshan_Cultural_and_Creative_Park_20130402.jpg?width=720" alt="송산문창원구 바로크 정원"><figcaption><span>송산문창원구 바로크 정원</span><em>© Chongkian · CC BY-SA 3.0</em></figcaption></figure>
       <p>디자인 뮤지엄, 성품생활까지 한 블록 안에 다 있다.</p>
       <div class="info"><span>실내 08:00–22:00</span><span>무료 (전시는 따로)</span><span><span class="ln bl">BL</span> 국부기념관역 5번 출구 · 걸어서 5분</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區光復南路133號</span></div>
       <div class="act"><button class="btn" data-show="ss">주소 보여주기</button><a class="btn" data-q="松山文創園區">구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-10T14:30:00+08:00"><time>14:30</time><div>
       <h4><span class="mini">4</span>대만 디자인 뮤지엄<span class="zh">台灣設計館</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Taiwan_Design_Museum_20130716.jpg?width=720" alt="대만 디자인 뮤지엄"><figcaption><span>대만 디자인 뮤지엄</span><em>© Chongkian · CC BY-SA 3.0</em></figcaption></figure>
       <p>송산문창원구 안에 있다.</p>
       <div class="info"><span>10:00–18:00 (입장 17:30까지)</span><span>월요일 휴관</span><span>NT$100</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區光復南路133號 (松山文創園區 內)</span></div></div></li>
     <li class="ev key" data-t="2026-12-10T16:00:00+08:00"><time>16:00</time><div>
       <h4><span class="mini">4</span>성품생활 송옌<span class="zh">誠品生活松菸</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Eslite_Spectrum_Songyan_Store_20150704.jpg?width=720" alt="성품생활 송옌"><figcaption><span>성품생활 송옌</span><em>© Wpcpey · CC BY 3.0</em></figcaption></figure>
       <p>송산문창원구 바로 옆 건물.</p>
       <div class="info"><span>매장 11:00–22:00</span><span>3층 서점 24시간</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區菸廠路88號</span></div>
@@ -463,8 +487,31 @@ footer p+p{margin-top:6px}
       <h4>산수 · 원석 합류 · 숙소 체크인<span class="tag-now">지금</span></h4>
       <p>합류 시간·장소는 단톡방에서 확정.</p></div></li>
     <li class="ev key" data-t="2026-12-10T19:00:00+08:00"><time>19:00</time><div>
-      <h4>저녁 식사 &amp; 바<span class="tag-now">지금</span></h4>
-      <p>숙소 근처 동취(東區)·신이 일대. 걸어서 다닐 수 있는 거리.</p></div></li>
+      <h4>저녁 · 숙소에서 걸어서<span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Zhongxiao_East_Road_crossing_at_night%2C_Taipei%2C_May_2019.jpg?width=720" alt="중샤오둥루 밤 (숙소 앞 큰길)"><figcaption><span>중샤오둥루 밤</span><em>© NevinThompson · CC BY-SA 4.0</em></figcaption></figure>
+      <p>넷이 모이는 첫날 저녁. 셋 중 하나 고르기. 전부 숙소에서 걸어서 5–10분.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#0E9F8E">A</span><div><b>딩왕 마라훠궈 중샤오점</b> <span class="zh">鼎王麻辣鍋 台北忠孝店</span><br>대만식 훠궈. 마라 국물과 쏸차이(시큼한 배추) 국물 반반이 기본. 1인 NT$800–1,200. 11:30–02:00. 예약은 24시간 전까지, 식사 90분 제한이라 <b>오늘(12/9) 안에 예약</b>하는 게 안전.<br><span class="zh">台北市大安區忠孝東路四段177號2樓 · 忠孝敦化站 1號出口</span><br><a href="#" data-q="鼎王麻辣鍋 台北忠孝店">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#0E9F8E">B</span><div><b>완궈쯔 러차오</b> <span class="zh">完鍋子熱炒</span><br>대만식 술집 러차오. 볶음 안주 150가지에 맥주, 공깃밥 무한. 붉은 등이 걸린 시끌벅적한 분위기. 17:00–24:00.<br><span class="zh">台北市松山區市民大道四段159號 · 忠孝敦化站 2號出口 6분</span><br><a href="#" data-q="完鍋子熱炒 市民大道四段159號">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#0E9F8E">C</span><div><b>핀두 꼬치 노점</b> <span class="zh">品都串燒攤 忠孝店</span><br>꼬치 하나 NT$30–45, 줄 서는 집. 가볍게 먹고 바로 바로 넘어가기 좋다. 17:30–24:00.<br><span class="zh">台北市大安區忠孝東路四段299號</span><br><a href="#" data-q="品都串燒攤 忠孝店">구글맵</a></div></li>
+      </ul></div></li>
+    <li class="ev key" data-t="2026-12-10T20:30:00+08:00"><time>20:30</time><div>
+      <h4><span class="mini">14</span>드래프트 랜드 · 한 잔<span class="zh">Draft Land</span><span class="tag-now">지금</span></h4>
+      <p>숙소와 같은 골목 입구. 칵테일을 생맥주처럼 탭에서 따라주는 서서 마시는 바. 기다릴 일 없고, 맛보고 고를 수 있다. 아시아 50대 바에 올랐던 곳.</p>
+      <div class="info"><span>매일 18:00–01:00</span><span>숙소에서 걸어서 1분</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區忠孝東路四段248巷2號 1樓</span></div>
+      <div class="act"><button class="btn" data-show="draft">주소 보여주기</button><a class="btn" data-q="Draft Land 忠孝東路四段248巷2號">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-10T21:30:00+08:00"><time>21:30</time><div>
+      <h4><span class="mini">15</span>둔화난루 160골목 · 칵테일 바 2곳<span class="tag-now">지금</span></h4>
+      <p>같은 골목에 1분 거리로 붙어 있어서 한 곳 가보고 옮겨도 된다. 숙소에서 걸어서 15분 정도, 택시는 기본요금.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#0E9F8E">A</span><div><b>투 인피니티 앤 비욘드</b> <span class="zh">To Infinity &amp; Beyond</span><br>2026 아시아 50대 바 35위, 타이베이에서 순위가 제일 높다. 우주선 콘셉트, 실험적인 칵테일. 매일 20:00–02:00 (금·토 02:30). 온라인 예약 권장.<br><span class="zh">台北市大安區敦化南路一段160巷13號</span><br><a href="#" data-q="To Infinity & Beyond 敦化南路一段160巷13號">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#0E9F8E">B</span><div><b>바 무드</b> <span class="zh">Bar Mood 吧沐</span><br>아시아 100대 바 82위. 대만 허브·꽃·차로 만드는 칵테일. 앞은 서서 마시는 공간, 커튼 뒤는 라운지. 일–목 18:00–01:00 (금·토 02:00).<br><span class="zh">台北市大安區敦化南路一段160巷53號</span><br><a href="#" data-q="Bar Mood 吧沐 敦化南路一段160巷53號">구글맵</a></div></li>
+      </ul>
+      <div class="act"><button class="btn" data-show="mood">주소 보여주기</button></div></div></li>
+    <li class="ev" data-t="2026-12-10T23:30:00+08:00"><time>23:30</time><div>
+      <h4>걸어서 숙소로<span class="tag-now">지금</span></h4>
+      <p>배고프면 숙소 가는 길 옌지제(延吉街)의 24시간 아침집 라오장자(老漿家)에서 더우장(豆漿) 한 잔.</p></div></li>
   </ol>
 </section>
 
@@ -472,7 +519,7 @@ footer p+p{margin-top:6px}
 <section id="d3" class="day" style="--dc:#E5484D">
   <div class="day-h">
     <div class="meta"><span class="dn">3일차</span><span>12월 11일 금요일</span></div>
-    <h2>지우펀 · 라오허 야시장</h2>
+    <h2>지우펀 · 라오허 야시장 · 신이 클럽</h2>
     <div class="sbox" data-stay="d3"></div>
     <div class="rbox" data-route="d3"></div>
     <div class="rule"></div>
@@ -490,6 +537,7 @@ footer p+p{margin-top:6px}
       <div class="act"><a class="btn" data-q="捷運忠孝復興站 2號出口">구글맵</a></div></div></li>
     <li class="ev key" data-t="2026-12-11T14:00:00+08:00"><time>14:00</time><div>
       <h4><span class="mini">6</span>지우펀 라오제<span class="zh">九份老街</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Jiufen_at_night_lantern_glow.jpg?width=720" alt="지우펀 홍등 골목"><figcaption><span>지우펀 홍등 골목</span><em>© Sunkenbean · CC BY-SA 4.0</em></figcaption></figure>
       <p>산비탈 골목과 찻집, 바다 전망. 해 지고 홍등 켜지는 17시 전후가 하이라이트. 12월엔 시내보다 비·안개가 잦으니 우산 필수.</p>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">新北市瑞芳區基山街 (九份老街)</span></div>
       <div class="act"><button class="btn" data-show="jf">주소 보여주기</button><a class="btn" data-q="九份老街">구글맵</a></div></div></li>
@@ -499,13 +547,41 @@ footer p+p{margin-top:6px}
       <div class="info"><span>약 60분</span><span>松山車站(송산역) 정류장에서 하차</span></div></div></li>
     <li class="ev key" data-t="2026-12-11T18:30:00+08:00"><time>18:30</time><div>
       <h4><span class="mini">7</span>라오허 야시장<span class="zh">饒河街觀光夜市</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg?width=720" alt="라오허 야시장 입구"><figcaption><span>라오허 야시장 입구</span><em>© Fauzty · CC BY-SA 4.0</em></figcaption></figure>
       <p>600m 일직선 한 줄이라 헤맬 일 없다. 금요일 19–21시가 제일 붐빈다.</p>
       <div class="info"><span>17:00–24:00</span><span>현금 · 잔돈 준비</span><span><span class="ln g">G</span> 송산역 5번 출구</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市松山區饒河街 (八德路四段 入口)</span></div>
       <div class="act"><button class="btn" data-show="rh">주소 보여주기</button><a class="btn" data-q="饒河街觀光夜市">구글맵</a></div></div></li>
-    <li class="ev key" data-t="2026-12-11T21:00:00+08:00"><time>21:00</time><div>
-      <h4>술집<span class="tag-now">지금</span></h4>
-      <p>송산역에서 숙소 쪽으로 오면서 한 군데. 4명이면 택시가 편하다.</p></div></li>
+    <li class="ev" data-t="2026-12-11T21:00:00+08:00"><time>21:00</time><div>
+      <h4>숙소 들러 옷 갈아입기 (선택)<span class="tag-now">지금</span></h4>
+      <p>클럽은 반바지·슬리퍼·운동복 차림이면 남자는 입장을 거절당할 수 있다. 야시장 차림이 편했으면 숙소에 잠깐 들르기. <b>여권 꼭 챙기기</b> (입구에서 신분증 검사).</p></div></li>
+    <li class="leg"><span></span><div class="lg"><span class="ln taxi">택시</span> 라오허 야시장 또는 숙소 → ATT 4 FUN, 10분 정도 <span class="dur">4명이면 택시</span></div></li>
+    <li class="ev key" data-t="2026-12-11T21:45:00+08:00"><time>21:45</time><div>
+      <h4><span class="mini">16</span>ATT 4 FUN · 루프탑에서 1차<span class="zh">ATT 4 FUN</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/ATT_4_Fun_at_night_20130212.jpg?width=720" alt="ATT 4 FUN (클럽 건물)"><figcaption><span>ATT 4 FUN (클럽 건물)</span><em>© Kwongning210 · CC BY-SA 3.0</em></figcaption></figure>
+      <p>101 바로 옆, 신이 밤문화의 한가운데 건물. 금요일 밤엔 건물 앞부터 줄이 선다. 옥상 루프탑 바 정글 플레이(叢林開始酒鬼超市 JUNGLE PLAY)는 캠핑 콘셉트에 DJ, 바비큐 냄새. 여기서 한 잔 하며 시간 맞추기.</p>
+      <div class="info"><span>클럽은 22:30부터 문 열고, 사람은 00:30–03:00에 제일 많다</span></div>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區松壽路12號 (ATT 4 FUN)</span></div>
+      <div class="act"><button class="btn" data-show="att">주소 보여주기</button><a class="btn" data-q="ATT 4 FUN 松壽路12號">구글맵</a></div></div></li>
+    <li class="ev key" data-t="2026-12-11T23:00:00+08:00"><time>23:00</time><div>
+      <h4><span class="mini">16</span>클럽 · 같은 건물 안 2곳<span class="tag-now">지금</span></h4>
+      <p>둘 다 ATT 4 FUN 안이라 한 곳이 별로면 엘리베이터로 옮기면 된다. 가격·DJ는 그날그날 달라서 가기 전에 인스타그램으로 확인.</p>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#E5484D">A</span><div><b>웨이브 클럽</b> <span class="zh">WAVE CLUB Taipei</span><br>ATT 4 FUN 꼭대기 층. 101이 정면으로 보이는 야외 테라스가 명물. EDM·하우스 위주. 입장권을 사면 술이 무제한인 오픈바 방식, 대략 NT$800 전후. 금요일은 22:30부터 새벽 4시 넘어까지.<br><a href="https://www.wavetaipei.tw/" target="_blank" rel="noopener">공식 사이트</a> · <a href="#" data-q="WAVE CLUB Taipei ATT 4 FUN">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#E5484D">B</span><div><b>아이 나이트클럽</b> <span class="zh">Ai Nightclub</span><br>ATT 4 FUN 7–8층. 신이에서 제일 큰 클럽으로, 2층 높이 공간을 360도 LED가 둘러싼다. EDM·힙합. 수–일 22:30–05:00.<br><a href="https://www.facebook.com/Ai.Nightclub.Taipei/" target="_blank" rel="noopener">페이스북</a> · <a href="#" data-q="Ai Nightclub Taipei ATT 4 FUN">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#3A3A38">!</span><div>블로그에 많이 나오는 <b>OMNI(중샤오둥루)는 문을 닫았다</b> (공식 사이트에 영업 종료 공지).</div></li>
+      </ul></div></li>
+    <li class="ev" data-t="2026-12-11T23:01:00+08:00"><time>클럽이<br>별로면</time><div>
+      <h4>대신 이것도 대만 밤문화<span class="tag-now">지금</span></h4>
+      <ul class="opts">
+        <li><span class="mini" style="--pc:#E5484D">K</span><div><b>첸궤이 KTV 둔난점</b> <span class="zh">錢櫃 敦南店</span><br>대만 사람들 밤놀이의 기본, 노래방. 방을 빌려서 노래하면서 우육면·만두·맥주를 화면으로 주문한다. 평일 11:00–다음날 07:00, 주말 24시간. 숙소에서 걸어서 10분.<br><span class="zh">台北市大安區敦化南路一段205號2樓 · 忠孝敦化站 8號出口</span><br><a href="#" data-q="錢櫃 敦南店 敦化南路一段205號">구글맵</a></div></li>
+        <li><span class="mini" style="--pc:#E5484D">S</span><div><b>실크 앤 리넨</b> <span class="zh">Silk &amp; Linen</span><br>새벽까지 하는 칵테일 바. 흑임자·우롱차·매실 같은 대만 재료 칵테일과 안주. 금·토 19:00–04:00.<br><span class="zh">台北市大安區大安路一段19巷28號</span><br><a href="#" data-q="Silk & Linen 大安路一段19巷28號">구글맵</a></div></li>
+      </ul></div></li>
+    <li class="ev" data-t="2026-12-12T03:00:00+08:00"><time>03:00</time><div>
+      <h4>새벽 야식 → 숙소<span class="tag-now">지금</span></h4>
+      <p>클럽 끝나고 대만 사람들은 아침집으로 간다. 숙소 근처 옌지제의 24시간 라오장자(老漿家)에서 더우장(豆漿), 딴빙(蛋餅), 사오빙유탸오(燒餅油條). ATT에서 택시 10분. 다음 날 아침 8시 반에 온천 출발이니 적당히.</p>
+      <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區延吉街110號 (老漿家)</span></div>
+      <div class="act"><a class="btn" data-q="老漿家 延吉街110號">구글맵</a></div></div></li>
   </ol>
 </section>
 
@@ -528,6 +604,7 @@ footer p+p{margin-top:6px}
     <li class="leg"><span></span><div class="lg">숙소 → 중샤오둔화역 · <span class="ln bl">BL</span> 타이베이역 갈아타고 <span class="ln r">R</span> 베이터우역 · 한 번 더 갈아타서 신베이터우역 <span class="dur">약 50분</span></div></li>
     <li class="ev key" data-t="2026-12-12T09:20:00+08:00"><time>09:20</time><div>
       <h4><span class="mini">13</span>베이터우 온천 · 룽나이탕<span class="zh">瀧乃湯</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Beitou_Hotspring_Museum_2015.jpg?width=720" alt="베이터우 온천박물관 (룽나이탕 근처)"><figcaption><span>베이터우 온천박물관 (룽나이탕 근처)</span><em>© Wing1990hk · CC BY 3.0</em></figcaption></figure>
       <p>1907년부터 하는 베이터우에서 제일 오래된 대중탕. 남탕·여탕 따로, 알몸으로 들어가는 실내 유황탕. 예약 없이 줄 서서 입장.</p>
       <div class="info"><span>오전 세션 06:30–11:00 (입장 10:00까지)</span><span>1인 NT$150 · 현금</span><span>수요일 휴무</span><span>신베이터우역에서 걸어서 8–10분</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市北投區光明路244號 (瀧乃湯)</span></div>
@@ -551,6 +628,7 @@ footer p+p{margin-top:6px}
       <p>택스리펀은 짐 부치기 전에 카운터나 키오스크에서.</p></div></li>
     <li class="ev key" data-t="2026-12-12T15:30:00+08:00"><time>15:30</time><div>
       <h4><span class="who three">3명</span><span class="mini">10</span>샹산 야경<span class="zh">象山步道</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Taipei%2C_centered_on_101%2C_from_Xiangshan.jpg?width=720" alt="샹산에서 본 101"><figcaption><span>샹산에서 본 101</span><em>© Mliu92 · CC BY-SA 4.0</em></figcaption></figure>
       <p>17시쯤 해 지니까 그 전에 올라가기.</p>
       <div class="info"><span>24시간 · 무료</span><span>전망대까지 20–30분</span><span><span class="ln taxi">택시</span> 숙소에서 15분 정도</span><span><span class="ln r">R</span> 샹산역 2번 출구</span></div>
       <div class="addr"><span>입구</span><span class="zh" style="font-size:13px;color:inherit">台北市信義區 象山步道 (象山公園 旁)</span></div>
@@ -560,6 +638,7 @@ footer p+p{margin-top:6px}
       <p>한국 시각 21:40 인천 제1터미널 도착.</p></div></li>
     <li class="ev key" data-t="2026-12-12T18:30:00+08:00"><time>18:30</time><div>
       <h4><span class="who three">3명</span>저녁 · 한잔<span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/TWTC_ITB%2C_TICC%2C_Taipei_101_and_Aurora_Plaza_20181108_night.jpg?width=720" alt="신이 101 일대 밤"><figcaption><span>신이 101 일대 밤</span><em>© Kyle Hasegawa · CC BY 2.0</em></figcaption></figure>
       <p>샹산에서 내려와 101·신이 일대에서. 숙소까지 택시 10분 거리.</p></div></li>
   </ol>
 </section>
@@ -581,6 +660,7 @@ footer p+p{margin-top:6px}
     <li class="leg"><span></span><div class="lg">숙소 → 중샤오둔화역 걸어서 5분 · <span class="ln bl">BL</span> 1정거장 중샤오푸싱역 2번 출구 <span class="dur">약 10분</span></div></li>
     <li class="ev key" data-t="2026-12-13T10:00:00+08:00"><time>10:00</time><div>
       <h4><span class="mini">11</span>딘타이펑 SOGO 푸싱점<span class="zh">鼎泰豐 復興店</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Din_Tai_Fung_XiaoLongBao_2019.jpg?width=720" alt="딘타이펑 샤오롱바오"><figcaption><span>딘타이펑 샤오롱바오</span><em>© Wpcpey · CC BY 4.0</em></figcaption></figure>
       <p>샤오롱바오 본가. 줄이 길어서 문 여는 10시에 가서 번호표부터 받기. 신이로 본점은 지금 포장만 되니 여기로.</p>
       <div class="info"><span>일 10:00–20:30</span><span><span class="ln bl">BL</span> 중샤오푸싱역 2번 출구</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區忠孝東路三段300號 B2 (SOGO 復興館)</span></div>
@@ -588,6 +668,7 @@ footer p+p{margin-top:6px}
     <li class="leg"><span></span><div class="lg"><span class="ln taxi">택시</span> 10분 정도, 또는 지하철 <span class="ln bl">BL</span> → <span class="ln r">R</span> 둥먼역 5번 출구 <span class="dur">약 20분</span></div></li>
     <li class="ev key" data-t="2026-12-13T12:00:00+08:00"><time>12:00</time><div>
       <h4><span class="mini">12</span>융캉제 산책<span class="zh">永康街</span><span class="tag-now">지금</span></h4>
+      <figure class="ph"><img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Corner_shop_at_dusk%2C_Yongkang_Street_area%2C_Taipei%2C_March_2026.jpg?width=720" alt="융캉제 골목"><figcaption><span>융캉제 골목</span><em>© NevinThompson · CC BY-SA 4.0</em></figcaption></figure>
       <p>간식 먹으면서 천천히 걷기.</p>
       <div class="info"><span><span class="ln r">R</span> 둥먼역 5번 출구에서 2분</span></div>
       <div class="addr"><span>주소</span><span class="zh" style="font-size:13px;color:inherit">台北市大安區永康街 (捷運東門站 5號出口)</span></div>
@@ -846,7 +927,9 @@ footer p+p{margin-top:6px}
 </section>
 
 <footer>
-  <p>운영시간·요금·환율은 12월 6–7일 각 공식 사이트 기준. 현지에서 바뀔 수 있음.</p>
+  <p>운영시간·요금·환율은 12월 6–7일 각 공식 사이트 기준. 미술관 전시, 2일차 저녁, 3일차 밤은 12월 9일에 다시 확인. 클럽 가격·영업시간은 그날 인스타그램으로 한 번 더 확인.</p>
+  <p style="margin-top:10px"><b>사진 출처</b> · 위키미디어 공용(Wikimedia Commons), 장소 분위기 참고용</p>
+  <ul class="credits"><li>타오위안공항 제1터미널: <a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Terminal_1%2C_Taoyuan_Airport_20141230.jpg" target="_blank" rel="noopener">Exterior of Terminal 1, Taoyuan Airport 20141230.jpg</a> · KCS · CC BY-SA 4.0</li><li>타이베이 시립미술관: <a href="https://commons.wikimedia.org/wiki/File:Taipei_Fine_Arts_Museum_20150919.jpg" target="_blank" rel="noopener">Taipei Fine Arts Museum 20150919.jpg</a> · Wei-Te Wong · CC BY-SA 2.0</li><li>화산1914: <a href="https://commons.wikimedia.org/wiki/File:Huashan_1914_Creative_Park_Overview_201507.jpg" target="_blank" rel="noopener">Huashan 1914 Creative Park Overview 201507.jpg</a> · Wpcpey · CC BY 4.0</li><li>룽산쓰 야경: <a href="https://commons.wikimedia.org/wiki/File:Taipeh_Longshan-Tempel_Fassade_bei_Nacht.jpg" target="_blank" rel="noopener">Taipeh Longshan-Tempel Fassade bei Nacht.jpg</a> · Zairon · CC BY-SA 4.0</li><li>시먼 홍러우: <a href="https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Red-House-Theater-01.jpg" target="_blank" rel="noopener">Taipei Taiwan Red-House-Theater-01.jpg</a> · CEphoto, Uwe Aranas · CC BY-SA 3.0</li><li>송산문창원구 바로크 정원: <a href="https://commons.wikimedia.org/wiki/File:Baroque_Garden%2C_Songshan_Cultural_and_Creative_Park_20130402.jpg" target="_blank" rel="noopener">Baroque Garden, Songshan Cultural and Creative Park 20130402.jpg</a> · Chongkian · CC BY-SA 3.0</li><li>대만 디자인 뮤지엄: <a href="https://commons.wikimedia.org/wiki/File:Taiwan_Design_Museum_20130716.jpg" target="_blank" rel="noopener">Taiwan Design Museum 20130716.jpg</a> · Chongkian · CC BY-SA 3.0</li><li>성품생활 송옌: <a href="https://commons.wikimedia.org/wiki/File:Eslite_Spectrum_Songyan_Store_20150704.jpg" target="_blank" rel="noopener">Eslite Spectrum Songyan Store 20150704.jpg</a> · Wpcpey · CC BY 3.0</li><li>중샤오둥루 밤 (숙소 앞 큰길): <a href="https://commons.wikimedia.org/wiki/File:Zhongxiao_East_Road_crossing_at_night%2C_Taipei%2C_May_2019.jpg" target="_blank" rel="noopener">Zhongxiao East Road crossing at night, Taipei, May 2019.jpg</a> · NevinThompson · CC BY-SA 4.0</li><li>지우펀 홍등 골목: <a href="https://commons.wikimedia.org/wiki/File:Jiufen_at_night_lantern_glow.jpg" target="_blank" rel="noopener">Jiufen at night lantern glow.jpg</a> · Sunkenbean · CC BY-SA 4.0</li><li>라오허 야시장 입구: <a href="https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg" target="_blank" rel="noopener">East Entrance of Raohe Street Night Market 20060118 night.jpg</a> · Fauzty · CC BY-SA 4.0</li><li>ATT 4 FUN (클럽 건물): <a href="https://commons.wikimedia.org/wiki/File:ATT_4_Fun_at_night_20130212.jpg" target="_blank" rel="noopener">ATT 4 Fun at night 20130212.jpg</a> · Kwongning210 · CC BY-SA 3.0</li><li>베이터우 온천박물관 (룽나이탕 근처): <a href="https://commons.wikimedia.org/wiki/File:Beitou_Hotspring_Museum_2015.jpg" target="_blank" rel="noopener">Beitou Hotspring Museum 2015.jpg</a> · Wing1990hk · CC BY 3.0</li><li>샹산에서 본 101: <a href="https://commons.wikimedia.org/wiki/File:View_of_Taipei%2C_centered_on_101%2C_from_Xiangshan.jpg" target="_blank" rel="noopener">View of Taipei, centered on 101, from Xiangshan.jpg</a> · Mliu92 · CC BY-SA 4.0</li><li>신이 101 일대 밤: <a href="https://commons.wikimedia.org/wiki/File:TWTC_ITB%2C_TICC%2C_Taipei_101_and_Aurora_Plaza_20181108_night.jpg" target="_blank" rel="noopener">TWTC ITB, TICC, Taipei 101 and Aurora Plaza 20181108 night.jpg</a> · Kyle Hasegawa · CC BY 2.0</li><li>딘타이펑 샤오롱바오: <a href="https://commons.wikimedia.org/wiki/File:Din_Tai_Fung_XiaoLongBao_2019.jpg" target="_blank" rel="noopener">Din Tai Fung XiaoLongBao 2019.jpg</a> · Wpcpey · CC BY 4.0</li><li>융캉제 골목: <a href="https://commons.wikimedia.org/wiki/File:Corner_shop_at_dusk%2C_Yongkang_Street_area%2C_Taipei%2C_March_2026.jpg" target="_blank" rel="noopener">Corner shop at dusk, Yongkang Street area, Taipei, March 2026.jpg</a> · NevinThompson · CC BY-SA 4.0</li></ul>
   <p>지도 © Esri · OpenStreetMap 기여자</p>
   <p>경한없는 경한팀 · 타이베이 2026년 12월 9–13일</p>
 </footer>
@@ -879,15 +962,18 @@ footer p+p{margin-top:6px}
     xs:{n:'10',ko:'샹산 야경 (象山步道)',zh:'象山步道',addr:'台北市信義區 象山步道 入口 (象山公園 旁)',ll:[25.0276,121.5706],q:'象山步道',days:'4일차 15:30 · 3명',sub:'捷運象山站 2號出口'},
     dtf:{n:'11',ko:'딘타이펑 SOGO 푸싱점',zh:'鼎泰豐 復興店',addr:'台北市大安區忠孝東路三段300號 B2',ll:[25.0418,121.5443],q:'鼎泰豐 復興店 SOGO',days:'5일차 10:00 · 3명',sub:'SOGO 復興館 B2'},
     yk:{n:'12',ko:'융캉제',zh:'永康街',addr:'台北市大安區永康街',ll:[25.0331,121.5298],q:'永康街',days:'5일차 12:00 · 3명',sub:'捷運東門站 5號出口'},
+    draft:{n:'14',ko:'드래프트 랜드 (탭 칵테일 바)',zh:'Draft Land',addr:'台北市大安區忠孝東路四段248巷2號 1樓',ll:[25.0414,121.5537],q:'Draft Land 忠孝東路四段248巷2號',days:'2일차 20:30'},
+    mood:{n:'15',ko:'투 인피니티 · 바 무드 (칵테일 바)',zh:'To Infinity & Beyond · Bar Mood',addr:'台北市大安區敦化南路一段160巷13號 / 53號',ll:[25.0436,121.5478],q:'敦化南路一段160巷13號',days:'2일차 21:30'},
+    att:{n:'16',ko:'ATT 4 FUN · 웨이브 · 아이 클럽',zh:'ATT 4 FUN',addr:'台北市信義區松壽路12號',ll:[25.0353,121.5660],q:'ATT 4 FUN 松壽路12號',days:'3일차 21:45 – 새벽'},
     rh:{n:'7',ko:'라오허 야시장',zh:'饒河街觀光夜市',addr:'台北市松山區饒河街 (八德路四段 入口)',ll:[25.0505,121.5745],q:'饒河街觀光夜市',days:'3일차 18:30'}
   };
-  var TR={d1:[{k:['apt','h1','tfam','hs','h1','nm']}],d2:[{k:['h1','h2','ss','h2']}],d3:[{k:['h2','bus','jf','rh','h2']}],d4:[{who:'4명 아침',c:'all',k:['h2','ht','h2']},{who:'환희',c:'me',k:['h2','apt']},{who:'3명 오후',c:'three',k:['h2','xs','h2']}],d5:[{who:'3명',c:'three',k:['h2','dtf','yk','h2','apt']}]};
+  var TR={d1:[{k:['apt','h1','tfam','hs','h1','nm']}],d2:[{k:['h1','h2','ss','h2','draft','mood','h2']}],d3:[{k:['h2','bus','jf','rh','att','h2']}],d4:[{who:'4명 아침',c:'all',k:['h2','ht','h2']},{who:'환희',c:'me',k:['h2','apt']},{who:'3명 오후',c:'three',k:['h2','xs','h2']}],d5:[{who:'3명',c:'three',k:['h2','dtf','yk','h2','apt']}]};
   var R={};Object.keys(TR).forEach(function(d){R[d]=[];TR[d].forEach(function(t){t.k.forEach(function(k){if(R[d].indexOf(k)<0)R[d].push(k);});});});
   function trHTML(d,btn){return TR[d].map(function(t){return '<div class="trk">'+(t.who?'<span class="who '+t.c+'">'+t.who+'</span>':'')+'<div class="route">'+routeHTML(t.k)+'</div>'+(btn?'<div class="btns"><a class="btn" target="_blank" rel="noopener" href="'+gdir(t.k)+'">구글맵 경로로 열기</a>'+(t===TR[d][TR[d].length-1]?'<a class="btn" href="#where" data-day="'+d+'">지도에서 보기</a>':'')+'</div>':'')+'</div>';}).join('');}
-  var PC={apt:'#3A3A38',h1:'#F76B15',tfam:'#F76B15',hs:'#F76B15',h2:'#0E9F8E',ss:'#0E9F8E',bus:'#E5484D',jf:'#E5484D',rh:'#E5484D',nm:'#F76B15',rhh:'#F76B15',xs:'#5B5BD6',ht:'#5B5BD6',dtf:'#D6409F',yk:'#D6409F'};
-  var FIT={d1:['h1','tfam','hs','nm','rhh'],d4:['h2','xs','ht'],d5:['h2','dtf','yk'],d3:['h2','bus','rh']};
+  var PC={apt:'#3A3A38',h1:'#F76B15',tfam:'#F76B15',hs:'#F76B15',h2:'#0E9F8E',ss:'#0E9F8E',bus:'#E5484D',jf:'#E5484D',rh:'#E5484D',nm:'#F76B15',rhh:'#F76B15',xs:'#5B5BD6',ht:'#5B5BD6',dtf:'#D6409F',yk:'#D6409F',draft:'#0E9F8E',mood:'#0E9F8E',att:'#E5484D'};
+  var FIT={d1:['h1','tfam','hs','nm','rhh'],d4:['h2','xs','ht'],d5:['h2','dtf','yk'],d3:['h2','bus','rh','att']};
   var NOTE={d1:'공항은 지도 왼쪽 밖',d3:'지우펀은 지도 오른쪽 밖 (버스 90분)',d4:'공항은 지도 왼쪽 밖',d5:'공항은 지도 왼쪽 밖'};
-  var SHORT={apt:'공항',h1:'숙소1',tfam:'시립미술관',hs:'화산1914',h2:'숙소2',ss:'송산문창원구',bus:'1062 정류장',jf:'지우펀',rh:'라오허 야시장',nm:'한잔',rhh:'홍러우 바',xs:'샹산',ht:'베이터우 온천',dtf:'딘타이펑',yk:'융캉제'};
+  var SHORT={apt:'공항',h1:'숙소1',tfam:'시립미술관',hs:'화산1914',h2:'숙소2',ss:'송산문창원구',bus:'1062 정류장',jf:'지우펀',rh:'라오허 야시장',nm:'한잔',rhh:'홍러우 바',xs:'샹산',ht:'베이터우 온천',dtf:'딘타이펑',yk:'융캉제',draft:'Draft Land',mood:'칵테일 바',att:'ATT 클럽'};
   function mini(k){var p=P[k];return '<span class="mini'+(p.h?' h':'')+'" style="--pc:'+PC[k]+'">'+p.n+'</span>';}
   function gmaps(q){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);}
   function gdir(keys){var q=keys.map(function(k){return P[k].q||P[k].zh;});
@@ -897,8 +983,9 @@ footer p+p{margin-top:6px}
 
   // place list
   var ul=document.getElementById('places');
-  ['apt','h1','tfam','hs','h2','ss','bus','jf','rh','nm','rhh','ht','xs','dtf','yk'].forEach(function(k){var p=P[k];var li=document.createElement('li');
-    li.innerHTML='<span>'+mini(k).replace('mini','mini')+'</span><div><h4>'+p.ko+'</h4><div class="zh">'+p.zh+'</div>'+
+  var PIMG={"apt":"https://commons.wikimedia.org/wiki/Special:FilePath/Exterior_of_Terminal_1%2C_Taoyuan_Airport_20141230.jpg?width=240","tfam":"https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Fine_Arts_Museum_20150919.jpg?width=240","hs":"https://commons.wikimedia.org/wiki/Special:FilePath/Huashan_1914_Creative_Park_Overview_201507.jpg?width=240","ss":"https://commons.wikimedia.org/wiki/Special:FilePath/Baroque_Garden%2C_Songshan_Cultural_and_Creative_Park_20130402.jpg?width=240","jf":"https://commons.wikimedia.org/wiki/Special:FilePath/Jiufen_at_night_lantern_glow.jpg?width=240","rh":"https://commons.wikimedia.org/wiki/Special:FilePath/East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg?width=240","nm":"https://commons.wikimedia.org/wiki/Special:FilePath/Taipeh_Longshan-Tempel_Fassade_bei_Nacht.jpg?width=240","rhh":"https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Taiwan_Red-House-Theater-01.jpg?width=240","ht":"https://commons.wikimedia.org/wiki/Special:FilePath/Beitou_Hotspring_Museum_2015.jpg?width=240","xs":"https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Taipei%2C_centered_on_101%2C_from_Xiangshan.jpg?width=240","dtf":"https://commons.wikimedia.org/wiki/Special:FilePath/Din_Tai_Fung_XiaoLongBao_2019.jpg?width=240","yk":"https://commons.wikimedia.org/wiki/Special:FilePath/Corner_shop_at_dusk%2C_Yongkang_Street_area%2C_Taipei%2C_March_2026.jpg?width=240","att":"https://commons.wikimedia.org/wiki/Special:FilePath/ATT_4_Fun_at_night_20130212.jpg?width=240"};
+  ['apt','h1','tfam','hs','h2','ss','draft','mood','bus','jf','rh','att','nm','rhh','ht','xs','dtf','yk'].forEach(function(k){var p=P[k];var li=document.createElement('li');
+    li.innerHTML='<span>'+mini(k).replace('mini','mini')+'</span><div>'+(PIMG[k]?'<img class="pth" loading="lazy" alt="" src="'+PIMG[k]+'">':'')+'<h4>'+p.ko+'</h4><div class="zh">'+p.zh+'</div>'+
       '<div class="ad"><span>주소</span>'+(p.tbd?p.addr:'<span class="zh" style="font-size:13.5px;color:inherit;margin:0">'+p.addr+'</span>')+'</div>'+
       '<div class="days">'+p.days+'</div>'+
       '<div class="btns" style="margin-top:10px">'+(p.tbd?'':'<button class="btn" data-show="'+k+'" style="padding:6px 10px;font-size:12px;border-radius:8px">주소 보여주기</button>')+
@@ -918,7 +1005,7 @@ footer p+p{margin-top:6px}
 
   document.querySelectorAll('.ev .mini').forEach(function(m){var t=m.textContent.trim();Object.keys(P).forEach(function(k){if(P[k].n===t)m.style.setProperty('--pc',PC[k]);});});
 
-  var ABOUT={"2026-12-09T15:00:00+08:00": ["1983년에 문 연 대만 첫 공립 현대미술관. 타이베이 비엔날레가 열리는 곳.", "건물은 대만 건축가 가오얼판(高而潘) 설계. 흰 상자를 우물 정(井)자로 엇갈려 쌓은 모양이라 건물만 봐도 볼거리.", "전시는 수시로 바뀌니 가기 전에 홈페이지에서 지금 하는 전시 확인."], "2026-12-09T17:30:00+08:00": ["1914년 일제강점기에 지은 술 양조장. 공장이 옮겨간 뒤 2000년대부터 문화공간이 됐다.", "붉은 벽돌 창고들 사이에 전시, 팝업, 편집숍, 카페. 라이브 공연장 Legacy도 여기 있다.", "12월엔 크리스마스 마을(11/27–1/3) 기간이라 저녁에 조명이 켜진다."], "2026-12-10T13:30:00+08:00": ["1937년에 지은 담배공장(松山菸廠). 지금은 시 지정 고적.", "긴 회랑과 중정, 바로크 정원, 생태 연못이 볼거리. 바로 옆 큰 돔은 타이베이 돔 경기장(大巨蛋).", "창고마다 전시가 바뀌니 입구 안내판에서 지금 하는 전시 확인."], "2026-12-10T14:30:00+08:00": ["대만디자인연구원(TDRI)이 운영하는 디자인 전문 전시관. 대만 산업·생활 디자인을 다룬다.", "같은 표로 디자인 전문 도서관(Not Just Library)까지. 디자인 책과 잡지를 자유롭게 볼 수 있다."], "2026-12-10T16:00:00+08:00": ["성품(誠品)은 대만 대표 서점 브랜드. 송옌점은 일본 건축가 이토 도요(伊東豊雄)가 설계한 건물에 들어 있다.", "2층 문구관과 대만 로컬 브랜드 매장이 볼만하고, 3층 서점은 24시간 연다."], "2026-12-11T14:00:00+08:00": ["19세기 말부터 금광으로 번성했던 산동네. 광산이 문 닫으며 쇠퇴했다가 영화 「비정성시(悲情城市, 1989)」로 다시 유명해졌다.", "계단길 수치루(豎崎路)의 홍등 찻집 아메이차러우(阿妹茶樓) 앞이 대표 사진 포인트.", "먹을 건 토란 경단 디저트 위위안(芋圓). 따뜻하게 먹는 게 12월엔 딱."], "2026-12-11T18:30:00+08:00": ["입구의 츠유궁(慈祐宮)은 바다의 여신 마조를 모시는 사당. 밤에 불 켜진 모습이 예쁘다.", "후자오빙(胡椒餅)은 화덕 벽에 붙여 굽는 후추 고기빵. 약재 넣고 끓인 갈비탕(藥燉排骨)도 유명하다.", "강 쪽 끝으로 나가면 무지개다리(彩虹橋)가 있다."], "2026-12-09T21:30:00+08:00": ["룽산쓰(龍山寺)는 1738년에 세운 타이베이 대표 사원. 밤에 조명 켜진 모습만 봐도 좋다.", "야시장은 광저우제·우저우제 쪽이 자정까지. 지붕 있는 화시제(華西街)의 유명 노점들은 20시쯤 닫는다.", "홍러우(西門紅樓)는 1908년에 지은 팔각 붉은 벽돌 시장 건물. 뒤편 야외 바 골목은 성소수자 친화 바가 많고 분위기가 편하다."], "2026-12-12T09:20:00+08:00": ["베이터우는 일제강점기에 개발된 온천 마을. 1913년 지은 공중목욕탕이 지금의 온천박물관이다.", "룽나이탕은 녹색 유황천이라 몸에 유황 냄새가 한동안 남는다.", "물이 꽤 뜨거우니 미지근한 탕부터 들어가고, 중간중간 나와서 물 마시기."], "2026-12-12T15:30:00+08:00": ["101 바로 뒤 해발 183m 언덕. 돌계단 1,000개 정도라 짧지만 숨차다.", "여섯 바위(六巨石)에 올라가면 101(높이 508m)이 정면으로 보인다.", "해 지기 1시간 전에 올라가면 노을부터 야경까지 한 번에 본다."], "2026-12-13T10:00:00+08:00": ["1958년 타이베이에서 작은 가게로 시작해 샤오롱바오로 세계적인 브랜드가 됐다.", "샤오롱바오, 새우볶음밥, 오이무침이 기본 조합. 번호표 받고 기다리는 동안 지하 SOGO 구경."], "2026-12-13T12:00:00+08:00": ["다안구의 먹거리·카페 골목. 소고기면, 망고빙수, 총유빙(蔥油餅) 노점이 유명하다.", "시간 남으면 중정기념당(中正紀念堂)까지 걸어서 10분 정도."]};
+  var ABOUT={"2026-12-09T15:00:00+08:00": ["1983년에 문 연 대만 첫 공립 현대미술관. 타이베이 비엔날레가 열리는 곳.", "건물은 대만 건축가 가오얼판(高而潘) 설계. 흰 상자를 우물 정(井)자로 엇갈려 쌓은 모양이라 건물만 봐도 볼거리.", "사카모토 류이치(1952–2023)는 YMO 멤버이자 영화음악으로 오스카를 받은 작곡가. 이번 전시는 2000년대부터 만든 소리 설치작품을 모은 회고전으로, 베이징·도쿄·홍콩 등을 거쳐 타이베이에 왔다."], "2026-12-09T17:30:00+08:00": ["1914년 일제강점기에 지은 술 양조장. 공장이 옮겨간 뒤 2000년대부터 문화공간이 됐다.", "붉은 벽돌 창고들 사이에 전시, 팝업, 편집숍, 카페. 라이브 공연장 Legacy도 여기 있다.", "12월엔 크리스마스 마을(11/27–1/3) 기간이라 저녁에 조명이 켜진다."], "2026-12-10T13:30:00+08:00": ["1937년에 지은 담배공장(松山菸廠). 지금은 시 지정 고적.", "긴 회랑과 중정, 바로크 정원, 생태 연못이 볼거리. 바로 옆 큰 돔은 타이베이 돔 경기장(大巨蛋).", "창고마다 전시가 바뀌니 입구 안내판에서 지금 하는 전시 확인."], "2026-12-10T14:30:00+08:00": ["대만디자인연구원(TDRI)이 운영하는 디자인 전문 전시관. 대만 산업·생활 디자인을 다룬다.", "같은 표로 디자인 전문 도서관(Not Just Library)까지. 디자인 책과 잡지를 자유롭게 볼 수 있다."], "2026-12-10T16:00:00+08:00": ["성품(誠品)은 대만 대표 서점 브랜드. 송옌점은 일본 건축가 이토 도요(伊東豊雄)가 설계한 건물에 들어 있다.", "2층 문구관과 대만 로컬 브랜드 매장이 볼만하고, 3층 서점은 24시간 연다."], "2026-12-11T14:00:00+08:00": ["19세기 말부터 금광으로 번성했던 산동네. 광산이 문 닫으며 쇠퇴했다가 영화 「비정성시(悲情城市, 1989)」로 다시 유명해졌다.", "계단길 수치루(豎崎路)의 홍등 찻집 아메이차러우(阿妹茶樓) 앞이 대표 사진 포인트.", "먹을 건 토란 경단 디저트 위위안(芋圓). 따뜻하게 먹는 게 12월엔 딱."], "2026-12-11T18:30:00+08:00": ["입구의 츠유궁(慈祐宮)은 바다의 여신 마조를 모시는 사당. 밤에 불 켜진 모습이 예쁘다.", "후자오빙(胡椒餅)은 화덕 벽에 붙여 굽는 후추 고기빵. 약재 넣고 끓인 갈비탕(藥燉排骨)도 유명하다.", "강 쪽 끝으로 나가면 무지개다리(彩虹橋)가 있다."], "2026-12-09T21:30:00+08:00": ["룽산쓰(龍山寺)는 1738년에 세운 타이베이 대표 사원. 밤에 조명 켜진 모습만 봐도 좋다.", "야시장은 광저우제·우저우제 쪽이 자정까지. 지붕 있는 화시제(華西街)의 유명 노점들은 20시쯤 닫는다.", "홍러우(西門紅樓)는 1908년에 지은 팔각 붉은 벽돌 시장 건물. 뒤편 야외 바 골목은 성소수자 친화 바가 많고 분위기가 편하다."], "2026-12-12T09:20:00+08:00": ["베이터우는 일제강점기에 개발된 온천 마을. 1913년 지은 공중목욕탕이 지금의 온천박물관이다.", "룽나이탕은 녹색 유황천이라 몸에 유황 냄새가 한동안 남는다.", "물이 꽤 뜨거우니 미지근한 탕부터 들어가고, 중간중간 나와서 물 마시기."], "2026-12-12T15:30:00+08:00": ["101 바로 뒤 해발 183m 언덕. 돌계단 1,000개 정도라 짧지만 숨차다.", "여섯 바위(六巨石)에 올라가면 101(높이 508m)이 정면으로 보인다.", "해 지기 1시간 전에 올라가면 노을부터 야경까지 한 번에 본다."], "2026-12-13T10:00:00+08:00": ["1958년 타이베이에서 작은 가게로 시작해 샤오롱바오로 세계적인 브랜드가 됐다.", "샤오롱바오, 새우볶음밥, 오이무침이 기본 조합. 번호표 받고 기다리는 동안 지하 SOGO 구경."], "2026-12-13T12:00:00+08:00": ["다안구의 먹거리·카페 골목. 소고기면, 망고빙수, 총유빙(蔥油餅) 노점이 유명하다.", "시간 남으면 중정기념당(中正紀念堂)까지 걸어서 10분 정도."]};
   Object.keys(ABOUT).forEach(function(t){var ev=document.querySelector('.ev[data-t="'+t+'"]');if(!ev)return;var p=ev.querySelector('p');var d=document.createElement('div');d.className='about';d.innerHTML='<b>알고 가기</b><ul>'+ABOUT[t].map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';p.parentNode.insertBefore(d,p.nextSibling);});
 
   // day route boxes
